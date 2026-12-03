@@ -189,10 +189,13 @@ SKILLS = {
             S(74, "Oak dungeon doors (one key held)", 550000, each=600, inp={"Oak plank": 10}),
         ]),
         T("afk", "Mahogany Homes / shipwright", 2, [
-            S(1, "Mahogany Homes (beginner)", 42500, note="Planks per hour vary by contract tier."),
-            S(20, "Mahogany Homes (novice)", 87500), S(50, "Mahogany Homes (adept)", 140000), S(70, "Mahogany Homes (expert)", 197500),
-            S(80, "Shipwrights' workbench: ironwood repair kits", 360000, quest=["Pandemonium"], note="Relaxed: up to 29 seconds idle per inventory."),
-            S(84, "Shipwrights' workbench: rosewood hull parts", 475000, quest=["Pandemonium"]),
+            # costs: the Wiki's GP/hr for each tier (planks and steel bars) and for each kit/part (about 1,200 kits or
+            # 1,000 hull parts an hour) - these used to be missing, so the planner saw them as free
+            S(1, "Mahogany Homes (beginner)", 42500, cost=55035, note="Planks per hour vary by contract tier."),
+            S(20, "Mahogany Homes (novice)", 87500, cost=218890), S(50, "Mahogany Homes (adept)", 140000, cost=384960),
+            S(70, "Mahogany Homes (expert)", 197500, cost=864758),
+            S(80, "Shipwrights' workbench: ironwood repair kits", 360000, cost=6590400, quest=["Pandemonium"], note="Relaxed: up to 29 seconds idle per inventory."),
+            S(84, "Shipwrights' workbench: rosewood hull parts", 475000, cost=10230000, quest=["Pandemonium"]),
         ]),
     ],
     "Agility": [
@@ -201,7 +204,11 @@ SKILLS = {
             S(20, "Brimhaven Agility Arena (floor spikes)", 30000, note="200 coins entry."),
             S(40, "Brimhaven Agility Arena (pillars)", 47500),
             S(52, "Wilderness Agility Course", 55000, wild=True),
-            S(62, "Hallowed Sepulchre", 100000, quest=["Sins of the Father"]),
+            # Wiki Agility training: Hallowed Sepulchre XP/hr by the highest floor you can do (looting the Grand Coffin)
+            S(62, "Hallowed Sepulchre (floor 2)", 56300, quest=["Sins of the Father"]),
+            S(72, "Hallowed Sepulchre (floor 3)", 68900, quest=["Sins of the Father"]),
+            S(77, "Hallowed Sepulchre (floor 4)", 79700, quest=["Sins of the Father"]),
+            S(87, "Hallowed Sepulchre (floor 5)", 98500, quest=["Sins of the Father"], note="Up to about 105K at the top."),
         ]),
         T("balanced", "Rooftops (marks of grace)", 3, [
             S(1, "Draynor rooftop", 9500), S(20, "Al Kharid rooftop", 11500), S(30, "Varrock rooftop", 12500),
@@ -653,16 +660,16 @@ SKILLS = {
         ], note="The Wiki gives no Tithe Farm rate and says active methods suit Farming as a last 99."),
         T("balanced", "Tree runs", 2, [
             S(1, "Allotments / herbs (until 15)", 5000, note=EST),
-            S(15, "Oak tree runs", 600000, each=481.3, inp={"Oak sapling": 1}, recurring={"minutesPerRun": 6, "hoursToGrow": 3.3, "perRun": 5}),
-            S(30, "Willow tree runs", 1500000, each=1481.5, inp={"Willow sapling": 1}, recurring={"minutesPerRun": 6, "hoursToGrow": 4, "perRun": 5}),
-            S(45, "Maple tree runs", 2000000, each=3448.4, inp={"Maple sapling": 1}, recurring={"minutesPerRun": 6, "hoursToGrow": 5.3, "perRun": 5}),
-            S(60, "Yew tree runs", 2400000, each=7150.9, inp={"Yew sapling": 1}, recurring={"minutesPerRun": 6, "hoursToGrow": 6.7, "perRun": 5}),
-            S(75, "Magic tree runs", 2400000, each=13913.8, inp={"Magic sapling": 1}, recurring={"minutesPerRun": 6, "hoursToGrow": 8, "perRun": 5}),
-        ], note="The Wiki: around 2.4M XP per actively spent hour on full tree runs; each run waits for trees to grow."),
+            S(15, "Oak tree runs", 24065, each=481.3, inp={"Oak sapling": 1}, recurring={"minutesPerRun": 6, "hoursToGrow": 3.3, "perRun": 5}),
+            S(30, "Willow tree runs", 74075, each=1481.5, inp={"Willow sapling": 1}, recurring={"minutesPerRun": 6, "hoursToGrow": 4, "perRun": 5}),
+            S(45, "Maple tree runs", 172420, each=3448.4, inp={"Maple sapling": 1}, recurring={"minutesPerRun": 6, "hoursToGrow": 5.3, "perRun": 5}),
+            S(60, "Yew tree runs", 357545, each=7150.9, inp={"Yew sapling": 1}, recurring={"minutesPerRun": 6, "hoursToGrow": 6.7, "perRun": 5}),
+            S(75, "Magic tree runs", 695690, each=13913.8, inp={"Magic sapling": 1}, recurring={"minutesPerRun": 6, "hoursToGrow": 8, "perRun": 5}),
+        ], note="XP per hour of play (5 trees, about 6 minutes a run); each run waits for the trees to grow. The Wiki's ~2.4M an active hour is a full run that adds fruit trees, calquat and celastrus."),
         T("afk", "Tree runs", 1, [
             S(1, "Allotments / herbs (until 15)", 5000, note=EST),
-            S(15, "Oak tree runs", 600000, each=481.3, inp={"Oak sapling": 1}, recurring={"minutesPerRun": 6, "hoursToGrow": 3.3, "perRun": 5}),
-            S(60, "Yew tree runs", 2400000, each=7150.9, inp={"Yew sapling": 1}, recurring={"minutesPerRun": 6, "hoursToGrow": 6.7, "perRun": 5}),
+            S(15, "Oak tree runs", 24065, each=481.3, inp={"Oak sapling": 1}, recurring={"minutesPerRun": 6, "hoursToGrow": 3.3, "perRun": 5}),
+            S(60, "Yew tree runs", 357545, each=7150.9, inp={"Yew sapling": 1}, recurring={"minutesPerRun": 6, "hoursToGrow": 6.7, "perRun": 5}),
         ]),
     ],
     # From the Wiki's Sailing training page (Nov 2026): trials at Shark rank, mid-range salvaging rates
@@ -690,6 +697,203 @@ SKILLS = {
         ], note="Needs a salvaging hook and a crewmate with deckhandiness. Active play or tick manipulation gives about 2-2.5x."),
     ],
 }
+
+
+# ---- More methods from the Wiki training guides (Dec 2026) ----
+_EARLY_HERB = [
+    S(1, "Druidic Ritual (quest, 250 XP)", 2500, quest=["Druidic Ritual"]),
+    S(3, "Attack potions", 62500, each=25, inp={"Guam potion (unf)": 1, "Eye of newt": 1}, out={"Attack potion(3)": 1}),
+    S(12, "Strength potions", 125000, each=50, inp={"Tarromin potion (unf)": 1, "Limpwurt root": 1}, out={"Strength potion(3)": 1}),
+    S(22, "Restore potions", 156250, each=62.5, inp={"Harralander potion (unf)": 1, "Red spiders' eggs": 1}, out={"Restore potion(3)": 1}),
+]
+SKILLS["Herblore"] += [
+    # P2P Herblore training: 2,500 potions an hour
+    T("balanced", "Prayer potions, restores and brews", 2, _EARLY_HERB + [
+        S(38, "Prayer potions", 218750, each=87.5, inp={"Ranarr potion (unf)": 1, "Snape grass": 1}, out={"Prayer potion(3)": 1}),
+        S(63, "Super restores", 356000, each=142.5, inp={"Snapdragon potion (unf)": 1, "Red spiders' eggs": 1}, out={"Super restore(3)": 1}),
+        S(81, "Saradomin brews", 450000, each=180, inp={"Toadflax potion (unf)": 1, "Crushed nest": 1}, out={"Saradomin brew(3)": 1}),
+    ], note="The potions you'll drink yourself; a small loss each (about 200-1,500 gp per potion at Wiki prices)."),
+    # tick manipulation: the Wiki's one-tick XP/hr (5,250 potions an hour)
+    T("fastest", "Tick-manipulated stamina, antifire and anti-venom", 5, _EARLY_HERB + [
+        S(45, "Super attack", 250000, each=100, inp={"Irit potion (unf)": 1, "Eye of newt": 1}, out={"Super attack(3)": 1}),
+        S(77, "Stamina potions (1-tick)", 535500, each=102, inp={"Super energy(4)": 1, "Amylase crystal": 4}, out={"Stamina potion(4)": 1}),
+        S(84, "Extended antifires (1-tick)", 577500, each=110, inp={"Antifire potion(4)": 1, "Lava scale shard": 4}, out={"Extended antifire(4)": 1}),
+        S(87, "Anti-venom (1-tick)", 630000, each=120, inp={"Antidote++(4)": 1, "Zulrah's scales": 20}, out={"Anti-venom(4)": 1}),
+        S(98, "Extended super antifires (1-tick)", 840000, each=160, inp={"Super antifire potion(4)": 1, "Lava scale shard": 4}, out={"Extended super antifire(4)": 1}),
+    ], note="Tick manipulation roughly doubles rates; the Wiki's average is nearer 4,600 potions an hour than the one-tick 5,250."),
+]
+
+SKILLS["Cooking"] += [
+    # P2P Cooking training: jugs of wine, 14 an inventory every 16.8 s; below 68 some go bad (no XP)
+    T("balanced", "Fish, then wines", 2, [
+        S(1, "Fish (sardines to salmon)", 30000, note=EST),
+        S(30, "Tuna", 92500, each=100, inp={"Raw tuna": 1}, out={"Tuna": 1}),
+        S(40, "Lobsters", 142500, each=120, inp={"Raw lobster": 1}, out={"Lobster": 1}),
+        S(68, "Jugs of wine", 490000, each=200, inp={"Grapes": 1, "Jug of water": 1}, out={"Jug of wine": 1},
+          note="From 68 no wine goes bad; about -0.4 gp/XP."),
+    ]),
+    T("afk", "Fish, then swordfish / sharks / anglerfish (profit)", 1, [
+        S(1, "Fish (sardines to salmon)", 30000, note=EST),
+        S(30, "Tuna", 92500, each=100, inp={"Raw tuna": 1}, out={"Tuna": 1}),
+        S(40, "Lobsters", 142500, each=120, inp={"Raw lobster": 1}, out={"Lobster": 1}),
+        S(68, "Monkfish", 182500, each=150, inp={"Raw monkfish": 1}, out={"Monkfish": 1}),
+        S(80, "Sharks", 280000, each=210, inp={"Raw shark": 1}, out={"Shark": 1}),
+        S(84, "Anglerfish", 317500, each=230, inp={"Raw anglerfish": 1}, out={"Anglerfish": 1}),
+        S(91, "Manta rays", 292500, each=216.3, inp={"Raw manta ray": 1}, out={"Manta ray": 1}),
+    ], note="One click an inventory at the Hosidius clay oven (about 1,365 fish an hour); cooking gauntlets help."),
+]
+
+SKILLS["Fletching"] += [
+    # P2P Fletching training: bolts at 3,000 sets of 10 an hour; little attention (like darts)
+    T("afk", "Bolts (little attention)", 2, [
+        S(1, "Headless arrows", 45000, each=1, inp={"Arrow shaft": 1, "Feather": 1}, out={"Headless arrow": 1}),
+        S(46, "Steel bolts", 105000, each=3.5, inp={"Steel bolts (unf)": 1, "Feather": 1}, out={"Steel bolts": 1}),
+        S(54, "Mithril bolts", 150000, each=5, inp={"Mithril bolts (unf)": 1, "Feather": 1}, out={"Mithril bolts": 1}),
+        S(61, "Adamant bolts", 210000, each=7, inp={"Adamant bolts(unf)": 1, "Feather": 1}, out={"Adamant bolts": 1}),
+        S(69, "Runite bolts", 300000, each=10, inp={"Runite bolts (unf)": 1, "Feather": 1}, out={"Runite bolts": 1}),
+        S(84, "Dragon bolts", 360000, each=12, inp={"Dragon bolts (unf)": 1, "Feather": 1}, out={"Dragon bolts": 1}, note="Profitable at Wiki prices."),
+    ]),
+    # cutting bows from logs without the fletching knife (1,800 an hour; ~2,700 with it)
+    T("afk", "Cutting longbows (u)", 1, [
+        S(1, "Headless arrows", 45000, each=1, inp={"Arrow shaft": 1, "Feather": 1}, out={"Headless arrow": 1}),
+        S(40, "Willow longbows (u)", 74700, each=41.5, inp={"Willow logs": 1}, out={"Willow longbow (u)": 1}),
+        S(55, "Maple longbows (u)", 104940, each=58.3, inp={"Maple logs": 1}, out={"Maple longbow (u)": 1}),
+        S(70, "Yew longbows (u)", 135000, each=75, inp={"Yew logs": 1}, out={"Yew longbow (u)": 1}),
+        S(85, "Magic longbows (u)", 164700, each=91.5, inp={"Magic logs": 1}, out={"Magic longbow (u)": 1}),
+    ], note="One click an inventory. About 50% faster with a fletching knife."),
+    T("balanced", "Celastrus battlestaves, then redwood shields", 2, [
+        S(1, "Headless arrows", 45000, each=1, inp={"Arrow shaft": 1, "Feather": 1}, out={"Headless arrow": 1}),
+        S(40, "Battlestaves (celastrus bark)", 110000, each=80, inp={"Celastrus bark": 1}, out={"Battlestaff": 1}, note="Slightly profitable; 143K with a fletching knife."),
+        S(92, "Redwood shields", 168000, each=216, inp={"Redwood logs": 2}, out={"Redwood shield": 1}, note="193K with a fletching knife."),
+    ]),
+    # Vale Totems (Auburnvale): full loops with a log basket and fletching knife; the Wiki's GP/hr is the logs used
+    T("balanced", "Vale Totems", 3, [
+        S(1, "Headless arrows", 45000, each=1, inp={"Arrow shaft": 1, "Feather": 1}, out={"Headless arrow": 1}),
+        S(25, "Vale Totems: oak longbows (u)", 40896, cost=17856),
+        S(40, "Vale Totems: willow longbows (u)", 91469, cost=13824),
+        S(55, "Vale Totems: maple longbows (u)", 142986, cost=4608),
+        S(70, "Vale Totems: yew longbows (u)", 222566, cost=52416, note="The Wiki says rates from yew are a little lower."),
+        S(85, "Vale Totems: magic longbows (u)", 399698, cost=375552),
+        S(90, "Vale Totems: redwood hiking staves", 441124, cost=423936),
+    ], note="The Wiki's rates with a fletching knife; minigame rewards aren't counted."),
+]
+
+SKILLS["Construction"] += [
+    T("balanced", "Teak benches, then oak dungeon doors", 3, [
+        S(1, "Furniture in your house", 30000, each=58, inp={"Plank": 2}, note=EST),
+        S(33, "Oak larders", 300000, each=480, inp={"Oak plank": 8}),
+        S(50, "Oak larders (demon butler)", 480000, each=480, inp={"Oak plank": 8}),
+        S(66, "Teak garden benches", 550000, each=540, inp={"Teak plank": 6}, note="500-600K typical, up to 700K."),
+        S(74, "Oak dungeon doors", 550000, each=600, inp={"Oak plank": 10}),
+    ], note="Cheaper per XP than mahogany: about 9-10 gp/XP against 13."),
+    # Shipwrights' workbench hull parts (about 1,000 an hour): the Wiki's loss per part as a cost per hour
+    T("afk", "Shipwrights' hull parts", 2, [
+        S(1, "Shipwrights' workbench: wooden hull parts", 72500, cost=590000, quest=["Pandemonium"]),
+        S(8, "Shipwrights' workbench: oak hull parts", 150000, cost=2430000, quest=["Pandemonium"]),
+        S(23, "Shipwrights' workbench: teak hull parts", 225000, cost=3466000, quest=["Pandemonium"]),
+        S(41, "Shipwrights' workbench: mahogany hull parts", 350000, cost=5308000, quest=["Pandemonium"]),
+        S(53, "Shipwrights' workbench: camphor hull parts", 400000, cost=5641000, quest=["Pandemonium"]),
+        S(75, "Shipwrights' workbench: ironwood hull parts", 437500, cost=7309000, quest=["Pandemonium"]),
+        S(84, "Shipwrights' workbench: rosewood hull parts", 475000, cost=10230000, quest=["Pandemonium"]),
+    ], note="Relaxed: up to 29 seconds idle per inventory. Best at Deepfin Point."),
+]
+
+SKILLS["Agility"] += [
+    T("balanced", "Agility Pyramid, then Hallowed Sepulchre (profit)", 3, [
+        S(1, "Draynor rooftop", 9500), S(20, "Al Kharid rooftop", 11500),
+        S(30, "Agility Pyramid", 25000, cost=-130000, note="Gold from the pyramid top; 260K an hour at high levels."),
+        S(52, "Hallowed Sepulchre (floor 1)", 45000, quest=["Sins of the Father"]),
+        S(62, "Hallowed Sepulchre (floor 2)", 56300, quest=["Sins of the Father"]),
+        S(72, "Hallowed Sepulchre (floor 3)", 68900, quest=["Sins of the Father"]),
+        S(77, "Hallowed Sepulchre (floor 4)", 79700, quest=["Sins of the Father"]),
+        S(87, "Hallowed Sepulchre (floor 5)", 98500, cost=-1416860, quest=["Sins of the Father"],
+          note="The Wiki's ~1.4M an hour looting the Grand Coffin; profit on the lower floors isn't counted."),
+    ]),
+    T("afk", "Ape Atoll, then Agility Pyramid", 2, [
+        S(1, "Draynor rooftop", 9500), S(20, "Al Kharid rooftop", 11500), S(30, "Agility Pyramid", 25000, cost=-130000),
+        S(48, "Ape Atoll course", 32500, quest=["Monkey Madness I"], note="30-35K at 48, 45-50K later, up to 55K from 75."),
+        S(60, "Ape Atoll course", 47500, quest=["Monkey Madness I"]),
+        S(70, "Agility Pyramid", 44000, cost=-260000),
+    ]),
+]
+
+# Prayer from ensouled heads (Arceuus reanimation; 220 kills an hour); the spell also gives a little Magic XP
+SKILLS["Prayer"] += [
+    T("balanced", "Ensouled horror heads (41 Magic)", 3, [
+        S(1, "Reanimating horror heads", 183040, each=832, inp={"Ensouled horror head": 1, "Body rune": 4, "Nature rune": 3, "Soul rune": 1},
+          req=[{"skill": "Magic", "level": 41}], also={"Magic": 0.096}),
+    ], note="About -2.8 gp/XP: much cheaper than bones. Arceuus spellbook; also ~80 Magic XP a head."),
+    T("balanced", "Ensouled bloodveld heads (72 Magic)", 3, [
+        S(1, "Reanimating bloodveld heads", 228800, each=1040, inp={"Ensouled bloodveld head": 1, "Blood rune": 1, "Nature rune": 3, "Soul rune": 2},
+          req=[{"skill": "Magic", "level": 72}], also={"Magic": 0.1}),
+    ], note="About -3.9 gp/XP. Arceuus spellbook; also ~105 Magic XP a head."),
+    T("fastest", "Demonic Offering: infernal ashes (84 Magic)", 2, [
+        S(1, "Demonic Offering: infernal ashes", 594000, each=330, inp={"Infernal ashes": 1, "Soul rune": 1/3, "Wrath rune": 1/3},
+          req=[{"skill": "Magic", "level": 84}]),
+    ], note="Three ashes a cast, 600 casts an hour; about -11 gp/XP. Arceuus spellbook."),
+]
+
+SKILLS["Magic"] += [
+    # P2P Magic training: 5,500 casts an hour, 10 bolts a cast; elemental runes from a staff aren't counted
+    T("fastest", "Enchanting bolts", 3, [
+        S(1, "Strike spells", 10000, note=EST),
+        S(7, "Enchant sapphire bolts", 93500, each=17, inp={"Sapphire bolts": 10, "Cosmic rune": 1, "Mind rune": 1}, out={"Sapphire bolts (e)": 10}),
+        S(24, "Enchant pearl bolts", 159500, each=29.5, inp={"Pearl bolts": 10, "Cosmic rune": 1}, out={"Pearl bolts (e)": 10}),
+        S(49, "Enchant ruby bolts", 324500, each=59, inp={"Ruby bolts": 10, "Blood rune": 1, "Cosmic rune": 1}, out={"Ruby bolts (e)": 10}),
+        S(57, "Enchant diamond bolts", 368500, each=67, inp={"Diamond bolts": 10, "Law rune": 2, "Cosmic rune": 1}, out={"Diamond bolts (e)": 10}),
+        S(68, "Enchant dragonstone bolts", 429000, each=78, inp={"Dragonstone bolts": 10, "Soul rune": 1, "Cosmic rune": 1}, out={"Dragonstone bolts (e)": 10}),
+        S(87, "Enchant onyx bolts", 533500, each=97, inp={"Onyx bolts": 10, "Death rune": 1, "Cosmic rune": 1}, out={"Onyx bolts (e)": 10}),
+    ], note="Assumes a staff for the elemental runes. Rates are with the spell's make-all; fast but cheap clicks."),
+    # Arceuus Library: each book returned gives 15x your Magic level in XP, no runes; 100 books an hour assumed
+    T("balanced", "Arceuus Library (no runes)", 3, [
+        S(1, "Strike spells", 10000, note=EST),
+        S(20, "Arceuus Library books", 30000), S(40, "Arceuus Library books", 60000), S(55, "Arceuus Library books", 82500),
+        S(70, "Arceuus Library books", 105000), S(85, "Arceuus Library books", 127500), S(95, "Arceuus Library books", 142500),
+    ], note="Free: 15x your Magic level per book. The Wiki gives 100-150 books an hour; 100 used here."),
+    T("balanced", "Plank Make (Lunar)", 2, [
+        S(1, "Strike spells", 10000, note=EST),
+        S(7, "Lvl-1 Enchant", 32000),
+        S(27, "Lvl-2 Enchant", 59200),
+        S(43, "Superheat Item", 97000),
+        S(55, "High Level Alchemy", 78000, each=65, inp={"Nature rune": 1}),
+        S(86, "Plank Make: mahogany", 166000, each=90, inp={"Mahogany logs": 1, "Astral rune": 2, "Nature rune": 1}, out={"Mahogany plank": 1},
+          cost=1937000, quest=["Dream Mentor"], note="Manual casting; 90K auto. Cost includes the 1,050 coins a plank."),
+    ]),
+]
+
+SKILLS["Firemaking"] += [
+    T("afk", "Forester's campfire (manual)", 2, [
+        S(1, "Campfire: logs", 39000, each=40, inp={"Logs": 1}), S(15, "Campfire: oak logs", 58500, each=60, inp={"Oak logs": 1}),
+        S(30, "Campfire: willow logs", 87750, each=90, inp={"Willow logs": 1}), S(45, "Campfire: maple logs", 131625, each=135, inp={"Maple logs": 1}),
+        S(50, "Campfire: mahogany logs", 153562, each=157.5, inp={"Mahogany logs": 1}),
+        S(60, "Campfire: yew logs", 197437, each=202.5, inp={"Yew logs": 1}), S(75, "Campfire: magic logs", 296205, each=303.8, inp={"Magic logs": 1}),
+        S(90, "Campfire: redwood logs", 341250, each=350, inp={"Redwood logs": 1}),
+    ], note="Holding the spacebar: up to 975 logs an hour (665 automatic)."),
+]
+
+# Tree runs with fruit trees: fruit trees grow in 16h, so a run every tree cycle does a share of the 6 fruit patches.
+# One 'action' = one tree + its share of fruit trees (6 per 16h against 5 trees per cycle).
+def _fruit(lv, tree, txp, th, fruit, fxp):
+    share = round(6 * th / (16 * 5), 3)
+    each = round(txp + share * fxp, 1)
+    return S(lv, f"{tree} and {fruit.lower()} tree runs", round(each * 5 * 60 / 9), each=each,
+             inp={f"{tree} sapling": 1, f"{fruit} sapling": share}, recurring={"minutesPerRun": 9, "hoursToGrow": th, "perRun": 5})
+SKILLS["Farming"] += [
+    T("balanced", "Tree and fruit tree runs", 2, [
+        S(1, "Allotments / herbs (until 15)", 5000, note=EST),
+        S(15, "Oak tree runs", 24065, each=481.3, inp={"Oak sapling": 1}, recurring={"minutesPerRun": 6, "hoursToGrow": 3.3, "perRun": 5}),
+        _fruit(27, "Oak", 481.3, 3.3, "Apple", 1272.5),
+        _fruit(30, "Willow", 1481.5, 4, "Apple", 1272.5),
+        _fruit(39, "Willow", 1481.5, 4, "Orange", 2586.7),
+        _fruit(45, "Maple", 3448.4, 5.3, "Orange", 2586.7),
+        _fruit(51, "Maple", 3448.4, 5.3, "Pineapple", 4791.7),
+        _fruit(57, "Maple", 3448.4, 5.3, "Papaya", 6380.4),
+        _fruit(60, "Yew", 7150.9, 6.7, "Papaya", 6380.4),
+        _fruit(68, "Yew", 7150.9, 6.7, "Palm", 10509.6),
+        _fruit(75, "Magic", 13913.8, 8, "Palm", 10509.6),
+        _fruit(81, "Magic", 13913.8, 8, "Dragonfruit", 17825),
+    ], note="Fruit trees add about 40% more XP per run for a few extra minutes; payments to the farmers aren't counted."),
+]
 
 
 

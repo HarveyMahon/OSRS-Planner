@@ -756,6 +756,294 @@
       ]
      }
     ]
+   },
+   {
+    "id": "magic_fastest_enchanting_bolts",
+    "kind": "fastest",
+    "label": "Enchanting bolts",
+    "intensity": 3,
+    "note": "Assumes a staff for the elemental runes. Rates are with the spell's make-all; fast but cheap clicks.",
+    "stages": [
+     {
+      "from": 1,
+      "name": "Strike spells",
+      "xpPerHr": 10000,
+      "note": "Estimate: the Wiki gives no rate for this."
+     },
+     {
+      "from": 7,
+      "name": "Enchant sapphire bolts",
+      "xpPerHr": 93500,
+      "xpEach": 17,
+      "inputs": [
+       {
+        "item": "9337",
+        "qty": 10
+       },
+       {
+        "item": "564",
+        "qty": 1
+       },
+       {
+        "item": "558",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "9240",
+        "qty": 10
+       }
+      ]
+     },
+     {
+      "from": 24,
+      "name": "Enchant pearl bolts",
+      "xpPerHr": 159500,
+      "xpEach": 29.5,
+      "inputs": [
+       {
+        "item": "880",
+        "qty": 10
+       },
+       {
+        "item": "564",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "9238",
+        "qty": 10
+       }
+      ]
+     },
+     {
+      "from": 49,
+      "name": "Enchant ruby bolts",
+      "xpPerHr": 324500,
+      "xpEach": 59,
+      "inputs": [
+       {
+        "item": "9339",
+        "qty": 10
+       },
+       {
+        "item": "565",
+        "qty": 1
+       },
+       {
+        "item": "564",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "9242",
+        "qty": 10
+       }
+      ]
+     },
+     {
+      "from": 57,
+      "name": "Enchant diamond bolts",
+      "xpPerHr": 368500,
+      "xpEach": 67,
+      "inputs": [
+       {
+        "item": "9340",
+        "qty": 10
+       },
+       {
+        "item": "563",
+        "qty": 2
+       },
+       {
+        "item": "564",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "9243",
+        "qty": 10
+       }
+      ]
+     },
+     {
+      "from": 68,
+      "name": "Enchant dragonstone bolts",
+      "xpPerHr": 429000,
+      "xpEach": 78,
+      "inputs": [
+       {
+        "item": "9341",
+        "qty": 10
+       },
+       {
+        "item": "566",
+        "qty": 1
+       },
+       {
+        "item": "564",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "9244",
+        "qty": 10
+       }
+      ]
+     },
+     {
+      "from": 87,
+      "name": "Enchant onyx bolts",
+      "xpPerHr": 533500,
+      "xpEach": 97,
+      "inputs": [
+       {
+        "item": "9342",
+        "qty": 10
+       },
+       {
+        "item": "560",
+        "qty": 1
+       },
+       {
+        "item": "564",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "9245",
+        "qty": 10
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "magic_balanced_arceuus_library_no_runes",
+    "kind": "balanced",
+    "label": "Arceuus Library (no runes)",
+    "intensity": 3,
+    "note": "Free: 15x your Magic level per book. The Wiki gives 100-150 books an hour; 100 used here.",
+    "stages": [
+     {
+      "from": 1,
+      "name": "Strike spells",
+      "xpPerHr": 10000,
+      "note": "Estimate: the Wiki gives no rate for this."
+     },
+     {
+      "from": 20,
+      "name": "Arceuus Library books",
+      "xpPerHr": 30000
+     },
+     {
+      "from": 40,
+      "name": "Arceuus Library books",
+      "xpPerHr": 60000
+     },
+     {
+      "from": 55,
+      "name": "Arceuus Library books",
+      "xpPerHr": 82500
+     },
+     {
+      "from": 70,
+      "name": "Arceuus Library books",
+      "xpPerHr": 105000
+     },
+     {
+      "from": 85,
+      "name": "Arceuus Library books",
+      "xpPerHr": 127500
+     },
+     {
+      "from": 95,
+      "name": "Arceuus Library books",
+      "xpPerHr": 142500
+     }
+    ]
+   },
+   {
+    "id": "magic_balanced_plank_make_lunar",
+    "kind": "balanced",
+    "label": "Plank Make (Lunar)",
+    "intensity": 2,
+    "stages": [
+     {
+      "from": 1,
+      "name": "Strike spells",
+      "xpPerHr": 10000,
+      "note": "Estimate: the Wiki gives no rate for this."
+     },
+     {
+      "from": 7,
+      "name": "Lvl-1 Enchant",
+      "xpPerHr": 32000
+     },
+     {
+      "from": 27,
+      "name": "Lvl-2 Enchant",
+      "xpPerHr": 59200
+     },
+     {
+      "from": 43,
+      "name": "Superheat Item",
+      "xpPerHr": 97000
+     },
+     {
+      "from": 55,
+      "name": "High Level Alchemy",
+      "xpPerHr": 78000,
+      "xpEach": 65,
+      "inputs": [
+       {
+        "item": "561",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 86,
+      "name": "Plank Make: mahogany",
+      "xpPerHr": 166000,
+      "xpEach": 90,
+      "inputs": [
+       {
+        "item": "6332",
+        "qty": 1
+       },
+       {
+        "item": "9075",
+        "qty": 2
+       },
+       {
+        "item": "561",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "8782",
+        "qty": 1
+       }
+      ],
+      "costPerHr": 1937000,
+      "note": "Manual casting; 90K auto. Cost includes the 1,050 coins a plank.",
+      "requires": {
+       "all": [
+        {
+         "quest": "dream_mentor"
+        }
+       ]
+      }
+     }
+    ]
    }
   ],
   "Prayer": [
@@ -863,6 +1151,131 @@
       "from": 88,
       "name": "Libation bowl",
       "xpPerHr": 1110000
+     }
+    ]
+   },
+   {
+    "id": "prayer_balanced_ensouled_horror_heads_41_magic",
+    "kind": "balanced",
+    "label": "Ensouled horror heads (41 Magic)",
+    "intensity": 3,
+    "note": "About -2.8 gp/XP: much cheaper than bones. Arceuus spellbook; also ~80 Magic XP a head.",
+    "stages": [
+     {
+      "from": 1,
+      "name": "Reanimating horror heads",
+      "xpPerHr": 183040,
+      "xpEach": 832,
+      "inputs": [
+       {
+        "item": "13487",
+        "qty": 1
+       },
+       {
+        "item": "559",
+        "qty": 4
+       },
+       {
+        "item": "561",
+        "qty": 3
+       },
+       {
+        "item": "566",
+        "qty": 1
+       }
+      ],
+      "alsoXp": {
+       "Magic": 0.096
+      },
+      "requires": {
+       "all": [
+        {
+         "skill": "Magic",
+         "level": 41
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "id": "prayer_balanced_ensouled_bloodveld_heads_72_magic",
+    "kind": "balanced",
+    "label": "Ensouled bloodveld heads (72 Magic)",
+    "intensity": 3,
+    "note": "About -3.9 gp/XP. Arceuus spellbook; also ~105 Magic XP a head.",
+    "stages": [
+     {
+      "from": 1,
+      "name": "Reanimating bloodveld heads",
+      "xpPerHr": 228800,
+      "xpEach": 1040,
+      "inputs": [
+       {
+        "item": "13496",
+        "qty": 1
+       },
+       {
+        "item": "565",
+        "qty": 1
+       },
+       {
+        "item": "561",
+        "qty": 3
+       },
+       {
+        "item": "566",
+        "qty": 2
+       }
+      ],
+      "alsoXp": {
+       "Magic": 0.1
+      },
+      "requires": {
+       "all": [
+        {
+         "skill": "Magic",
+         "level": 72
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "id": "prayer_fastest_demonic_offering_infernal_ashes_84_magic",
+    "kind": "fastest",
+    "label": "Demonic Offering: infernal ashes (84 Magic)",
+    "intensity": 2,
+    "note": "Three ashes a cast, 600 casts an hour; about -11 gp/XP. Arceuus spellbook.",
+    "stages": [
+     {
+      "from": 1,
+      "name": "Demonic Offering: infernal ashes",
+      "xpPerHr": 594000,
+      "xpEach": 330,
+      "inputs": [
+       {
+        "item": "25778",
+        "qty": 1
+       },
+       {
+        "item": "566",
+        "qty": 0.3333333333333333
+       },
+       {
+        "item": "21880",
+        "qty": 0.3333333333333333
+       }
+      ],
+      "requires": {
+       "all": [
+        {
+         "skill": "Magic",
+         "level": 84
+        }
+       ]
+      }
      }
     ]
    }
@@ -1346,27 +1759,32 @@
       "from": 1,
       "name": "Mahogany Homes (beginner)",
       "xpPerHr": 42500,
+      "costPerHr": 55035,
       "note": "Planks per hour vary by contract tier."
      },
      {
       "from": 20,
       "name": "Mahogany Homes (novice)",
-      "xpPerHr": 87500
+      "xpPerHr": 87500,
+      "costPerHr": 218890
      },
      {
       "from": 50,
       "name": "Mahogany Homes (adept)",
-      "xpPerHr": 140000
+      "xpPerHr": 140000,
+      "costPerHr": 384960
      },
      {
       "from": 70,
       "name": "Mahogany Homes (expert)",
-      "xpPerHr": 197500
+      "xpPerHr": 197500,
+      "costPerHr": 864758
      },
      {
       "from": 80,
       "name": "Shipwrights' workbench: ironwood repair kits",
       "xpPerHr": 360000,
+      "costPerHr": 6590400,
       "note": "Relaxed: up to 29 seconds idle per inventory.",
       "requires": {
        "all": [
@@ -1380,6 +1798,178 @@
       "from": 84,
       "name": "Shipwrights' workbench: rosewood hull parts",
       "xpPerHr": 475000,
+      "costPerHr": 10230000,
+      "requires": {
+       "all": [
+        {
+         "quest": "pandemonium"
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "id": "construction_balanced_teak_benches_then_oak_dungeon_doors",
+    "kind": "balanced",
+    "label": "Teak benches, then oak dungeon doors",
+    "intensity": 3,
+    "note": "Cheaper per XP than mahogany: about 9-10 gp/XP against 13.",
+    "stages": [
+     {
+      "from": 1,
+      "name": "Furniture in your house",
+      "xpPerHr": 30000,
+      "xpEach": 58,
+      "inputs": [
+       {
+        "item": "960",
+        "qty": 2
+       }
+      ],
+      "note": "Estimate: the Wiki gives no rate for this."
+     },
+     {
+      "from": 33,
+      "name": "Oak larders",
+      "xpPerHr": 300000,
+      "xpEach": 480,
+      "inputs": [
+       {
+        "item": "8778",
+        "qty": 8
+       }
+      ]
+     },
+     {
+      "from": 50,
+      "name": "Oak larders (demon butler)",
+      "xpPerHr": 480000,
+      "xpEach": 480,
+      "inputs": [
+       {
+        "item": "8778",
+        "qty": 8
+       }
+      ]
+     },
+     {
+      "from": 66,
+      "name": "Teak garden benches",
+      "xpPerHr": 550000,
+      "xpEach": 540,
+      "inputs": [
+       {
+        "item": "8780",
+        "qty": 6
+       }
+      ],
+      "note": "500-600K typical, up to 700K."
+     },
+     {
+      "from": 74,
+      "name": "Oak dungeon doors",
+      "xpPerHr": 550000,
+      "xpEach": 600,
+      "inputs": [
+       {
+        "item": "8778",
+        "qty": 10
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "construction_afk_shipwrights_hull_parts",
+    "kind": "afk",
+    "label": "Shipwrights' hull parts",
+    "intensity": 2,
+    "note": "Relaxed: up to 29 seconds idle per inventory. Best at Deepfin Point.",
+    "stages": [
+     {
+      "from": 1,
+      "name": "Shipwrights' workbench: wooden hull parts",
+      "xpPerHr": 72500,
+      "costPerHr": 590000,
+      "requires": {
+       "all": [
+        {
+         "quest": "pandemonium"
+        }
+       ]
+      }
+     },
+     {
+      "from": 8,
+      "name": "Shipwrights' workbench: oak hull parts",
+      "xpPerHr": 150000,
+      "costPerHr": 2430000,
+      "requires": {
+       "all": [
+        {
+         "quest": "pandemonium"
+        }
+       ]
+      }
+     },
+     {
+      "from": 23,
+      "name": "Shipwrights' workbench: teak hull parts",
+      "xpPerHr": 225000,
+      "costPerHr": 3466000,
+      "requires": {
+       "all": [
+        {
+         "quest": "pandemonium"
+        }
+       ]
+      }
+     },
+     {
+      "from": 41,
+      "name": "Shipwrights' workbench: mahogany hull parts",
+      "xpPerHr": 350000,
+      "costPerHr": 5308000,
+      "requires": {
+       "all": [
+        {
+         "quest": "pandemonium"
+        }
+       ]
+      }
+     },
+     {
+      "from": 53,
+      "name": "Shipwrights' workbench: camphor hull parts",
+      "xpPerHr": 400000,
+      "costPerHr": 5641000,
+      "requires": {
+       "all": [
+        {
+         "quest": "pandemonium"
+        }
+       ]
+      }
+     },
+     {
+      "from": 75,
+      "name": "Shipwrights' workbench: ironwood hull parts",
+      "xpPerHr": 437500,
+      "costPerHr": 7309000,
+      "requires": {
+       "all": [
+        {
+         "quest": "pandemonium"
+        }
+       ]
+      }
+     },
+     {
+      "from": 84,
+      "name": "Shipwrights' workbench: rosewood hull parts",
+      "xpPerHr": 475000,
+      "costPerHr": 10230000,
       "requires": {
        "all": [
         {
@@ -1422,8 +2012,45 @@
      },
      {
       "from": 62,
-      "name": "Hallowed Sepulchre",
-      "xpPerHr": 100000,
+      "name": "Hallowed Sepulchre (floor 2)",
+      "xpPerHr": 56300,
+      "requires": {
+       "all": [
+        {
+         "quest": "sins_of_the_father"
+        }
+       ]
+      }
+     },
+     {
+      "from": 72,
+      "name": "Hallowed Sepulchre (floor 3)",
+      "xpPerHr": 68900,
+      "requires": {
+       "all": [
+        {
+         "quest": "sins_of_the_father"
+        }
+       ]
+      }
+     },
+     {
+      "from": 77,
+      "name": "Hallowed Sepulchre (floor 4)",
+      "xpPerHr": 79700,
+      "requires": {
+       "all": [
+        {
+         "quest": "sins_of_the_father"
+        }
+       ]
+      }
+     },
+     {
+      "from": 87,
+      "name": "Hallowed Sepulchre (floor 5)",
+      "xpPerHr": 98500,
+      "note": "Up to about 105K at the top.",
       "requires": {
        "all": [
         {
@@ -1536,6 +2163,148 @@
         }
        ]
       }
+     }
+    ]
+   },
+   {
+    "id": "agility_balanced_agility_pyramid_then_hallowed_sepulchre_profit",
+    "kind": "balanced",
+    "label": "Agility Pyramid, then Hallowed Sepulchre (profit)",
+    "intensity": 3,
+    "stages": [
+     {
+      "from": 1,
+      "name": "Draynor rooftop",
+      "xpPerHr": 9500
+     },
+     {
+      "from": 20,
+      "name": "Al Kharid rooftop",
+      "xpPerHr": 11500
+     },
+     {
+      "from": 30,
+      "name": "Agility Pyramid",
+      "xpPerHr": 25000,
+      "costPerHr": -130000,
+      "note": "Gold from the pyramid top; 260K an hour at high levels."
+     },
+     {
+      "from": 52,
+      "name": "Hallowed Sepulchre (floor 1)",
+      "xpPerHr": 45000,
+      "requires": {
+       "all": [
+        {
+         "quest": "sins_of_the_father"
+        }
+       ]
+      }
+     },
+     {
+      "from": 62,
+      "name": "Hallowed Sepulchre (floor 2)",
+      "xpPerHr": 56300,
+      "requires": {
+       "all": [
+        {
+         "quest": "sins_of_the_father"
+        }
+       ]
+      }
+     },
+     {
+      "from": 72,
+      "name": "Hallowed Sepulchre (floor 3)",
+      "xpPerHr": 68900,
+      "requires": {
+       "all": [
+        {
+         "quest": "sins_of_the_father"
+        }
+       ]
+      }
+     },
+     {
+      "from": 77,
+      "name": "Hallowed Sepulchre (floor 4)",
+      "xpPerHr": 79700,
+      "requires": {
+       "all": [
+        {
+         "quest": "sins_of_the_father"
+        }
+       ]
+      }
+     },
+     {
+      "from": 87,
+      "name": "Hallowed Sepulchre (floor 5)",
+      "xpPerHr": 98500,
+      "costPerHr": -1416860,
+      "note": "The Wiki's ~1.4M an hour looting the Grand Coffin; profit on the lower floors isn't counted.",
+      "requires": {
+       "all": [
+        {
+         "quest": "sins_of_the_father"
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "id": "agility_afk_ape_atoll_then_agility_pyramid",
+    "kind": "afk",
+    "label": "Ape Atoll, then Agility Pyramid",
+    "intensity": 2,
+    "stages": [
+     {
+      "from": 1,
+      "name": "Draynor rooftop",
+      "xpPerHr": 9500
+     },
+     {
+      "from": 20,
+      "name": "Al Kharid rooftop",
+      "xpPerHr": 11500
+     },
+     {
+      "from": 30,
+      "name": "Agility Pyramid",
+      "xpPerHr": 25000,
+      "costPerHr": -130000
+     },
+     {
+      "from": 48,
+      "name": "Ape Atoll course",
+      "xpPerHr": 32500,
+      "note": "30-35K at 48, 45-50K later, up to 55K from 75.",
+      "requires": {
+       "all": [
+        {
+         "quest": "monkey_madness_i"
+        }
+       ]
+      }
+     },
+     {
+      "from": 60,
+      "name": "Ape Atoll course",
+      "xpPerHr": 47500,
+      "requires": {
+       "all": [
+        {
+         "quest": "monkey_madness_i"
+        }
+       ]
+      }
+     },
+     {
+      "from": 70,
+      "name": "Agility Pyramid",
+      "xpPerHr": 44000,
+      "costPerHr": -260000
      }
     ]
    }
@@ -1828,6 +2597,356 @@
       "outputs": [
        {
         "item": "12695",
+        "qty": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "herblore_balanced_prayer_potions_restores_and_brews",
+    "kind": "balanced",
+    "label": "Prayer potions, restores and brews",
+    "intensity": 2,
+    "note": "The potions you'll drink yourself; a small loss each (about 200-1,500 gp per potion at Wiki prices).",
+    "stages": [
+     {
+      "from": 1,
+      "name": "Druidic Ritual (quest, 250 XP)",
+      "xpPerHr": 2500,
+      "requires": {
+       "all": [
+        {
+         "quest": "druidic_ritual"
+        }
+       ]
+      }
+     },
+     {
+      "from": 3,
+      "name": "Attack potions",
+      "xpPerHr": 62500,
+      "xpEach": 25,
+      "inputs": [
+       {
+        "item": "91",
+        "qty": 1
+       },
+       {
+        "item": "221",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "121",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 12,
+      "name": "Strength potions",
+      "xpPerHr": 125000,
+      "xpEach": 50,
+      "inputs": [
+       {
+        "item": "95",
+        "qty": 1
+       },
+       {
+        "item": "225",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "115",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 22,
+      "name": "Restore potions",
+      "xpPerHr": 156250,
+      "xpEach": 62.5,
+      "inputs": [
+       {
+        "item": "97",
+        "qty": 1
+       },
+       {
+        "item": "223",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "127",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 38,
+      "name": "Prayer potions",
+      "xpPerHr": 218750,
+      "xpEach": 87.5,
+      "inputs": [
+       {
+        "item": "99",
+        "qty": 1
+       },
+       {
+        "item": "231",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "139",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 63,
+      "name": "Super restores",
+      "xpPerHr": 356000,
+      "xpEach": 142.5,
+      "inputs": [
+       {
+        "item": "3004",
+        "qty": 1
+       },
+       {
+        "item": "223",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "3026",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 81,
+      "name": "Saradomin brews",
+      "xpPerHr": 450000,
+      "xpEach": 180,
+      "inputs": [
+       {
+        "item": "3002",
+        "qty": 1
+       },
+       {
+        "item": "6693",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "6687",
+        "qty": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "herblore_fastest_tick_manipulated_stamina_antifire_and_anti_venom",
+    "kind": "fastest",
+    "label": "Tick-manipulated stamina, antifire and anti-venom",
+    "intensity": 5,
+    "note": "Tick manipulation roughly doubles rates; the Wiki's average is nearer 4,600 potions an hour than the one-tick 5,250.",
+    "stages": [
+     {
+      "from": 1,
+      "name": "Druidic Ritual (quest, 250 XP)",
+      "xpPerHr": 2500,
+      "requires": {
+       "all": [
+        {
+         "quest": "druidic_ritual"
+        }
+       ]
+      }
+     },
+     {
+      "from": 3,
+      "name": "Attack potions",
+      "xpPerHr": 62500,
+      "xpEach": 25,
+      "inputs": [
+       {
+        "item": "91",
+        "qty": 1
+       },
+       {
+        "item": "221",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "121",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 12,
+      "name": "Strength potions",
+      "xpPerHr": 125000,
+      "xpEach": 50,
+      "inputs": [
+       {
+        "item": "95",
+        "qty": 1
+       },
+       {
+        "item": "225",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "115",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 22,
+      "name": "Restore potions",
+      "xpPerHr": 156250,
+      "xpEach": 62.5,
+      "inputs": [
+       {
+        "item": "97",
+        "qty": 1
+       },
+       {
+        "item": "223",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "127",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 45,
+      "name": "Super attack",
+      "xpPerHr": 250000,
+      "xpEach": 100,
+      "inputs": [
+       {
+        "item": "101",
+        "qty": 1
+       },
+       {
+        "item": "221",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "145",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 77,
+      "name": "Stamina potions (1-tick)",
+      "xpPerHr": 535500,
+      "xpEach": 102,
+      "inputs": [
+       {
+        "item": "3016",
+        "qty": 1
+       },
+       {
+        "item": "12640",
+        "qty": 4
+       }
+      ],
+      "outputs": [
+       {
+        "item": "12625",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 84,
+      "name": "Extended antifires (1-tick)",
+      "xpPerHr": 577500,
+      "xpEach": 110,
+      "inputs": [
+       {
+        "item": "2452",
+        "qty": 1
+       },
+       {
+        "item": "11994",
+        "qty": 4
+       }
+      ],
+      "outputs": [
+       {
+        "item": "11951",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 87,
+      "name": "Anti-venom (1-tick)",
+      "xpPerHr": 630000,
+      "xpEach": 120,
+      "inputs": [
+       {
+        "item": "5952",
+        "qty": 1
+       },
+       {
+        "item": "12934",
+        "qty": 20
+       }
+      ],
+      "outputs": [
+       {
+        "item": "12905",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 98,
+      "name": "Extended super antifires (1-tick)",
+      "xpPerHr": 840000,
+      "xpEach": 160,
+      "inputs": [
+       {
+        "item": "21978",
+        "qty": 1
+       },
+       {
+        "item": "11994",
+        "qty": 4
+       }
+      ],
+      "outputs": [
+       {
+        "item": "22209",
         "qty": 1
        }
       ]
@@ -3238,6 +4357,386 @@
        }
       ],
       "note": "Estimate: the Wiki gives no rate for this."
+     }
+    ]
+   },
+   {
+    "id": "fletching_afk_bolts_little_attention",
+    "kind": "afk",
+    "label": "Bolts (little attention)",
+    "intensity": 2,
+    "stages": [
+     {
+      "from": 1,
+      "name": "Headless arrows",
+      "xpPerHr": 45000,
+      "xpEach": 1,
+      "inputs": [
+       {
+        "item": "52",
+        "qty": 1
+       },
+       {
+        "item": "314",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "53",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 46,
+      "name": "Steel bolts",
+      "xpPerHr": 105000,
+      "xpEach": 3.5,
+      "inputs": [
+       {
+        "item": "9378",
+        "qty": 1
+       },
+       {
+        "item": "314",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "9141",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 54,
+      "name": "Mithril bolts",
+      "xpPerHr": 150000,
+      "xpEach": 5,
+      "inputs": [
+       {
+        "item": "9379",
+        "qty": 1
+       },
+       {
+        "item": "314",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "9142",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 61,
+      "name": "Adamant bolts",
+      "xpPerHr": 210000,
+      "xpEach": 7,
+      "inputs": [
+       {
+        "item": "9380",
+        "qty": 1
+       },
+       {
+        "item": "314",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "9143",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 69,
+      "name": "Runite bolts",
+      "xpPerHr": 300000,
+      "xpEach": 10,
+      "inputs": [
+       {
+        "item": "9381",
+        "qty": 1
+       },
+       {
+        "item": "314",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "9144",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 84,
+      "name": "Dragon bolts",
+      "xpPerHr": 360000,
+      "xpEach": 12,
+      "inputs": [
+       {
+        "item": "21930",
+        "qty": 1
+       },
+       {
+        "item": "314",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "21905",
+        "qty": 1
+       }
+      ],
+      "note": "Profitable at Wiki prices."
+     }
+    ]
+   },
+   {
+    "id": "fletching_afk_cutting_longbows_u",
+    "kind": "afk",
+    "label": "Cutting longbows (u)",
+    "intensity": 1,
+    "note": "One click an inventory. About 50% faster with a fletching knife.",
+    "stages": [
+     {
+      "from": 1,
+      "name": "Headless arrows",
+      "xpPerHr": 45000,
+      "xpEach": 1,
+      "inputs": [
+       {
+        "item": "52",
+        "qty": 1
+       },
+       {
+        "item": "314",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "53",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 40,
+      "name": "Willow longbows (u)",
+      "xpPerHr": 74700,
+      "xpEach": 41.5,
+      "inputs": [
+       {
+        "item": "1519",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "58",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 55,
+      "name": "Maple longbows (u)",
+      "xpPerHr": 104940,
+      "xpEach": 58.3,
+      "inputs": [
+       {
+        "item": "1517",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "62",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 70,
+      "name": "Yew longbows (u)",
+      "xpPerHr": 135000,
+      "xpEach": 75,
+      "inputs": [
+       {
+        "item": "1515",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "66",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 85,
+      "name": "Magic longbows (u)",
+      "xpPerHr": 164700,
+      "xpEach": 91.5,
+      "inputs": [
+       {
+        "item": "1513",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "70",
+        "qty": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "fletching_balanced_celastrus_battlestaves_then_redwood_shields",
+    "kind": "balanced",
+    "label": "Celastrus battlestaves, then redwood shields",
+    "intensity": 2,
+    "stages": [
+     {
+      "from": 1,
+      "name": "Headless arrows",
+      "xpPerHr": 45000,
+      "xpEach": 1,
+      "inputs": [
+       {
+        "item": "52",
+        "qty": 1
+       },
+       {
+        "item": "314",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "53",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 40,
+      "name": "Battlestaves (celastrus bark)",
+      "xpPerHr": 110000,
+      "xpEach": 80,
+      "inputs": [
+       {
+        "item": "22935",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "1391",
+        "qty": 1
+       }
+      ],
+      "note": "Slightly profitable; 143K with a fletching knife."
+     },
+     {
+      "from": 92,
+      "name": "Redwood shields",
+      "xpPerHr": 168000,
+      "xpEach": 216,
+      "inputs": [
+       {
+        "item": "19669",
+        "qty": 2
+       }
+      ],
+      "outputs": [
+       {
+        "item": "22266",
+        "qty": 1
+       }
+      ],
+      "note": "193K with a fletching knife."
+     }
+    ]
+   },
+   {
+    "id": "fletching_balanced_vale_totems",
+    "kind": "balanced",
+    "label": "Vale Totems",
+    "intensity": 3,
+    "note": "The Wiki's rates with a fletching knife; minigame rewards aren't counted.",
+    "stages": [
+     {
+      "from": 1,
+      "name": "Headless arrows",
+      "xpPerHr": 45000,
+      "xpEach": 1,
+      "inputs": [
+       {
+        "item": "52",
+        "qty": 1
+       },
+       {
+        "item": "314",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "53",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 25,
+      "name": "Vale Totems: oak longbows (u)",
+      "xpPerHr": 40896,
+      "costPerHr": 17856
+     },
+     {
+      "from": 40,
+      "name": "Vale Totems: willow longbows (u)",
+      "xpPerHr": 91469,
+      "costPerHr": 13824
+     },
+     {
+      "from": 55,
+      "name": "Vale Totems: maple longbows (u)",
+      "xpPerHr": 142986,
+      "costPerHr": 4608
+     },
+     {
+      "from": 70,
+      "name": "Vale Totems: yew longbows (u)",
+      "xpPerHr": 222566,
+      "costPerHr": 52416,
+      "note": "The Wiki says rates from yew are a little lower."
+     },
+     {
+      "from": 85,
+      "name": "Vale Totems: magic longbows (u)",
+      "xpPerHr": 399698,
+      "costPerHr": 375552
+     },
+     {
+      "from": 90,
+      "name": "Vale Totems: redwood hiking staves",
+      "xpPerHr": 441124,
+      "costPerHr": 423936
      }
     ]
    }
@@ -6032,6 +7531,202 @@
       }
      }
     ]
+   },
+   {
+    "id": "cooking_balanced_fish_then_wines",
+    "kind": "balanced",
+    "label": "Fish, then wines",
+    "intensity": 2,
+    "stages": [
+     {
+      "from": 1,
+      "name": "Fish (sardines to salmon)",
+      "xpPerHr": 30000,
+      "note": "Estimate: the Wiki gives no rate for this."
+     },
+     {
+      "from": 30,
+      "name": "Tuna",
+      "xpPerHr": 92500,
+      "xpEach": 100,
+      "inputs": [
+       {
+        "item": "359",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "361",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 40,
+      "name": "Lobsters",
+      "xpPerHr": 142500,
+      "xpEach": 120,
+      "inputs": [
+       {
+        "item": "377",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "379",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 68,
+      "name": "Jugs of wine",
+      "xpPerHr": 490000,
+      "xpEach": 200,
+      "inputs": [
+       {
+        "item": "1987",
+        "qty": 1
+       },
+       {
+        "item": "1937",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "1993",
+        "qty": 1
+       }
+      ],
+      "note": "From 68 no wine goes bad; about -0.4 gp/XP."
+     }
+    ]
+   },
+   {
+    "id": "cooking_afk_fish_then_swordfish_sharks_anglerfish_profit",
+    "kind": "afk",
+    "label": "Fish, then swordfish / sharks / anglerfish (profit)",
+    "intensity": 1,
+    "note": "One click an inventory at the Hosidius clay oven (about 1,365 fish an hour); cooking gauntlets help.",
+    "stages": [
+     {
+      "from": 1,
+      "name": "Fish (sardines to salmon)",
+      "xpPerHr": 30000,
+      "note": "Estimate: the Wiki gives no rate for this."
+     },
+     {
+      "from": 30,
+      "name": "Tuna",
+      "xpPerHr": 92500,
+      "xpEach": 100,
+      "inputs": [
+       {
+        "item": "359",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "361",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 40,
+      "name": "Lobsters",
+      "xpPerHr": 142500,
+      "xpEach": 120,
+      "inputs": [
+       {
+        "item": "377",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "379",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 68,
+      "name": "Monkfish",
+      "xpPerHr": 182500,
+      "xpEach": 150,
+      "inputs": [
+       {
+        "item": "7944",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "7946",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 80,
+      "name": "Sharks",
+      "xpPerHr": 280000,
+      "xpEach": 210,
+      "inputs": [
+       {
+        "item": "383",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "385",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 84,
+      "name": "Anglerfish",
+      "xpPerHr": 317500,
+      "xpEach": 230,
+      "inputs": [
+       {
+        "item": "13439",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "13441",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 91,
+      "name": "Manta rays",
+      "xpPerHr": 292500,
+      "xpEach": 216.3,
+      "inputs": [
+       {
+        "item": "389",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "391",
+        "qty": 1
+       }
+      ]
+     }
+    ]
    }
   ],
   "Firemaking": [
@@ -6304,6 +7999,111 @@
       "from": 90,
       "name": "Campfire: redwood logs",
       "xpPerHr": 232750,
+      "xpEach": 350,
+      "inputs": [
+       {
+        "item": "19669",
+        "qty": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "firemaking_afk_forester_s_campfire_manual",
+    "kind": "afk",
+    "label": "Forester's campfire (manual)",
+    "intensity": 2,
+    "note": "Holding the spacebar: up to 975 logs an hour (665 automatic).",
+    "stages": [
+     {
+      "from": 1,
+      "name": "Campfire: logs",
+      "xpPerHr": 39000,
+      "xpEach": 40,
+      "inputs": [
+       {
+        "item": "1511",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 15,
+      "name": "Campfire: oak logs",
+      "xpPerHr": 58500,
+      "xpEach": 60,
+      "inputs": [
+       {
+        "item": "1521",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 30,
+      "name": "Campfire: willow logs",
+      "xpPerHr": 87750,
+      "xpEach": 90,
+      "inputs": [
+       {
+        "item": "1519",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 45,
+      "name": "Campfire: maple logs",
+      "xpPerHr": 131625,
+      "xpEach": 135,
+      "inputs": [
+       {
+        "item": "1517",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 50,
+      "name": "Campfire: mahogany logs",
+      "xpPerHr": 153562,
+      "xpEach": 157.5,
+      "inputs": [
+       {
+        "item": "6332",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 60,
+      "name": "Campfire: yew logs",
+      "xpPerHr": 197437,
+      "xpEach": 202.5,
+      "inputs": [
+       {
+        "item": "1515",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 75,
+      "name": "Campfire: magic logs",
+      "xpPerHr": 296205,
+      "xpEach": 303.8,
+      "inputs": [
+       {
+        "item": "1513",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 90,
+      "name": "Campfire: redwood logs",
+      "xpPerHr": 341250,
       "xpEach": 350,
       "inputs": [
        {
@@ -6614,7 +8414,7 @@
     "kind": "balanced",
     "label": "Tree runs",
     "intensity": 2,
-    "note": "The Wiki: around 2.4M XP per actively spent hour on full tree runs; each run waits for trees to grow.",
+    "note": "XP per hour of play (5 trees, about 6 minutes a run); each run waits for the trees to grow. The Wiki's ~2.4M an active hour is a full run that adds fruit trees, calquat and celastrus.",
     "stages": [
      {
       "from": 1,
@@ -6625,7 +8425,7 @@
      {
       "from": 15,
       "name": "Oak tree runs",
-      "xpPerHr": 600000,
+      "xpPerHr": 24065,
       "xpEach": 481.3,
       "inputs": [
        {
@@ -6642,7 +8442,7 @@
      {
       "from": 30,
       "name": "Willow tree runs",
-      "xpPerHr": 1500000,
+      "xpPerHr": 74075,
       "xpEach": 1481.5,
       "inputs": [
        {
@@ -6659,7 +8459,7 @@
      {
       "from": 45,
       "name": "Maple tree runs",
-      "xpPerHr": 2000000,
+      "xpPerHr": 172420,
       "xpEach": 3448.4,
       "inputs": [
        {
@@ -6676,7 +8476,7 @@
      {
       "from": 60,
       "name": "Yew tree runs",
-      "xpPerHr": 2400000,
+      "xpPerHr": 357545,
       "xpEach": 7150.9,
       "inputs": [
        {
@@ -6693,7 +8493,7 @@
      {
       "from": 75,
       "name": "Magic tree runs",
-      "xpPerHr": 2400000,
+      "xpPerHr": 695690,
       "xpEach": 13913.8,
       "inputs": [
        {
@@ -6724,7 +8524,7 @@
      {
       "from": 15,
       "name": "Oak tree runs",
-      "xpPerHr": 600000,
+      "xpPerHr": 24065,
       "xpEach": 481.3,
       "inputs": [
        {
@@ -6741,7 +8541,7 @@
      {
       "from": 60,
       "name": "Yew tree runs",
-      "xpPerHr": 2400000,
+      "xpPerHr": 357545,
       "xpEach": 7150.9,
       "inputs": [
        {
@@ -6752,6 +8552,248 @@
       "recurring": {
        "minutesPerRun": 6,
        "hoursToGrow": 6.7,
+       "perRun": 5
+      }
+     }
+    ]
+   },
+   {
+    "id": "farming_balanced_tree_and_fruit_tree_runs",
+    "kind": "balanced",
+    "label": "Tree and fruit tree runs",
+    "intensity": 2,
+    "note": "Fruit trees add about 40% more XP per run for a few extra minutes; payments to the farmers aren't counted.",
+    "stages": [
+     {
+      "from": 1,
+      "name": "Allotments / herbs (until 15)",
+      "xpPerHr": 5000,
+      "note": "Estimate: the Wiki gives no rate for this."
+     },
+     {
+      "from": 15,
+      "name": "Oak tree runs",
+      "xpPerHr": 24065,
+      "xpEach": 481.3,
+      "inputs": [
+       {
+        "item": "5370",
+        "qty": 1
+       }
+      ],
+      "recurring": {
+       "minutesPerRun": 6,
+       "hoursToGrow": 3.3,
+       "perRun": 5
+      }
+     },
+     {
+      "from": 27,
+      "name": "Oak and apple tree runs",
+      "xpPerHr": 26520,
+      "xpEach": 795.6,
+      "inputs": [
+       {
+        "item": "5370",
+        "qty": 1
+       },
+       {
+        "item": "5496",
+        "qty": 0.247
+       }
+      ],
+      "recurring": {
+       "minutesPerRun": 9,
+       "hoursToGrow": 3.3,
+       "perRun": 5
+      }
+     },
+     {
+      "from": 30,
+      "name": "Willow and apple tree runs",
+      "xpPerHr": 62107,
+      "xpEach": 1863.2,
+      "inputs": [
+       {
+        "item": "5371",
+        "qty": 1
+       },
+       {
+        "item": "5496",
+        "qty": 0.3
+       }
+      ],
+      "recurring": {
+       "minutesPerRun": 9,
+       "hoursToGrow": 4,
+       "perRun": 5
+      }
+     },
+     {
+      "from": 39,
+      "name": "Willow and orange tree runs",
+      "xpPerHr": 75250,
+      "xpEach": 2257.5,
+      "inputs": [
+       {
+        "item": "5371",
+        "qty": 1
+       },
+       {
+        "item": "5498",
+        "qty": 0.3
+       }
+      ],
+      "recurring": {
+       "minutesPerRun": 9,
+       "hoursToGrow": 4,
+       "perRun": 5
+      }
+     },
+     {
+      "from": 45,
+      "name": "Maple and orange tree runs",
+      "xpPerHr": 149177,
+      "xpEach": 4475.3,
+      "inputs": [
+       {
+        "item": "5372",
+        "qty": 1
+       },
+       {
+        "item": "5498",
+        "qty": 0.397
+       }
+      ],
+      "recurring": {
+       "minutesPerRun": 9,
+       "hoursToGrow": 5.3,
+       "perRun": 5
+      }
+     },
+     {
+      "from": 51,
+      "name": "Maple and pineapple tree runs",
+      "xpPerHr": 178357,
+      "xpEach": 5350.7,
+      "inputs": [
+       {
+        "item": "5372",
+        "qty": 1
+       },
+       {
+        "item": "5500",
+        "qty": 0.397
+       }
+      ],
+      "recurring": {
+       "minutesPerRun": 9,
+       "hoursToGrow": 5.3,
+       "perRun": 5
+      }
+     },
+     {
+      "from": 57,
+      "name": "Maple and papaya tree runs",
+      "xpPerHr": 199380,
+      "xpEach": 5981.4,
+      "inputs": [
+       {
+        "item": "5372",
+        "qty": 1
+       },
+       {
+        "item": "5501",
+        "qty": 0.397
+       }
+      ],
+      "recurring": {
+       "minutesPerRun": 9,
+       "hoursToGrow": 5.3,
+       "perRun": 5
+      }
+     },
+     {
+      "from": 60,
+      "name": "Yew and papaya tree runs",
+      "xpPerHr": 345340,
+      "xpEach": 10360.2,
+      "inputs": [
+       {
+        "item": "5373",
+        "qty": 1
+       },
+       {
+        "item": "5501",
+        "qty": 0.503
+       }
+      ],
+      "recurring": {
+       "minutesPerRun": 9,
+       "hoursToGrow": 6.7,
+       "perRun": 5
+      }
+     },
+     {
+      "from": 68,
+      "name": "Yew and palm tree runs",
+      "xpPerHr": 414573,
+      "xpEach": 12437.2,
+      "inputs": [
+       {
+        "item": "5373",
+        "qty": 1
+       },
+       {
+        "item": "5502",
+        "qty": 0.503
+       }
+      ],
+      "recurring": {
+       "minutesPerRun": 9,
+       "hoursToGrow": 6.7,
+       "perRun": 5
+      }
+     },
+     {
+      "from": 75,
+      "name": "Magic and palm tree runs",
+      "xpPerHr": 673987,
+      "xpEach": 20219.6,
+      "inputs": [
+       {
+        "item": "5374",
+        "qty": 1
+       },
+       {
+        "item": "5502",
+        "qty": 0.6
+       }
+      ],
+      "recurring": {
+       "minutesPerRun": 9,
+       "hoursToGrow": 8,
+       "perRun": 5
+      }
+     },
+     {
+      "from": 81,
+      "name": "Magic and dragonfruit tree runs",
+      "xpPerHr": 820293,
+      "xpEach": 24608.8,
+      "inputs": [
+       {
+        "item": "5374",
+        "qty": 1
+       },
+       {
+        "item": "22866",
+        "qty": 0.6
+       }
+      ],
+      "recurring": {
+       "minutesPerRun": 9,
+       "hoursToGrow": 8,
        "perRun": 5
       }
      }

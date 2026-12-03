@@ -427,6 +427,25 @@ export function plan(goals, d) {
     if (!track) { warnings.push(`No training data for ${skill}.`); sim.xp[skill] = toXp; return; }
     let e = estimate(track, fromXp, toXp, items, { account: sim, ctx: reqCtx, others: training.skills[skill] || [] });
     let used = track;
+    // Several tracks of the same kind (several Balanced or AFK ways to train): take the quickest overall, counting
+    // what a track costs (or makes) as time at the best money maker. Never a more demanding track than you chose:
+    // Balanced looks at peers up to intensity 3, AFK only as relaxed as its own. Fastest keeps its fastest method
+    // (it gives way only when you can't afford it, below), and a skill you've swapped yourself keeps your choice.
+    if (skill !== 'Slayer' && track.kind !== 'fastest' && !swaps.some(w => w.skill === skill)) {
+      const cap = track.kind === 'balanced' ? Math.max(track.intensity ?? 9, 3) : (track.intensity ?? 9);
+      const peers = (training.skills[skill] || []).filter(t => t.id !== track.id && t.kind === track.kind && (t.intensity ?? 9) <= cap
+        && !(hideWild && t.stages.some(st => st.wilderness)));
+      if (peers.length) {
+        const rate = Math.max(1, moneyMakers()[0]?.gpPerHr || 0);
+        const total = est => est.blocked ? Infinity : est.hours + est.gp / rate;
+        let best = total(e);
+        for (const p of peers) {
+          const ep = estimate(p, fromXp, toXp, items, { account: sim, ctx: reqCtx, others: training.skills[skill] || [] });
+          const t = total(ep);
+          if (t < best - 0.5) { best = t; used = p; e = ep; }
+        }
+      }
+    }
     if (e.blocked) {
       // Blocked by a quest on the method: do it first if it's a small one (no unfinished quests
       // before it, and not one we're already in the middle of); otherwise use another track.
