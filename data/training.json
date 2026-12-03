@@ -4798,6 +4798,32 @@
         }
        ]
       }
+     },
+     {
+      "from": 89,
+      "name": "Rune dart tips",
+      "xpPerHr": 79500,
+      "xpEach": 75,
+      "inputs": [
+       {
+        "item": "2363",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "824",
+        "qty": 10
+       }
+      ],
+      "note": "Usually a loss: ten rune dart tips tend to sell for less than the runite bar (the cost here follows live prices).",
+      "requires": {
+       "all": [
+        {
+         "quest": "the_tourist_trap"
+        }
+       ]
+      }
      }
     ]
    }

@@ -483,6 +483,8 @@ SKILLS = {
             S(34, "Steel dart tips", 39750, each=37.5, inp={"Steel bar": 1}, out={"Steel dart tip": 10}, quest=["The Tourist Trap"]),
             S(54, "Mithril dart tips", 53000, each=50, inp={"Mithril bar": 1}, out={"Mithril dart tip": 10}, quest=["The Tourist Trap"]),
             S(74, "Adamant dart tips", 66250, each=62.5, inp={"Adamantite bar": 1}, out={"Adamant dart tip": 10}, quest=["The Tourist Trap"]),
+            S(89, "Rune dart tips", 79500, each=75, inp={"Runite bar": 1}, out={"Rune dart tip": 10}, quest=["The Tourist Trap"],
+              note="Usually a loss: ten rune dart tips tend to sell for less than the runite bar (the cost here follows live prices)."),
         ]),
     ],
     "Fishing": [
