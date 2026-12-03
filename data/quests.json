@@ -1,6 +1,6 @@
 {
  "meta": {
-  "description": "Quests and miniquests with their requirements (skills, prerequisite quests, quest points, combat level), quest points and fixed XP rewards (not lamps) awarded, and the recommended combat level, from the Wiki's Quest details. Imported by scripts/import_quests.py; milestones are curated by hand."
+  "description": "Quests and miniquests with their requirements (skills, prerequisite quests, quest points, combat level), quest points and fixed XP rewards (not lamps) awarded, the recommended combat level, and a recommended Agility level as a requirement, from the Wiki's Quest details. Imported by scripts/import_quests.py; milestones are curated by hand."
  },
  "quests": {
   "a_kingdom_divided": {
@@ -129,7 +129,16 @@
   "a_porcine_of_interest": {
    "name": "A Porcine of Interest",
    "miniquest": false,
-   "requires": null,
+   "requires": {
+    "all": [
+     {
+      "skill": "Agility",
+      "level": 31,
+      "boostable": true,
+      "recommended": true
+     }
+    ]
+   },
    "questPoints": 1,
    "xp": {
     "Slayer": 1000
@@ -766,6 +775,12 @@
    "miniquest": false,
    "requires": {
     "all": [
+     {
+      "skill": "Agility",
+      "level": 50,
+      "boostable": true,
+      "recommended": true
+     },
      {
       "quest": "prince_ali_rescue"
      },
@@ -1645,6 +1660,12 @@
       "boostable": true
      },
      {
+      "skill": "Agility",
+      "level": 44,
+      "boostable": true,
+      "recommended": true
+     },
+     {
       "quest": "druidic_ritual"
      },
      {
@@ -1671,6 +1692,12 @@
       "skill": "Hunter",
       "level": 27,
       "boostable": true
+     },
+     {
+      "skill": "Agility",
+      "level": 25,
+      "boostable": true,
+      "recommended": true
      }
     ]
    },
@@ -1952,6 +1979,12 @@
       "level": 53
      },
      {
+      "skill": "Agility",
+      "level": 54,
+      "boostable": true,
+      "recommended": true
+     },
+     {
       "quest": "pandemonium"
      }
     ]
@@ -2162,8 +2195,9 @@
     "all": [
      {
       "skill": "Agility",
-      "level": 25,
-      "boostable": true
+      "level": 58,
+      "boostable": true,
+      "recommended": true
      },
      {
       "skill": "Cooking",
@@ -2251,6 +2285,12 @@
       "skill": "Crafting",
       "level": 35,
       "boostable": true
+     },
+     {
+      "skill": "Agility",
+      "level": 15,
+      "boostable": true,
+      "recommended": true
      },
      {
       "quest": "priest_in_peril"
@@ -2431,6 +2471,12 @@
    "miniquest": false,
    "requires": {
     "all": [
+     {
+      "skill": "Agility",
+      "level": 35,
+      "boostable": true,
+      "recommended": true
+     },
      {
       "quest": "gertrude_s_cat"
      }
@@ -3251,6 +3297,12 @@
    "requires": {
     "all": [
      {
+      "skill": "Agility",
+      "level": 75,
+      "boostable": true,
+      "recommended": true
+     },
+     {
       "quest": "mourning_s_end_part_i"
      },
      {
@@ -3370,7 +3422,16 @@
   "observatory_quest": {
    "name": "Observatory Quest",
    "miniquest": false,
-   "requires": null,
+   "requires": {
+    "all": [
+     {
+      "skill": "Agility",
+      "level": 23,
+      "boostable": true,
+      "recommended": true
+     }
+    ]
+   },
    "questPoints": 2,
    "xp": {
     "Crafting": 2250
@@ -3392,6 +3453,12 @@
       "skill": "Woodcutting",
       "level": 50,
       "boostable": true
+     },
+     {
+      "skill": "Agility",
+      "level": 50,
+      "boostable": true,
+      "recommended": true
      },
      {
       "quest": "the_fremennik_trials"
@@ -5175,8 +5242,9 @@
     "all": [
      {
       "skill": "Agility",
-      "level": 15,
-      "boostable": true
+      "level": 53,
+      "boostable": true,
+      "recommended": true
      },
      {
       "skill": "Cooking",
@@ -5973,6 +6041,12 @@
       "boostable": true
      },
      {
+      "skill": "Agility",
+      "level": 40,
+      "boostable": true,
+      "recommended": true
+     },
+     {
       "quest": "the_fremennik_trials"
      }
     ]
@@ -5989,7 +6063,16 @@
   "the_fremennik_trials": {
    "name": "The Fremennik Trials",
    "miniquest": false,
-   "requires": null,
+   "requires": {
+    "all": [
+     {
+      "skill": "Agility",
+      "level": 48,
+      "boostable": true,
+      "recommended": true
+     }
+    ]
+   },
    "questPoints": 3,
    "xp": {
     "Agility": 2812.4,
@@ -6860,6 +6943,12 @@
       "boostable": true
      },
      {
+      "skill": "Agility",
+      "level": 50,
+      "boostable": true,
+      "recommended": true
+     },
+     {
       "quest": "biohazard"
      },
      {
@@ -6960,8 +7049,9 @@
      },
      {
       "skill": "Agility",
-      "level": 25,
-      "boostable": true
+      "level": 39,
+      "boostable": true,
+      "recommended": true
      },
      {
       "skill": "Herblore",

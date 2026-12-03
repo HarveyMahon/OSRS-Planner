@@ -199,7 +199,18 @@ def main():
         q = doc["quests"].setdefault(qid, {k: v for k, v in old["quests"].get(qid, {}).items() if k in ("milestones",)})
         q["name"] = t
         q["miniquest"] = t in quests["miniquests"] and t not in quests["quests"]
-        reqs = [{"skill": s, "level": v["level"], **({"boostable": True} if v["boostable"] else {})} for s, v in skills.items()]
+        # a recommended Agility level counts as a requirement (shortcuts, obstacles); not lines about fast travel
+        rec_agi = 0
+        for line in (template_param(text, "Quest details", "recommended") or "").split("\n"):
+            if re.search(r"fast travel|fairy ?ring|fairycode|with less than", line, re.I):
+                continue
+            m = re.search(r"\{\{\s*SCP\s*\|\s*Agility\s*\|\s*(\d+)", line, re.I)
+            if m:
+                rec_agi = max(rec_agi, int(m.group(1))); break
+        if rec_agi and skills.get("Agility", {}).get("level", 0) < rec_agi:
+            skills["Agility"] = {"level": rec_agi, "boostable": True, "recommended": True}
+        reqs = [{"skill": s, "level": v["level"], **({"boostable": True} if v["boostable"] else {}),
+                 **({"recommended": True} if v.get("recommended") else {})} for s, v in skills.items()]
         reqs += alternatives
         reqs += [{"quest": slug(p)} for p in prereqs]
         if qp: reqs.append({"questPoints": qp})
@@ -223,7 +234,7 @@ def main():
         parsed += 1
     doc["quests"] = dict(sorted(doc["quests"].items(), key=lambda kv: kv[1]["name"]))
     doc["meta"]["description"] = ("Quests and miniquests with their requirements (skills, prerequisite quests, quest points, "
-                                  "combat level), quest points and fixed XP rewards (not lamps) awarded, and the recommended combat level, from the Wiki's Quest details. Imported by "
+                                  "combat level), quest points and fixed XP rewards (not lamps) awarded, the recommended combat level, and a recommended Agility level as a requirement, from the Wiki's Quest details. Imported by "
                                   "scripts/import_quests.py; milestones are curated by hand.")
     path.write_text(json.dumps(doc, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"Done. {requests_made} Wiki requests. {parsed} quests parsed ({len(no_details)} without a Quest details box).")

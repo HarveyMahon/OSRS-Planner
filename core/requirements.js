@@ -101,7 +101,7 @@ export function unmet(req, account, ctx = {}) {
 export function describe(req, names = {}) {
   if (req.any) return req.any.map(r => describe(r, names)).join(' or ');
   if (req.all) return req.all.map(r => describe(r, names)).join(', ');
-  if (req.skill) return `${req.skill} ${req.level}`;
+  if (req.skill) return `${req.skill} ${req.level}${req.recommended ? " (recommended)" : ""}`;
   if (req.combatLevel) return `Combat ${req.combatLevel}`;
   if (req.quest) return (names.quests?.[req.quest]?.name ?? req.quest) + (req.milestone ? ` (${req.milestone})` : '');
   if (req.diary) return `${req.tier} ${req.diary} diary`;
