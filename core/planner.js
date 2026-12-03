@@ -333,20 +333,22 @@ export function plan(goals, d) {
   // Quests that would unlock a much better money maker: for a big enough sum, do the quest chain first when its
   // hours plus making the money at the better rate beat making it now. Only chains whose skill requirements you
   // already meet (no training detours).
+  // Adds q and the quests before it (in order) to `out`; false if one needs a skill level you don't have.
+  function questChain(q, out) {
+    if (sim.quests[q] === 'complete' || out.has(q)) return true;
+    if (!quests[q] || doing.has(q)) return false;
+    for (const r of quests[q].requires?.all || []) {
+      if (r.quest) { if (!questChain(r.quest, out)) return false; }
+      else if (r.skill && levelForXp(sim.xp[r.skill] || 0) < r.level) return false;
+    }
+    out.add(q); return true;
+  }
+
   function questDetour(left, reason) {
     if (!rateAt || left < 30e6) return;
     const now = moneyMakers()[0]?.gpPerHr || 0;
     if (!now) return;
-    // adds q and the quests before it (in order) to `out`; false if one needs a skill level you don't have
-    const chainOf = (q, out) => {
-      if (sim.quests[q] === 'complete' || out.has(q)) return true;
-      if (!quests[q] || doing.has(q)) return false;
-      for (const r of quests[q].requires?.all || []) {
-        if (r.quest) { if (!chainOf(r.quest, out)) return false; }
-        else if (r.skill && levelForXp(sim.xp[r.skill] || 0) < r.level) return false;
-      }
-      out.add(q); return true;
-    };
+    const chainOf = questChain;
     let best = null;
     for (const b of bosses) {
       if (b.category === 'misc' || b.moneyMaker === false || b.taskOnly || (hideWild && b.wilderness)) continue;
@@ -438,11 +440,28 @@ export function plan(goals, d) {
       if (peers.length) {
         const rate = Math.max(1, moneyMakers()[0]?.gpPerHr || 0);
         const total = est => est.blocked ? Infinity : est.hours + est.gp / rate;
-        let best = total(e);
+        let best = total(e), unlock = null;
         for (const p of peers) {
-          const ep = estimate(p, fromXp, toXp, items, { account: sim, ctx: reqCtx, others: training.skills[skill] || [] });
-          const t = total(ep);
-          if (t < best - 0.5) { best = t; used = p; e = ep; }
+          let ep = estimate(p, fromXp, toXp, items, { account: sim, ctx: reqCtx, others: training.skills[skill] || [] });
+          let t = total(ep), chain = null;
+          // needs quests (e.g. a minigame's miniquest)? also count doing them first, if you can do the chain now
+          // (a locked stage may otherwise just borrow another track's method)
+          {
+            const need = [...new Set(p.stages.filter(st => st.from < levelForXp(toXp, { virtual: true }))
+              .flatMap(st => (st.requires?.all || []).filter(r => r.quest && sim.quests[r.quest] !== 'complete').map(r => r.quest)))];
+            const c = new Set();
+            if (need.length && need.every(q => questChain(q, c))) {
+              const qs = { ...sim.quests }; for (const q of c) qs[q] = 'complete';
+              const eq = estimate(p, fromXp, toXp, items, { account: { ...sim, quests: qs }, ctx: reqCtx, others: training.skills[skill] || [] });
+              const tq = total(eq) + [...c].reduce((h, q) => h + questHours(quests[q]), 0);
+              if (tq < t) { ep = eq; t = tq; chain = c; }
+            }
+          }
+          if (t < best - 0.5) { best = t; used = p; e = ep; unlock = chain; }
+        }
+        if (unlock) {
+          for (const q of unlock) doQuestNow(q, { pulledFor: `unlocks ${used.label} for ${skill}` });
+          e = estimate(used, fromXp, toXp, items, { account: sim, ctx: reqCtx, others: training.skills[skill] || [] });
         }
       }
     }

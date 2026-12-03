@@ -743,6 +743,7 @@ SKILLS["Cooking"] += [
     ], note="One click an inventory at the Hosidius clay oven (about 1,365 fish an hour); cooking gauntlets help."),
 ]
 
+VALE = [{"quest": "vale_totems_miniquest"}]   # the miniquest needs Children of the Sun and 20 Fletching
 SKILLS["Fletching"] += [
     # P2P Fletching training: bolts at 3,000 sets of 10 an hour; little attention (like darts)
     T("afk", "Bolts (little attention)", 2, [
@@ -766,16 +767,16 @@ SKILLS["Fletching"] += [
         S(40, "Battlestaves (celastrus bark)", 110000, each=80, inp={"Celastrus bark": 1}, out={"Battlestaff": 1}, note="Slightly profitable; 143K with a fletching knife."),
         S(92, "Redwood shields", 168000, each=216, inp={"Redwood logs": 2}, out={"Redwood shield": 1}, note="193K with a fletching knife."),
     ]),
-    # Vale Totems (Auburnvale): full loops with a log basket and fletching knife; the Wiki's GP/hr is the logs used
+# Vale Totems (Auburnvale): full loops with a log basket and fletching knife; the Wiki's GP/hr is the logs used
     T("balanced", "Vale Totems", 3, [
         S(1, "Headless arrows", 45000, each=1, inp={"Arrow shaft": 1, "Feather": 1}, out={"Headless arrow": 1}),
-        S(25, "Vale Totems: oak longbows (u)", 40896, cost=17856),
-        S(40, "Vale Totems: willow longbows (u)", 91469, cost=13824),
-        S(55, "Vale Totems: maple longbows (u)", 142986, cost=4608),
-        S(70, "Vale Totems: yew longbows (u)", 222566, cost=52416, note="The Wiki says rates from yew are a little lower."),
-        S(85, "Vale Totems: magic longbows (u)", 399698, cost=375552),
-        S(90, "Vale Totems: redwood hiking staves", 441124, cost=423936),
-    ], note="The Wiki's rates with a fletching knife; minigame rewards aren't counted."),
+        S(25, "Vale Totems: oak longbows (u)", 40896, cost=17856, req=VALE),
+        S(40, "Vale Totems: willow longbows (u)", 91469, cost=13824, req=VALE),
+        S(55, "Vale Totems: maple longbows (u)", 142986, cost=4608, req=VALE),
+        S(70, "Vale Totems: yew longbows (u)", 222566, cost=52416, req=VALE, note="The Wiki says rates from yew are a little lower."),
+        S(85, "Vale Totems: magic longbows (u)", 399698, cost=375552, req=VALE),
+        S(90, "Vale Totems: redwood hiking staves", 441124, cost=423936, req=VALE),
+    ], note="Needs the Vale Totems miniquest (Children of the Sun, 20 Fletching). The Wiki's rates with a fletching knife; minigame rewards aren't counted."),
 ]
 
 SKILLS["Construction"] += [

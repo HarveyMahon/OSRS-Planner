@@ -4677,7 +4677,7 @@
     "kind": "balanced",
     "label": "Vale Totems",
     "intensity": 3,
-    "note": "The Wiki's rates with a fletching knife; minigame rewards aren't counted.",
+    "note": "Needs the Vale Totems miniquest (Children of the Sun, 20 Fletching). The Wiki's rates with a fletching knife; minigame rewards aren't counted.",
     "stages": [
      {
       "from": 1,
@@ -4705,38 +4705,80 @@
       "from": 25,
       "name": "Vale Totems: oak longbows (u)",
       "xpPerHr": 40896,
-      "costPerHr": 17856
+      "costPerHr": 17856,
+      "requires": {
+       "all": [
+        {
+         "quest": "vale_totems_miniquest"
+        }
+       ]
+      }
      },
      {
       "from": 40,
       "name": "Vale Totems: willow longbows (u)",
       "xpPerHr": 91469,
-      "costPerHr": 13824
+      "costPerHr": 13824,
+      "requires": {
+       "all": [
+        {
+         "quest": "vale_totems_miniquest"
+        }
+       ]
+      }
      },
      {
       "from": 55,
       "name": "Vale Totems: maple longbows (u)",
       "xpPerHr": 142986,
-      "costPerHr": 4608
+      "costPerHr": 4608,
+      "requires": {
+       "all": [
+        {
+         "quest": "vale_totems_miniquest"
+        }
+       ]
+      }
      },
      {
       "from": 70,
       "name": "Vale Totems: yew longbows (u)",
       "xpPerHr": 222566,
       "costPerHr": 52416,
-      "note": "The Wiki says rates from yew are a little lower."
+      "note": "The Wiki says rates from yew are a little lower.",
+      "requires": {
+       "all": [
+        {
+         "quest": "vale_totems_miniquest"
+        }
+       ]
+      }
      },
      {
       "from": 85,
       "name": "Vale Totems: magic longbows (u)",
       "xpPerHr": 399698,
-      "costPerHr": 375552
+      "costPerHr": 375552,
+      "requires": {
+       "all": [
+        {
+         "quest": "vale_totems_miniquest"
+        }
+       ]
+      }
      },
      {
       "from": 90,
       "name": "Vale Totems: redwood hiking staves",
       "xpPerHr": 441124,
-      "costPerHr": 423936
+      "costPerHr": 423936,
+      "requires": {
+       "all": [
+        {
+         "quest": "vale_totems_miniquest"
+        }
+       ]
+      }
      }
     ]
    }
