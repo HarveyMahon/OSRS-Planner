@@ -1,6 +1,6 @@
 // Goal planner: turns goals into an ordered list of steps.
 //
-// Goal = { type: 'level', skill, level } | { type: 'maxcape' } | { type: 'quest', id }
+// Goal = { type: 'level', skill, level } | { type: 'maxcape' } | { type: 'quest', id } | { type: 'questcape' } | { type: 'diarycape' }
 //      | { type: 'kc', bossId, n } | { type: 'milestone', bossId } | { type: 'gp', amount }
 //
 // 1. Goals expand into requirements: a quest pulls in its prerequisite quests and levels, a
@@ -18,7 +18,7 @@
 // gp on a step: positive = it costs that much, negative = it earns that much.
 
 import { SKILLS, xpForLevel, levelForXp, MAX_LEVEL } from './xp.js';
-import { isMet, describe, unmet, questPoints } from './requirements.js';
+import { isMet, describe, unmet, questPoints, combatLevel } from './requirements.js';
 import { estimate, stageAt } from './training.js';
 import { bossMethod, guideMethod, setupOf, gearCost, gearEntry, viableRate } from './money.js';
 import { withoutCombatLevels, GP_TIERS } from './rates.js';
@@ -81,7 +81,7 @@ export function applySwaps(track, swaps, training, skill) {
 }
 
 export function plan(goals, d) {
-  const { items, training, quests, bosses, methods, intensity = 'balanced', swaps = [], setupChoices = {}, gpChoices = {}, hideWild = false, slayer = null, order: userOrder = null, rates = null, rateAt = null } = d;
+  const { items, training, quests, bosses, methods, intensity = 'balanced', swaps = [], setupChoices = {}, gpChoices = {}, hideWild = false, slayer = null, order: userOrder = null, rates = null, rateAt = null, diaries: diaryData = null } = d;
   // Your kill rates (core/rates.js): a boss setup's kills/hr for you, standing in for its recommended combat levels
   const rateOf = (b, s) => rates?.[b.id]?.setups?.[s.id] || null;
   const methodOf = (b, setupId) => { const r = rateOf(b, setupOf(b, setupId)); return bossMethod(b, items, { setupId, override: r ? { unitsPerHr: r.kph } : undefined }); };
@@ -143,7 +143,7 @@ export function plan(goals, d) {
     if (req.combatLevel) { combatNeeds.push(req.combatLevel); return; }
     if (req.prayer) { if (isMet(req, sim, reqCtx)) return; warnings.push(`Needs the ${req.prayer} prayer unlocked, which the planner doesn't plan for.`); return; }
     if (req.totalLevel) { if (isMet(req, sim, reqCtx)) return; warnings.push(`Needs total level ${req.totalLevel}, which the planner doesn't plan for.`); return; }
-    if (req.diary) warnings.push(`Needs the ${req.tier} ${req.diary} diary, which the planner doesn't plan yet.`);
+    if (req.diary) { if (diaryData) addDiary(req.diary, req.tier, depth + 1); else warnings.push(`Needs the ${req.tier} ${req.diary} diary, which the planner doesn't plan yet.`); }
   }
   const milestonesQP = [], combatNeeds = [];
   // owning an item, or one that can only be made from it (an Infernal cape means you had a Fire cape)
@@ -163,6 +163,23 @@ export function plan(goals, d) {
     currentQuest = outer;
     for (const n of q.requirementNotes || []) warnings.push(`${q.name}: also needs ${n}`);
     milestones.push({ kind: 'quest', id, needs, goal: currentGoal });
+  }
+
+  // An achievement diary tier (and the tiers below it): its levels and quests, like a quest. What the planner
+  // can't plan for (bosses to kill, minigame points, started quests) is listed as a warning.
+  const DIARY_TIERS = ['easy', 'medium', 'hard', 'elite'];
+  const DIARY_HOURS = { easy: 1, medium: 2, hard: 3, elite: 4 };       // rough: the Wiki gives no times
+  const diaryName = id => { const [r, t] = id.split(':'); return `${diaryData?.diaries?.[r]?.name || r} ${t[0].toUpperCase() + t.slice(1)} diary`; };
+  function addDiary(region, tier, depth = 0) {
+    const id = `${region}:${tier}`, key = 'd:' + id;
+    if (seen.has(key) || sim.diaries.has(id)) return;
+    const t = diaryData?.diaries?.[region]?.tiers?.[tier];
+    if (!t) { warnings.push(`Unknown diary: ${id}`); return; }
+    for (const lower of DIARY_TIERS.slice(0, DIARY_TIERS.indexOf(tier))) addDiary(region, lower, depth);
+    seen.add(key);
+    const needs = {};
+    needsOf(t.requires, needs, depth);
+    milestones.push({ kind: 'diary', id, needs, goal: currentGoal });
   }
 
   function addKc(bossId, n, depth = 0) {
@@ -235,13 +252,23 @@ export function plan(goals, d) {
   const addedForQp = [];
   let currentGoal = null;
   const goalKey = (g, i) => g.type === 'quest' ? 'q:' + g.id : g.type === 'kc' || g.type === 'milestone' ? 'k:' + g.bossId
-    : g.type === 'level' ? 'lvl:' + g.skill : g.type === 'maxcape' ? 'maxcape' : 'gp:' + i;
+    : g.type === 'level' ? 'lvl:' + g.skill : ['maxcape', 'questcape', 'diarycape'].includes(g.type) ? g.type : 'gp:' + i;
   const gkeys = goals.map(goalKey);
   for (const [gi, g] of goals.entries()) {
     currentGoal = gkeys[gi];
     if (g.type === 'level') finalLevels[g.skill] = Math.max(finalLevels[g.skill] || 0, g.level);
     else if (g.type === 'maxcape') SKILLS.forEach(s => { finalLevels[s] = Math.max(finalLevels[s] || 0, MAX_LEVEL); });
     else if (g.type === 'quest') { checkDoneQuest(g.id); addQuest(g.id); }
+    else if (g.type === 'questcape') {
+      // quests that need quest points go last (fewest needed first), so the points are there by then
+      const qpNeed = q => (q.requires?.all || []).reduce((n, r) => Math.max(n, r.questPoints || 0), 0);
+      const ids = Object.keys(quests).filter(id => !quests[id].miniquest).sort((a, b) => qpNeed(quests[a]) - qpNeed(quests[b]));
+      for (const id of ids) { checkDoneQuest(id); addQuest(id); }
+    }
+    else if (g.type === 'diarycape') {
+      if (!diaryData) warnings.push('No diary data loaded.');
+      else for (const t of DIARY_TIERS) for (const r of Object.keys(diaryData.diaries)) addDiary(r, t);
+    }
     else if (g.type === 'kc') addKc(g.bossId, g.n);
     else if (g.type === 'milestone') {
       const b = bossById(g.bossId);
@@ -334,14 +361,43 @@ export function plan(goals, d) {
   // hours plus making the money at the better rate beat making it now. Only chains whose skill requirements you
   // already meet (no training detours).
   // Adds q and the quests before it (in order) to `out`; false if one needs a skill level you don't have.
+  // (Quests whose recommended combat is above 50 wait until you have it; 50 and below are ignored: those
+  // fights are fine at low combat, e.g. Fight Arena.)
   function questChain(q, out) {
     if (sim.quests[q] === 'complete' || out.has(q)) return true;
     if (!quests[q] || doing.has(q)) return false;
+    if (tooWeakFor(q)) return false;
     for (const r of quests[q].requires?.all || []) {
       if (r.quest) { if (!questChain(r.quest, out)) return false; }
       else if (r.skill && levelForXp(sim.xp[r.skill] || 0) < r.level) return false;
     }
     out.add(q); return true;
+  }
+
+  const COMBAT_GATE = 50;
+  const tooWeakFor = q => (quests[q]?.recommendedCombat || 0) > COMBAT_GATE && combatLevel(sim.xp) < quests[q].recommendedCombat;
+  // Before a quest you need whose recommended combat is above 50: train melee (Attack, Strength, Defence evenly,
+  // Hitpoints coming with them) until your combat level reaches it.
+  function trainCombatFor(q) {
+    const want = quests[q]?.recommendedCombat || 0;
+    if (want > COMBAT_GATE) trainCombatTo(want);
+  }
+  function trainCombatTo(want) {
+    if (combatLevel(sim.xp) >= want) return;
+    const lv = { Attack: 0, Strength: 0, Defence: 0 };
+    for (const k in lv) lv[k] = levelForXp(sim.xp[k] || 0);
+    const xpAt = () => {
+      const x = { ...sim.xp }; let added = 0;
+      for (const k in lv) { const t = Math.max(sim.xp[k] || 0, xpForLevel(lv[k])); added += t - (sim.xp[k] || 0); x[k] = t; }
+      x.Hitpoints = (sim.xp.Hitpoints || 0) + added / 3;
+      return x;
+    };
+    for (let i = 0; i < 300 && combatLevel(xpAt()) < want; i++) {
+      const k = Object.keys(lv).sort((a, b) => lv[a] - lv[b])[0];
+      if (lv[k] >= 99) break;
+      lv[k]++;
+    }
+    trainNeeds(Object.fromEntries(Object.entries(lv).filter(([k, v]) => v > levelForXp(sim.xp[k] || 0))));
   }
 
   function questDetour(left, reason) {
@@ -630,6 +686,7 @@ export function plan(goals, d) {
     const walk = r => { if (!r) return; if (r.all) r.all.forEach(walk); else if (r.any) walk(r.any[0]); else if (r.skill) needs[r.skill] = Math.max(needs[r.skill] || 0, r.level); };
     walk(quests[id].requires);
     trainNeeds(needs);
+    trainCombatFor(id);
     steps.push({ kind: 'quest', id, name: quests[id].name, forTraining: !pulledFor, pulledFor, forXp: !!forXp, hours: questHours(quests[id]), xp: finishQuest(id) });
     doing.delete(id);
   }
@@ -728,7 +785,18 @@ export function plan(goals, d) {
       if (sim.quests[m.id] === 'complete') return;
       for (const q of questsIn(quests[m.id].requires)) doQuestNow(q, { pulledFor: quests[m.id].name });
       trainNeeds(m.needs);
+      trainCombatFor(m.id);
       steps.push({ kind: 'quest', id: m.id, name: quests[m.id].name, hours: questHours(quests[m.id]), xp: finishQuest(m.id) });
+    } else if (m.kind === 'diary') {
+      if (sim.diaries.has(m.id)) return;
+      const [region, tier] = m.id.split(':');
+      const t = diaryData.diaries[region].tiers[tier];
+      for (const q of questsIn(t.requires)) doQuestNow(q, { pulledFor: diaryName(m.id) });
+      trainNeeds(m.needs);
+      const cmb = (t.requires?.all || []).find(r => r.combatLevel)?.combatLevel;
+      if (cmb) trainCombatTo(cmb);
+      steps.push({ kind: 'diary', id: m.id, name: diaryName(m.id), hours: DIARY_HOURS[tier], notes: t.notes || [] });
+      sim.diaries.add(m.id);
     } else if (m.n > 0) {
       const b = bossById(m.id);
       // kill steps: your kill rate at the levels the plan has reached by now, when the planner can work it out

@@ -11,9 +11,9 @@ const post = m => self.postMessage(m);
 self.onmessage = async ({ data: m }) => {
   try {
     if (m.type === 'init') {
-      const [items, { bosses }, { quests }, { methods }, training, slayerData] = await Promise.all([
-        loadItems(), loadBosses(), loadQuests(), loadMethods(), loadTraining(), loadFile('slayer.json').catch(() => null)]);
-      D = { items: items.items, bosses, quests, methods, training, slayerData };
+      const [items, { bosses }, { quests }, { methods }, training, slayerData, diaries] = await Promise.all([
+        loadItems(), loadBosses(), loadQuests(), loadMethods(), loadTraining(), loadFile('slayer.json').catch(() => null), loadFile('diaries.json').catch(() => null)]);
+      D = { items: items.items, bosses, quests, methods, training, slayerData, diaries };
       RATE_AT = await rateContext(m.account, items.items);
       // what each boss could give once your combat is trained (the planner's optimistic figure: 99s, every quest,
       // the most cash), worked out once here, a boss at a time, with progress
@@ -26,7 +26,7 @@ self.onmessage = async ({ data: m }) => {
       }
       post({ type: 'ready' });
     } else if (m.type === 'plan') {
-      const r = plan(m.goals, { items: D.items, training: D.training, quests: D.quests, bosses: D.bosses, methods: D.methods, ...m.opts,
+      const r = plan(m.goals, { items: D.items, training: D.training, quests: D.quests, bosses: D.bosses, methods: D.methods, diaries: D.diaries, ...m.opts,
         rateAt: RATE_AT, slayer: D.slayerData && { data: D.slayerData, ...m.slayer },
         onProgress: (done, total) => post({ type: 'progress', id: m.id, done, total }) });
       post({ type: 'result', id: m.id, r });

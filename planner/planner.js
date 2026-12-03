@@ -29,6 +29,8 @@ const hideWild = () => { try { return localStorage.getItem('osrsplanner:hide-wil
 function goalLabel(g) {
   if (g.type === 'level') return `${g.level} ${g.skill}`;
   if (g.type === 'maxcape') return 'Max cape (all 99s)';
+  if (g.type === 'questcape') return 'Quest cape (every quest)';
+  if (g.type === 'diarycape') return 'Achievement diary cape (every diary)';
   if (g.type === 'quest') return D.quests[g.id]?.name || g.id;
   if (g.type === 'kc') return `${g.n} ${D.bossName(g.bossId)} kill${g.n === 1 ? '' : 's'}`;
   if (g.type === 'milestone') { const b = D.bosses.find(x => x.id === g.bossId); return b?.milestone?.label || b?.name; }
@@ -41,7 +43,7 @@ function renderGoalForm() {
   if (t === 'level') f.innerHTML = `<select id="g-skill">${SKILLS.map(s => `<option>${s}</option>`).join('')}</select><input type="number" id="g-level" min="2" max="99" value="99" aria-label="Level">`;
   else if (t === 'quest') f.innerHTML = `<input list="quest-names" id="g-quest" placeholder="Type a quest name" style="width:280px">`;
   else if (t === 'kc') f.innerHTML = `<select id="g-boss">${D.bosses.filter(b => b.category !== 'misc').sort((a, b) => a.name.localeCompare(b.name)).map(b => `<option value="${b.id}">${esc(b.name)}</option>`).join('')}</select><input type="number" id="g-n" min="1" value="50" aria-label="Kills">`;
-  else if (t === 'milestone') f.innerHTML = `<select id="g-milestone">${D.bosses.filter(b => b.milestone).map(b => `<option value="${b.id}">${esc(b.milestone.label)} (${esc(b.name)})</option>`).join('')}</select>`;
+  else if (t === 'milestone') f.innerHTML = `<select id="g-milestone"><option value="cape:questcape">Quest cape (every quest)</option><option value="cape:diarycape">Achievement diary cape (every diary)</option>${D.bosses.filter(b => b.milestone).map(b => `<option value="${b.id}">${esc(b.milestone.label)} (${esc(b.name)})</option>`).join('')}</select>`;
   else if (t === 'gp') f.innerHTML = `<input type="text" inputmode="numeric" id="g-gp" placeholder="e.g. 100,000,000" style="width:180px">`;
   else f.innerHTML = '';
 }
@@ -57,7 +59,7 @@ function addGoal() {
     if (!id) { $('g-quest').setCustomValidity('Pick a quest from the list'); $('g-quest').reportValidity(); return; }
     g = { type: 'quest', id };
   } else if (t === 'kc') g = { type: 'kc', bossId: $('g-boss').value, n: Math.max(1, parseInt($('g-n').value) || 1) };
-  else if (t === 'milestone') g = { type: 'milestone', bossId: $('g-milestone').value };
+  else if (t === 'milestone') { const v = $('g-milestone').value; g = v.startsWith('cape:') ? { type: v.slice(5) } : { type: 'milestone', bossId: v }; }
   else if (t === 'gp') { const n = Number(($('g-gp').value || '').replace(/[, ]/g, '')); if (!(n > 0)) return; g = { type: 'gp', amount: n }; }
   state.goals.push(g); save(); render();
 }
@@ -90,6 +92,9 @@ function stepHtml(s, i) {
   if (s.kind === 'quest') return `<li class="step quest"><div class="head"><span class="n">${i + 1}</span><b>Quest:</b> <a href="${wiki(s.name)}" target="_blank" rel="noopener">${esc(s.name)}</a>
       <span class="right">~${hrs(s.hours || 0)}${s.forTraining ? ' · unlocks a training method' : ''}${s.pulledFor ? (/^[a-z]/.test(s.pulledFor) ? ` · ${esc(s.pulledFor)}` : ` · ${s.forXp ? 'before' : 'moved earlier:'} ${esc(s.pulledFor)}${s.forXp ? '' : ' needs it'}`) : ''}</span></div>
       ${s.xp ? `<div class="faint" style="font-size:13px;margin:2px 0 0 26px">Rewards: ${Object.entries(s.xp).map(([k, n]) => `${n.toLocaleString('en-GB')} ${esc(k)} XP`).join(', ')}</div>` : ''}</li>`;
+  if (s.kind === 'diary') return `<li class="step quest"><div class="head"><span class="n">${i + 1}</span><b>Diary:</b> <a href="${wiki(s.name.replace(/ (Easy|Medium|Hard|Elite) diary$/, ' Diary'))}" target="_blank" rel="noopener">${esc(s.name)}</a>
+      <span class="right">~${hrs(s.hours || 0)}</span></div>
+      ${s.notes?.length ? `<div class="faint" style="font-size:13px;margin:2px 0 0 26px">Also needs: ${s.notes.map(esc).join('; ')}</div>` : ''}</li>`;
   if (s.kind === 'kc') {
     const pick = s.setups.length > 1
       ? `<select data-setup="${esc(s.bossId)}" aria-label="Setup for ${esc(s.name)}">${s.setups.map(o => `<option value="${esc(o.id)}"${o.id === s.setupId ? ' selected' : ''}>${esc(o.label)} setup</option>`).join('')}</select>`
@@ -143,7 +148,7 @@ function slayerHtml(s) {
 // each block, with up/down buttons that move the whole block.
 let LAST_ORDER = [];
 const keyOf = (g, i) => g.type === 'quest' ? 'q:' + g.id : g.type === 'kc' || g.type === 'milestone' ? 'k:' + g.bossId
-  : g.type === 'level' ? 'lvl:' + g.skill : g.type === 'maxcape' ? 'maxcape' : 'gp:' + i;
+  : g.type === 'level' ? 'lvl:' + g.skill : ['maxcape', 'questcape', 'diarycape'].includes(g.type) ? g.type : 'gp:' + i;
 function blockLabel(key) {
   const i = state.goals.findIndex((g, j) => keyOf(g, j) === key);
   if (i >= 0) return goalLabel(state.goals[i]);
@@ -208,7 +213,7 @@ function header() {
 
 function renderNow() {
   if (header()) return;
-  display(plan(state.goals, { items: D.items, training: D.training, quests: D.quests, bosses: D.bosses, methods: D.methods, ...planOpts(), rateAt: RATE_AT,
+  display(plan(state.goals, { items: D.items, training: D.training, quests: D.quests, bosses: D.bosses, methods: D.methods, diaries: D.diaries, ...planOpts(), rateAt: RATE_AT,
                               slayer: D.slayerData && { data: D.slayerData, settings: slayerStore(), intensity: state.slayerIntensity } }));
 }
 
@@ -226,8 +231,8 @@ function display(r) {
 }
 
 async function init() {
-  const [items, { bosses }, { quests }, { methods }, training, slayerData] = await Promise.all([loadItems(), loadBosses(), loadQuests(), loadMethods(), loadTraining(), loadFile('slayer.json').catch(() => null)]);
-  D = { items: items.items, bosses, quests, methods, training, slayerData, bossName: id => bosses.find(b => b.id === id)?.name || id };
+  const [items, { bosses }, { quests }, { methods }, training, slayerData, diaries] = await Promise.all([loadItems(), loadBosses(), loadQuests(), loadMethods(), loadTraining(), loadFile('slayer.json').catch(() => null), loadFile('diaries.json').catch(() => null)]);
+  D = { items: items.items, bosses, quests, methods, training, slayerData, diaries, bossName: id => bosses.find(b => b.id === id)?.name || id };
   ACCOUNT = hasAccount() ? loadAccount() : freshAccount();
   $('acct-note').innerHTML = hasAccount() ? 'Planning from your stats, quests and cash on <a href="../account/">My Account</a>.'
     : 'Planning from a brand-new account. <a href="../account/">Enter your stats</a> to plan from where you are.';

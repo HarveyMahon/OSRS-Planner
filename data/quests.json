@@ -1,6 +1,6 @@
 {
  "meta": {
-  "description": "Quests and miniquests with their requirements (skills, prerequisite quests, quest points, combat level), quest points and fixed XP rewards (not lamps) awarded, from the Wiki's Quest details. Imported by scripts/import_quests.py; milestones are curated by hand."
+  "description": "Quests and miniquests with their requirements (skills, prerequisite quests, quest points, combat level), quest points and fixed XP rewards (not lamps) awarded, and the recommended combat level, from the Wiki's Quest details. Imported by scripts/import_quests.py; milestones are curated by hand."
  },
  "quests": {
   "a_kingdom_divided": {
@@ -60,7 +60,8 @@
     ]
    },
    "questPoints": 2,
-   "length": "Long"
+   "length": "Long",
+   "recommendedCombat": 70
   },
   "a_new_leaf": {
    "name": "A New Leaf",
@@ -90,7 +91,8 @@
     "Farming": 10000,
     "Herblore": 2000
    },
-   "length": "Short"
+   "length": "Short",
+   "recommendedCombat": 40
   },
   "a_night_at_the_theatre": {
    "name": "A Night at the Theatre",
@@ -121,7 +123,8 @@
     ]
    },
    "questPoints": 2,
-   "length": "Medium"
+   "length": "Medium",
+   "recommendedCombat": 95
   },
   "a_porcine_of_interest": {
    "name": "A Porcine of Interest",
@@ -131,7 +134,8 @@
    "xp": {
     "Slayer": 1000
    },
-   "length": "Very Short"
+   "length": "Very Short",
+   "recommendedCombat": 20
   },
   "a_ruff_situation": {
    "name": "A Ruff Situation",
@@ -173,7 +177,8 @@
     "Construction": 2500,
     "Herblore": 2500
    },
-   "length": "Very Short"
+   "length": "Very Short",
+   "recommendedCombat": 40
   },
   "a_soul_s_bane": {
    "name": "A Soul's Bane",
@@ -184,7 +189,8 @@
     "Defence": 500,
     "Hitpoints": 500
    },
-   "length": "Short"
+   "length": "Short",
+   "recommendedCombat": 30
   },
   "a_tail_of_two_cats": {
    "name": "A Tail of Two Cats",
@@ -248,7 +254,8 @@
     ]
    },
    "questPoints": 1,
-   "length": "Medium"
+   "length": "Medium",
+   "recommendedCombat": 70
   },
   "alfred_grimhand_s_barcrawl": {
    "name": "Alfred Grimhand's Barcrawl",
@@ -335,7 +342,8 @@
     "Mining": 3000,
     "Prayer": 3000
    },
-   "length": "Short"
+   "length": "Short",
+   "recommendedCombat": 35
   },
   "architectural_alliance": {
    "name": "Architectural Alliance",
@@ -426,7 +434,8 @@
      }
     ]
    },
-   "length": "Medium"
+   "length": "Medium",
+   "recommendedCombat": 70
   },
   "bear_your_soul": {
    "name": "Bear Your Soul",
@@ -448,7 +457,8 @@
    "xp": {
     "Mining": 1200
    },
-   "length": "Short"
+   "length": "Short",
+   "recommendedCombat": 15
   },
   "beneath_cursed_sands": {
    "name": "Beneath Cursed Sands",
@@ -485,7 +495,8 @@
    "xp": {
     "Agility": 50000
    },
-   "length": "Medium"
+   "length": "Medium",
+   "recommendedCombat": 85
   },
   "between_a_rock": {
    "name": "Between a Rock...",
@@ -521,7 +532,8 @@
     "Mining": 5000,
     "Smithing": 5000
    },
-   "length": "Medium"
+   "length": "Medium",
+   "recommendedCombat": 50
   },
   "big_chompy_bird_hunting": {
    "name": "Big Chompy Bird Hunting",
@@ -550,7 +562,8 @@
     "Fletching": 262,
     "Ranged": 735
    },
-   "length": "Short"
+   "length": "Short",
+   "recommendedCombat": 25
   },
   "biohazard": {
    "name": "Biohazard",
@@ -566,7 +579,8 @@
    "xp": {
     "Thieving": 1250
    },
-   "length": "Short"
+   "length": "Short",
+   "recommendedCombat": 10
   },
   "black_knights_fortress": {
    "name": "Black Knights' Fortress",
@@ -579,7 +593,8 @@
     ]
    },
    "questPoints": 3,
-   "length": "Very Short"
+   "length": "Very Short",
+   "recommendedCombat": 15
   },
   "bone_voyage": {
    "name": "Bone Voyage",
@@ -676,7 +691,8 @@
     "Crafting": 7000,
     "Smithing": 7000
    },
-   "length": "Short"
+   "length": "Short",
+   "recommendedCombat": 35
   },
   "children_of_the_sun": {
    "name": "Children of the Sun",
@@ -706,7 +722,8 @@
    "xp": {
     "Firemaking": 1000
    },
-   "length": "Very Short"
+   "length": "Very Short",
+   "recommendedCombat": 15
   },
   "cold_war": {
    "name": "Cold War",
@@ -741,7 +758,8 @@
     "Construction": 1500,
     "Crafting": 2000
    },
-   "length": "Medium"
+   "length": "Medium",
+   "recommendedCombat": 30
   },
   "contact": {
    "name": "Contact!",
@@ -763,7 +781,8 @@
    "xp": {
     "Thieving": 7000
    },
-   "length": "Short"
+   "length": "Short",
+   "recommendedCombat": 70
   },
   "cook_s_assistant": {
    "name": "Cook's Assistant",
@@ -824,7 +843,8 @@
    "xp": {
     "Thieving": 1000
    },
-   "length": "Medium"
+   "length": "Medium",
+   "recommendedCombat": 30
   },
   "current_affairs": {
    "name": "Current Affairs",
@@ -872,7 +892,8 @@
      }
     ]
    },
-   "length": "Medium"
+   "length": "Medium",
+   "recommendedCombat": 50
   },
   "daddy_s_home": {
    "name": "Daddy's Home",
@@ -943,7 +964,8 @@
     "Construction": 2000,
     "Thieving": 6000
    },
-   "length": "Long"
+   "length": "Long",
+   "recommendedCombat": 50
   },
   "death_plateau": {
    "name": "Death Plateau",
@@ -979,7 +1001,8 @@
     "Crafting": 5000,
     "Thieving": 10000
    },
-   "length": "Medium"
+   "length": "Medium",
+   "recommendedCombat": 40
   },
   "death_to_the_dorgeshuun": {
    "name": "Death to the Dorgeshuun",
@@ -1012,7 +1035,8 @@
     "Ranged": 2000,
     "Thieving": 2000
    },
-   "length": "Medium"
+   "length": "Medium",
+   "recommendedCombat": 30
   },
   "defender_of_varrock": {
    "name": "Defender of Varrock",
@@ -1070,14 +1094,16 @@
     "Hunter": 15000,
     "Smithing": 15000
    },
-   "length": "Medium"
+   "length": "Medium",
+   "recommendedCombat": 65
   },
   "demon_slayer": {
    "name": "Demon Slayer",
    "miniquest": false,
    "requires": null,
    "questPoints": 3,
-   "length": "Short"
+   "length": "Short",
+   "recommendedCombat": 15
   },
   "desert_treasure_i": {
    "name": "Desert Treasure I",
@@ -1131,7 +1157,8 @@
    "xp": {
     "Magic": 20000
    },
-   "length": "Long"
+   "length": "Long",
+   "recommendedCombat": 70
   },
   "desert_treasure_ii_the_fallen_empire": {
    "name": "Desert Treasure II - The Fallen Empire",
@@ -1288,7 +1315,8 @@
     ]
    },
    "questPoints": 5,
-   "length": "Very Long"
+   "length": "Very Long",
+   "recommendedCombat": 100
   },
   "devious_minds": {
    "name": "Devious Minds",
@@ -1353,7 +1381,8 @@
     "Runecraft": 5000,
     "Smithing": 6500
    },
-   "length": "Short"
+   "length": "Short",
+   "recommendedCombat": 30
   },
   "doric_s_quest": {
    "name": "Doric's Quest",
@@ -1380,7 +1409,8 @@
     "Defence": 18650,
     "Strength": 18650
    },
-   "length": "Medium"
+   "length": "Medium",
+   "recommendedCombat": 45
   },
   "dragon_slayer_ii": {
    "name": "Dragon Slayer II",
@@ -1533,7 +1563,8 @@
     "Smithing": 80000,
     "Thieving": 50000
    },
-   "length": "Very Long"
+   "length": "Very Long",
+   "recommendedCombat": 100
   },
   "dream_mentor": {
    "name": "Dream Mentor",
@@ -1590,7 +1621,8 @@
    "xp": {
     "Herblore": 250
    },
-   "length": "Very Short"
+   "length": "Very Short",
+   "recommendedCombat": 10
   },
   "dwarf_cannon": {
    "name": "Dwarf Cannon",
@@ -1627,7 +1659,8 @@
    "xp": {
     "Herblore": 11000
    },
-   "length": "Medium"
+   "length": "Medium",
+   "recommendedCombat": 50
   },
   "eagles_peak": {
    "name": "Eagles' Peak",
@@ -1645,7 +1678,8 @@
    "xp": {
     "Hunter": 2500
    },
-   "length": "Short"
+   "length": "Short",
+   "recommendedCombat": 10
   },
   "elemental_workshop_i": {
    "name": "Elemental Workshop I",
@@ -1674,7 +1708,8 @@
     "Crafting": 5000,
     "Smithing": 5000
    },
-   "length": "Very Short"
+   "length": "Very Short",
+   "recommendedCombat": 15
   },
   "elemental_workshop_ii": {
    "name": "Elemental Workshop II",
@@ -1701,7 +1736,8 @@
     "Crafting": 7500,
     "Smithing": 7500
    },
-   "length": "Short"
+   "length": "Short",
+   "recommendedCombat": 15
   },
   "enakhra_s_lament": {
    "name": "Enakhra's Lament",
@@ -1735,7 +1771,8 @@
     "Magic": 7000,
     "Mining": 7000
    },
-   "length": "Medium"
+   "length": "Medium",
+   "recommendedCombat": 25
   },
   "enlightened_journey": {
    "name": "Enlightened Journey",
@@ -1841,7 +1878,8 @@
     "Farming": 3500,
     "Magic": 1000
    },
-   "length": "Medium"
+   "length": "Medium",
+   "recommendedCombat": 50
   },
   "fairytale_ii_cure_a_queen": {
    "name": "Fairytale II - Cure a Queen",
@@ -1884,7 +1922,8 @@
     "Herblore": 3500,
     "Thieving": 2500
    },
-   "length": "Medium"
+   "length": "Medium",
+   "recommendedCombat": 55
   },
   "fairytale_iii_nexus_of_power": {
    "name": "Fairytale III - Nexus of Power",
@@ -1924,7 +1963,8 @@
     "Runecraft": 5000,
     "Sailing": 12500
    },
-   "length": "Short"
+   "length": "Short",
+   "recommendedCombat": 75
   },
   "family_crest": {
    "name": "Family Crest",
@@ -1959,7 +1999,8 @@
     "Mining": 2000,
     "Smithing": 2000
    },
-   "length": "Medium"
+   "length": "Medium",
+   "recommendedCombat": 55
   },
   "family_pest": {
    "name": "Family Pest",
@@ -1982,7 +2023,8 @@
     "Attack": 12175,
     "Thieving": 2175
    },
-   "length": "Short"
+   "length": "Short",
+   "recommendedCombat": 50
   },
   "fishing_contest": {
    "name": "Fishing Contest",
@@ -2110,7 +2152,8 @@
     "Construction": 3200,
     "Crafting": 4000
    },
-   "length": "Short"
+   "length": "Short",
+   "recommendedCombat": 45
   },
   "ghosts_ahoy": {
    "name": "Ghosts Ahoy",
@@ -2139,7 +2182,8 @@
    "xp": {
     "Prayer": 2400
    },
-   "length": "Medium"
+   "length": "Medium",
+   "recommendedCombat": 15
   },
   "goblin_diplomacy": {
    "name": "Goblin Diplomacy",
@@ -2195,7 +2239,8 @@
     "Thieving": 25000,
     "Woodcutting": 60000
    },
-   "length": "Medium"
+   "length": "Medium",
+   "recommendedCombat": 55
   },
   "haunted_mine": {
    "name": "Haunted Mine",
@@ -2216,7 +2261,8 @@
    "xp": {
     "Strength": 22000
    },
-   "length": "Short"
+   "length": "Short",
+   "recommendedCombat": 50
   },
   "hazeel_cult": {
    "name": "Hazeel Cult",
@@ -2226,7 +2272,8 @@
    "xp": {
     "Thieving": 1500
    },
-   "length": "Very Short"
+   "length": "Very Short",
+   "recommendedCombat": 10
   },
   "heroes_quest": {
    "name": "Heroes' Quest",
@@ -2285,7 +2332,8 @@
     "Strength": 3075,
     "Woodcutting": 1575
    },
-   "length": "Medium"
+   "length": "Medium",
+   "recommendedCombat": 50
   },
   "his_faithful_servants": {
    "name": "His Faithful Servants",
@@ -2300,7 +2348,8 @@
    "xp": {
     "Prayer": 20000
    },
-   "length": "Very Short"
+   "length": "Very Short",
+   "recommendedCombat": 70
   },
   "holy_grail": {
    "name": "Holy Grail",
@@ -2321,7 +2370,8 @@
     "Defence": 15300,
     "Prayer": 11000
    },
-   "length": "Short"
+   "length": "Short",
+   "recommendedCombat": 50
   },
   "hopespear_s_will": {
    "name": "Hopespear's Will",
@@ -2349,7 +2399,8 @@
    "xp": {
     "Prayer": 38750
    },
-   "length": "Short"
+   "length": "Short",
+   "recommendedCombat": 90
   },
   "horror_from_the_deep": {
    "name": "Horror from the Deep",
@@ -2372,7 +2423,8 @@
     "Ranged": 4662.5,
     "Strength": 4662.5
    },
-   "length": "Short"
+   "length": "Short",
+   "recommendedCombat": 50
   },
   "icthlarin_s_little_helper": {
    "name": "Icthlarin's Little Helper",
@@ -2390,7 +2442,8 @@
     "Thieving": 4500,
     "Woodcutting": 4000
    },
-   "length": "Medium"
+   "length": "Medium",
+   "recommendedCombat": 50
   },
   "imp_catcher": {
    "name": "Imp Catcher",
@@ -2446,13 +2499,15 @@
     "Defence": 2000,
     "Strength": 2000
    },
-   "length": "Medium"
+   "length": "Medium",
+   "recommendedCombat": 45
   },
   "in_search_of_knowledge": {
    "name": "In Search of Knowledge",
    "miniquest": true,
    "requires": null,
-   "length": "Medium"
+   "length": "Medium",
+   "recommendedCombat": 45
   },
   "in_search_of_the_myreque": {
    "name": "In Search of the Myreque",
@@ -2483,7 +2538,8 @@
     "Hitpoints": 600,
     "Strength": 600
    },
-   "length": "Short"
+   "length": "Short",
+   "recommendedCombat": 45
   },
   "into_the_tombs": {
    "name": "Into the Tombs",
@@ -2507,7 +2563,8 @@
      }
     ]
    },
-   "length": "Medium"
+   "length": "Medium",
+   "recommendedCombat": 95
   },
   "jungle_potion": {
    "name": "Jungle Potion",
@@ -2528,7 +2585,8 @@
    "xp": {
     "Herblore": 775
    },
-   "length": "Short"
+   "length": "Short",
+   "recommendedCombat": 20
   },
   "king_s_ransom": {
    "name": "King's Ransom",
@@ -2596,7 +2654,8 @@
    "xp": {
     "Slayer": 5000
    },
-   "length": "Medium"
+   "length": "Medium",
+   "recommendedCombat": 50
   },
   "land_of_the_goblins": {
    "name": "Land of the Goblins",
@@ -2652,7 +2711,8 @@
     "Herblore": 8000,
     "Thieving": 8000
    },
-   "length": "Medium"
+   "length": "Medium",
+   "recommendedCombat": 65
   },
   "learning_the_ropes": {
    "name": "Learning the Ropes",
@@ -2761,7 +2821,8 @@
     ]
    },
    "questPoints": 4,
-   "length": "Long"
+   "length": "Long",
+   "recommendedCombat": 65
   },
   "lost_city": {
    "name": "Lost City",
@@ -2785,7 +2846,8 @@
     "Crafting": 1500,
     "Woodcutting": 1500
    },
-   "length": "Short"
+   "length": "Short",
+   "recommendedCombat": 45
   },
   "lunar_diplomacy": {
    "name": "Lunar Diplomacy",
@@ -2845,7 +2907,8 @@
     "Magic": 5000,
     "Runecraft": 5000
    },
-   "length": "Long"
+   "length": "Long",
+   "recommendedCombat": 50
   },
   "mage_arena_i": {
    "name": "Mage Arena I",
@@ -2858,7 +2921,8 @@
      }
     ]
    },
-   "length": "Short"
+   "length": "Short",
+   "recommendedCombat": 55
   },
   "mage_arena_ii": {
    "name": "Mage Arena II",
@@ -2874,7 +2938,8 @@
      }
     ]
    },
-   "length": "Medium"
+   "length": "Medium",
+   "recommendedCombat": 80
   },
   "making_friends_with_my_arm": {
    "name": "Making Friends with My Arm",
@@ -2960,7 +3025,8 @@
     "Firemaking": 40000,
     "Mining": 50000
    },
-   "length": "Medium"
+   "length": "Medium",
+   "recommendedCombat": 65
   },
   "making_history": {
    "name": "Making History",
@@ -2996,7 +3062,8 @@
    "xp": {
     "Cooking": 8000
    },
-   "length": "Short"
+   "length": "Short",
+   "recommendedCombat": 60
   },
   "merlin_s_crystal": {
    "name": "Merlin's Crystal",
@@ -3006,7 +3073,8 @@
    "xp": {
     "Firemaking": 1000
    },
-   "length": "Short"
+   "length": "Short",
+   "recommendedCombat": 20
   },
   "misthalin_mystery": {
    "name": "Misthalin Mystery",
@@ -3042,7 +3110,8 @@
     ]
    },
    "questPoints": 3,
-   "length": "Long"
+   "length": "Long",
+   "recommendedCombat": 65
   },
   "monkey_madness_ii": {
    "name": "Monkey Madness II",
@@ -3106,7 +3175,8 @@
     "Slayer": 80000,
     "Thieving": 50000
    },
-   "length": "Very Long"
+   "length": "Very Long",
+   "recommendedCombat": 90
   },
   "mountain_daughter": {
    "name": "Mountain Daughter",
@@ -3125,7 +3195,8 @@
     "Attack": 1000,
     "Prayer": 2000
    },
-   "length": "Medium"
+   "length": "Medium",
+   "recommendedCombat": 40
   },
   "mourning_s_end_part_i": {
    "name": "Mourning's End Part I",
@@ -3171,7 +3242,8 @@
     "Hitpoints": 25000,
     "Thieving": 40000
    },
-   "length": "Medium"
+   "length": "Medium",
+   "recommendedCombat": 60
   },
   "mourning_s_end_part_ii": {
    "name": "Mourning's End Part II",
@@ -3211,7 +3283,8 @@
    "xp": {
     "Agility": 60000
    },
-   "length": "Long"
+   "length": "Long",
+   "recommendedCombat": 65
   },
   "mudfoot_s_big_adventure": {
    "name": "Mudfoot's Big Adventure",
@@ -3269,7 +3342,8 @@
     "Farming": 5000,
     "Herblore": 10000
    },
-   "length": "Medium"
+   "length": "Medium",
+   "recommendedCombat": 55
   },
   "nature_spirit": {
    "name": "Nature Spirit",
@@ -3290,7 +3364,8 @@
     "Defence": 2000,
     "Hitpoints": 2000
    },
-   "length": "Short"
+   "length": "Short",
+   "recommendedCombat": 20
   },
   "observatory_quest": {
    "name": "Observatory Quest",
@@ -3300,7 +3375,8 @@
    "xp": {
     "Crafting": 2250
    },
-   "length": "Short"
+   "length": "Short",
+   "recommendedCombat": 20
   },
   "olaf_s_quest": {
    "name": "Olaf's Quest",
@@ -3326,7 +3402,8 @@
    "xp": {
     "Defence": 12000
    },
-   "length": "Short"
+   "length": "Short",
+   "recommendedCombat": 50
   },
   "one_small_favour": {
    "name": "One Small Favour",
@@ -3368,7 +3445,8 @@
     ]
    },
    "questPoints": 2,
-   "length": "Long"
+   "length": "Long",
+   "recommendedCombat": 45
   },
   "pandemonium": {
    "name": "Pandemonium",
@@ -3420,7 +3498,8 @@
     "Runecraft": 5000,
     "Slayer": 40000
    },
-   "length": "Medium"
+   "length": "Medium",
+   "recommendedCombat": 75
   },
   "pirate_s_treasure": {
    "name": "Pirate's Treasure",
@@ -3450,7 +3529,8 @@
    "xp": {
     "Prayer": 1406
    },
-   "length": "Short"
+   "length": "Short",
+   "recommendedCombat": 15
   },
   "prince_ali_rescue": {
    "name": "Prince Ali Rescue",
@@ -3461,7 +3541,8 @@
     "Crafting": 500,
     "Smithing": 500
    },
-   "length": "Short"
+   "length": "Short",
+   "recommendedCombat": 10
   },
   "prying_times": {
    "name": "Prying Times",
@@ -3489,7 +3570,8 @@
     "Sailing": 800,
     "Smithing": 1000
    },
-   "length": "Short"
+   "length": "Short",
+   "recommendedCombat": 10
   },
   "rag_and_bone_man_i": {
    "name": "Rag and Bone Man I",
@@ -3500,7 +3582,8 @@
     "Cooking": 500,
     "Prayer": 500
    },
-   "length": "Short"
+   "length": "Short",
+   "recommendedCombat": 15
   },
   "rag_and_bone_man_ii": {
    "name": "Rag and Bone Man II",
@@ -3531,7 +3614,8 @@
    "xp": {
     "Prayer": 5000
    },
-   "length": "Medium"
+   "length": "Medium",
+   "recommendedCombat": 40
   },
   "rag_and_bone_man_iii": {
    "name": "Rag and Bone Man III",
@@ -4006,7 +4090,8 @@
     "Cooking": 10000,
     "Agility": 10000
    },
-   "length": "Long"
+   "length": "Long",
+   "recommendedCombat": 65
   },
   "recipe_for_disaster_freeing_pirate_pete": {
    "name": "Recipe for Disaster/Freeing Pirate Pete",
@@ -4098,7 +4183,8 @@
     "Cooking": 4000,
     "Hitpoints": 4000
    },
-   "length": "Medium"
+   "length": "Medium",
+   "recommendedCombat": 70
   },
   "recipe_for_disaster_freeing_skrach_uglogwee": {
    "name": "Recipe for Disaster/Freeing Skrach Uglogwee",
@@ -4253,7 +4339,8 @@
     "Herblore": 1000.5,
     "Prayer": 1000.5
    },
-   "length": "Short"
+   "length": "Short",
+   "recommendedCombat": 10
   },
   "regicide": {
    "name": "Regicide",
@@ -4284,7 +4371,8 @@
    "xp": {
     "Agility": 13750
    },
-   "length": "Long"
+   "length": "Long",
+   "recommendedCombat": 60
   },
   "romeo_juliet": {
    "name": "Romeo & Juliet",
@@ -4324,7 +4412,8 @@
    "xp": {
     "Strength": 10000
    },
-   "length": "Short"
+   "length": "Short",
+   "recommendedCombat": 60
   },
   "royal_trouble": {
    "name": "Royal Trouble",
@@ -4370,7 +4459,8 @@
     "Hitpoints": 5000,
     "Slayer": 5000
    },
-   "length": "Medium"
+   "length": "Medium",
+   "recommendedCombat": 50
   },
   "rum_deal": {
    "name": "Rum Deal",
@@ -4424,7 +4514,8 @@
     "Fishing": 7000,
     "Prayer": 7000
    },
-   "length": "Medium"
+   "length": "Medium",
+   "recommendedCombat": 50
   },
   "rune_mysteries": {
    "name": "Rune Mysteries",
@@ -4454,7 +4545,8 @@
    "xp": {
     "Strength": 6625
    },
-   "length": "Short"
+   "length": "Short",
+   "recommendedCombat": 40
   },
   "scrambled": {
    "name": "Scrambled!",
@@ -4484,7 +4576,8 @@
     "Cooking": 5000,
     "Smithing": 5000
    },
-   "length": "Short"
+   "length": "Short",
+   "recommendedCombat": 50
   },
   "sea_slug": {
    "name": "Sea Slug",
@@ -4622,7 +4715,8 @@
     "Hunter": 40000,
     "Thieving": 50000
    },
-   "length": "Medium"
+   "length": "Medium",
+   "recommendedCombat": 85
   },
   "shades_of_mort_ton": {
    "name": "Shades of Mort'ton",
@@ -4654,7 +4748,8 @@
     "Crafting": 2000,
     "Herblore": 2000
    },
-   "length": "Short"
+   "length": "Short",
+   "recommendedCombat": 25
   },
   "shadow_of_the_storm": {
    "name": "Shadow of the Storm",
@@ -4675,7 +4770,8 @@
     ]
    },
    "questPoints": 1,
-   "length": "Medium"
+   "length": "Medium",
+   "recommendedCombat": 50
   },
   "shadows_of_custodia": {
    "name": "Shadows of Custodia",
@@ -4710,7 +4806,8 @@
     "Hunter": 4000,
     "Slayer": 10000
    },
-   "length": "Short"
+   "length": "Short",
+   "recommendedCombat": 60
   },
   "sheep_herder": {
    "name": "Sheep Herder",
@@ -4737,7 +4834,8 @@
    "miniquest": false,
    "requires": null,
    "questPoints": 1,
-   "length": "Short"
+   "length": "Short",
+   "recommendedCombat": 10
   },
   "shilo_village": {
    "name": "Shilo Village",
@@ -4766,7 +4864,8 @@
    "xp": {
     "Crafting": 3875
    },
-   "length": "Medium"
+   "length": "Medium",
+   "recommendedCombat": 45
   },
   "sins_of_the_father": {
    "name": "Sins of the Father",
@@ -4828,7 +4927,8 @@
     ]
    },
    "questPoints": 2,
-   "length": "Long"
+   "length": "Long",
+   "recommendedCombat": 95
   },
   "skippy_and_the_mogres": {
    "name": "Skippy and the Mogres",
@@ -4953,7 +5053,8 @@
     "Smithing": 40000,
     "Woodcutting": 40000
    },
-   "length": "Very Long"
+   "length": "Very Long",
+   "recommendedCombat": 95
   },
   "spirits_of_the_elid": {
    "name": "Spirits of the Elid",
@@ -4988,7 +5089,8 @@
     "Prayer": 8000,
     "Thieving": 1000
    },
-   "length": "Short"
+   "length": "Short",
+   "recommendedCombat": 40
   },
   "swan_song": {
    "name": "Swan Song",
@@ -5063,7 +5165,8 @@
     "Magic": 15000,
     "Prayer": 10000
    },
-   "length": "Medium"
+   "length": "Medium",
+   "recommendedCombat": 60
   },
   "tai_bwo_wannai_trio": {
    "name": "Tai Bwo Wannai Trio",
@@ -5126,7 +5229,8 @@
    "xp": {
     "Mining": 1500
    },
-   "length": "Short"
+   "length": "Short",
+   "recommendedCombat": 20
   },
   "tears_of_guthix": {
    "name": "Tears of Guthix",
@@ -5180,7 +5284,8 @@
     "Fletching": 8000,
     "Ranged": 10500
    },
-   "length": "Medium"
+   "length": "Medium",
+   "recommendedCombat": 45
   },
   "temple_of_the_eye": {
    "name": "Temple of the Eye",
@@ -5227,7 +5332,8 @@
     "Hunter": 1500,
     "Runecraft": 500
    },
-   "length": "Short"
+   "length": "Short",
+   "recommendedCombat": 15
   },
   "the_birds_and_the_wasps": {
    "name": "The Birds and the Wasps",
@@ -5318,7 +5424,8 @@
     ]
    },
    "questPoints": 4,
-   "length": "Very Long"
+   "length": "Very Long",
+   "recommendedCombat": 110
   },
   "the_chosen_commander": {
    "name": "The Chosen Commander",
@@ -5375,7 +5482,8 @@
    "xp": {
     "Firemaking": 1200
    },
-   "length": "Short"
+   "length": "Short",
+   "recommendedCombat": 20
   },
   "the_curse_of_arrav": {
    "name": "The Curse of Arrav",
@@ -5462,7 +5570,8 @@
     "Mining": 40000,
     "Thieving": 40000
    },
-   "length": "Medium"
+   "length": "Medium",
+   "recommendedCombat": 85
   },
   "the_depths_of_despair": {
    "name": "The Depths of Despair",
@@ -5485,7 +5594,8 @@
    "xp": {
     "Agility": 1500
    },
-   "length": "Short"
+   "length": "Short",
+   "recommendedCombat": 15
   },
   "the_dig_site": {
    "name": "The Dig Site",
@@ -5570,7 +5680,8 @@
    "xp": {
     "Thieving": 15000
    },
-   "length": "Medium"
+   "length": "Medium",
+   "recommendedCombat": 40
   },
   "the_final_dawn": {
    "name": "The Final Dawn",
@@ -5609,7 +5720,8 @@
     "Runecraft": 25000,
     "Thieving": 55000
    },
-   "length": "Long"
+   "length": "Long",
+   "recommendedCombat": 85
   },
   "the_forsaken_tower": {
    "name": "The Forsaken Tower",
@@ -5767,7 +5879,8 @@
      }
     ]
    },
-   "length": "Medium"
+   "length": "Medium",
+   "recommendedCombat": 110
   },
   "the_fremennik_exiles": {
    "name": "The Fremennik Exiles",
@@ -5846,7 +5959,8 @@
     "Runecraft": 30000,
     "Slayer": 50000
    },
-   "length": "Medium"
+   "length": "Medium",
+   "recommendedCombat": 80
   },
   "the_fremennik_isles": {
    "name": "The Fremennik Isles",
@@ -5869,7 +5983,8 @@
     "Crafting": 5000,
     "Woodcutting": 10000
    },
-   "length": "Medium"
+   "length": "Medium",
+   "recommendedCombat": 50
   },
   "the_fremennik_trials": {
    "name": "The Fremennik Trials",
@@ -5888,7 +6003,8 @@
     "Thieving": 2812.4,
     "Woodcutting": 2812.4
    },
-   "length": "Medium"
+   "length": "Medium",
+   "recommendedCombat": 40
   },
   "the_frozen_door": {
    "name": "The Frozen Door",
@@ -5917,7 +6033,8 @@
      }
     ]
    },
-   "length": "Short"
+   "length": "Short",
+   "recommendedCombat": 90
   },
   "the_garden_of_death": {
    "name": "The Garden of Death",
@@ -5934,7 +6051,8 @@
    "xp": {
     "Farming": 10000
    },
-   "length": "Short"
+   "length": "Short",
+   "recommendedCombat": 20
   },
   "the_general_s_shadow": {
    "name": "The General's Shadow",
@@ -5955,7 +6073,8 @@
    "xp": {
     "Slayer": 2000
    },
-   "length": "Medium"
+   "length": "Medium",
+   "recommendedCombat": 60
   },
   "the_giant_dwarf": {
    "name": "The Giant Dwarf",
@@ -6037,7 +6156,8 @@
     "Attack": 18400,
     "Magic": 2150
    },
-   "length": "Medium"
+   "length": "Medium",
+   "recommendedCombat": 50
   },
   "the_graveyard": {
    "name": "The Graveyard",
@@ -6179,7 +6299,8 @@
     "Crafting": 3000,
     "Prayer": 6000
    },
-   "length": "Medium"
+   "length": "Medium",
+   "recommendedCombat": 60
   },
   "the_hand_in_the_sand": {
    "name": "The Hand in the Sand",
@@ -6239,14 +6360,16 @@
     "Slayer": 8000,
     "Thieving": 8000
    },
-   "length": "Medium"
+   "length": "Medium",
+   "recommendedCombat": 65
   },
   "the_ides_of_milk": {
    "name": "The Ides of Milk",
    "miniquest": false,
    "requires": null,
    "questPoints": 1,
-   "length": "Short"
+   "length": "Short",
+   "recommendedCombat": 15
   },
   "the_knight_s_sword": {
    "name": "The Knight's Sword",
@@ -6264,7 +6387,8 @@
    "xp": {
     "Smithing": 12725
    },
-   "length": "Short"
+   "length": "Short",
+   "recommendedCombat": 20
   },
   "the_lost_tribe": {
    "name": "The Lost Tribe",
@@ -6397,7 +6521,8 @@
     "Sailing": 15000,
     "Smithing": 5000
    },
-   "length": "Medium"
+   "length": "Medium",
+   "recommendedCombat": 65
   },
   "the_restless_ghost": {
    "name": "The Restless Ghost",
@@ -6407,7 +6532,8 @@
    "xp": {
     "Prayer": 1125
    },
-   "length": "Short"
+   "length": "Short",
+   "recommendedCombat": 10
   },
   "the_ribbiting_tale_of_a_lily_pad_labour_dispute": {
    "name": "The Ribbiting Tale of a Lily Pad Labour Dispute",
@@ -6488,7 +6614,8 @@
     "Runecraft": 3500,
     "Thieving": 3500
    },
-   "length": "Medium"
+   "length": "Medium",
+   "recommendedCombat": 35
   },
   "the_tourist_trap": {
    "name": "The Tourist Trap",
@@ -6508,7 +6635,8 @@
     ]
    },
    "questPoints": 2,
-   "length": "Medium"
+   "length": "Medium",
+   "recommendedCombat": 20
   },
   "the_writing_s_on_the_wall": {
    "name": "The Writing's on the Wall",
@@ -6593,7 +6721,8 @@
    "xp": {
     "Attack": 11450
    },
-   "length": "Short"
+   "length": "Short",
+   "recommendedCombat": 45
   },
   "tribal_totem": {
    "name": "Tribal Totem",
@@ -6636,7 +6765,8 @@
     "Agility": 8000,
     "Strength": 4000
    },
-   "length": "Short"
+   "length": "Short",
+   "recommendedCombat": 50
   },
   "troll_stronghold": {
    "name": "Troll Stronghold",
@@ -6657,7 +6787,8 @@
    "xp": {
     "Agility": 2000
    },
-   "length": "Short"
+   "length": "Short",
+   "recommendedCombat": 50
   },
   "troubled_tortugans": {
    "name": "Troubled Tortugans",
@@ -6698,7 +6829,8 @@
     "Sailing": 10000,
     "Slayer": 8000
    },
-   "length": "Medium"
+   "length": "Medium",
+   "recommendedCombat": 60
   },
   "twilight_s_promise": {
    "name": "Twilight's Promise",
@@ -6714,7 +6846,8 @@
    "xp": {
     "Thieving": 3000
    },
-   "length": "Short"
+   "length": "Short",
+   "recommendedCombat": 40
   },
   "underground_pass": {
    "name": "Underground Pass",
@@ -6739,7 +6872,8 @@
     "Agility": 3000,
     "Attack": 3000
    },
-   "length": "Long"
+   "length": "Long",
+   "recommendedCombat": 60
   },
   "vale_totems_miniquest": {
    "name": "Vale Totems (miniquest)",
@@ -6765,7 +6899,8 @@
    "xp": {
     "Attack": 4825
    },
-   "length": "Very Short"
+   "length": "Very Short",
+   "recommendedCombat": 20
   },
   "wanted": {
    "name": "Wanted!",
@@ -6805,7 +6940,8 @@
    "xp": {
     "Slayer": 5000
    },
-   "length": "Medium"
+   "length": "Medium",
+   "recommendedCombat": 15
   },
   "watchtower": {
    "name": "Watchtower",
@@ -6843,7 +6979,8 @@
    "xp": {
     "Magic": 15250
    },
-   "length": "Medium"
+   "length": "Medium",
+   "recommendedCombat": 35
   },
   "waterfall_quest": {
    "name": "Waterfall Quest",
@@ -6854,7 +6991,8 @@
     "Attack": 13750,
     "Strength": 13750
    },
-   "length": "Short"
+   "length": "Short",
+   "recommendedCombat": 25
   },
   "what_lies_below": {
    "name": "What Lies Below",
@@ -6875,7 +7013,8 @@
     "Defence": 2000,
     "Runecraft": 8000
    },
-   "length": "Short"
+   "length": "Short",
+   "recommendedCombat": 30
   },
   "while_guthix_sleeps": {
    "name": "While Guthix Sleeps",
@@ -7051,7 +7190,8 @@
    "length": "Very Long",
    "requirementNotes": [
     "Ability to enter the Warriors' Guild (the sum of your Attack and Strength must be at or above 130; OR , OR )"
-   ]
+   ],
+   "recommendedCombat": 95
   },
   "witch_s_house": {
    "name": "Witch's House",
@@ -7061,7 +7201,8 @@
    "xp": {
     "Hitpoints": 6325
    },
-   "length": "Very Short"
+   "length": "Very Short",
+   "recommendedCombat": 35
   },
   "witch_s_potion": {
    "name": "Witch's Potion",
@@ -7116,7 +7257,8 @@
     "Herblore": 2000,
     "Ranged": 2000
    },
-   "length": "Short"
+   "length": "Short",
+   "recommendedCombat": 45
   }
  }
 }

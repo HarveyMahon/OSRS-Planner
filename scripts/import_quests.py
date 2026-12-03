@@ -217,10 +217,13 @@ def main():
             q["length"] = length.split("\n")[0][:40]
         if notes:
             q["requirementNotes"] = notes
+        rc = re.search(r"\{\{\s*SCP\s*\|\s*Combat\s*\|\s*(\d+)", template_param(text, "Quest details", "recommended") or "", re.I)
+        if rc:
+            q["recommendedCombat"] = int(rc.group(1))
         parsed += 1
     doc["quests"] = dict(sorted(doc["quests"].items(), key=lambda kv: kv[1]["name"]))
     doc["meta"]["description"] = ("Quests and miniquests with their requirements (skills, prerequisite quests, quest points, "
-                                  "combat level), quest points and fixed XP rewards (not lamps) awarded, from the Wiki's Quest details. Imported by "
+                                  "combat level), quest points and fixed XP rewards (not lamps) awarded, and the recommended combat level, from the Wiki's Quest details. Imported by "
                                   "scripts/import_quests.py; milestones are curated by hand.")
     path.write_text(json.dumps(doc, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"Done. {requests_made} Wiki requests. {parsed} quests parsed ({len(no_details)} without a Quest details box).")
