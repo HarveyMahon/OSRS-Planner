@@ -26,11 +26,13 @@ from quest_names import resolve as resolve_quest
 ROOT = HERE.parent
 
 
-def S(frm, name, xp, each=None, inp=None, out=None, req=None, quest=None, wild=False, f2p=False, note=None, recurring=None, cost=None):
+def S(frm, name, xp, each=None, inp=None, out=None, req=None, quest=None, wild=False, f2p=False, note=None, recurring=None, cost=None, also=None):
     """One stage: from level `frm`, `xp` XP/hr; items per action (`each` XP per action);
-    `cost` = a fixed GP cost per hour on top (e.g. paying essence runners)."""
+    `cost` = a fixed GP cost per hour on top (e.g. paying essence runners); `also` = XP in other skills per XP
+    in this one (hybrid methods, e.g. {"Crafting": 1})."""
     return {"from": frm, "name": name, "xpPerHr": xp, "xpEach": each, "inputs": inp or {}, "outputs": out or {}, "costPerHr": cost,
-            "req": req or [], "quests": quest or [], "wilderness": wild, "f2p": f2p, "note": note, "recurring": recurring}
+            "req": req or [], "quests": quest or [], "wilderness": wild, "f2p": f2p, "note": note, "recurring": recurring,
+            "alsoXp": also}
 
 
 def T(kind, label, intensity, stages, note=None):
@@ -596,6 +598,24 @@ SKILLS = {
         ], note="Needs a salvaging hook and a crewmate with deckhandiness. Active play or tick manipulation gives about 2-2.5x."),
     ],
 }
+
+
+
+# Crystal bodies at the singing bowl (Prifddinas): 7,500 Smithing and 7,500 Crafting XP each, 3 crystal armour seeds
+# (kept: dismantling returns them) + 150 crystal shards (used up; bought as an enhanced crystal teleport seed, the
+# cheapest shards per the Wiki's crystal shard page). Very fast and very expensive, like Runecraft with runners: the
+# planner picks it as the Fastest method, then swaps it for a cheaper one when making its cost would take longer
+# than it saves (as with essence runners); it stays when you can afford it or choose it yourself.
+CRYSTAL_NOTE = ("Estimate: the Wiki gives no rate (the limit is the money: one enhanced crystal teleport seed, 150 shards, "
+                "per body, ~2.8M). Also gives the same XP in {other}. Needs 3 crystal armour seeds (kept) and Song of the Elves.")
+def crystal(skill, other):
+    return S(74, "Crystal bodies (singing bowl)", 4500000, each=7500, inp={"Enhanced crystal teleport seed": 1},
+             quest=["Song of the Elves"], req=[{"skill": other, "level": 74}], also={other: 1},
+             note=CRYSTAL_NOTE.format(other=other) + " About 600 bodies an hour assumed.")
+for _sk, _other in (("Smithing", "Crafting"), ("Crafting", "Smithing")):
+    _base = next(t for t in SKILLS[_sk] if t["kind"] == "fastest")
+    SKILLS[_sk].insert(0, T("fastest", "Crystal bodies (very expensive)", 5,
+                         [st for st in _base["stages"] if st["from"] < 74] + [crystal(_sk, _other)]))
 
 
 def main():

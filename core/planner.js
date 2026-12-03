@@ -467,6 +467,8 @@ export function plan(goals, d) {
     pay(e.gp, `${skill} ${step.fromLevel}–${level}`, `train:${skill}:${level}`);
     steps.push(step);
     sim.xp[skill] = toXp;
+    // hybrid methods (crystal bodies: Smithing and Crafting) give XP in another skill too: alsoXp { skill: ratio }
+    for (const seg of e.segments || []) for (const [o, ratio] of Object.entries(seg.stage?.alsoXp || {})) sim.xp[o] = Math.min(200e6, (sim.xp[o] || 0) + seg.xp * ratio);
     // melee and Ranged training also give a third as much Hitpoints XP
     if (COMBAT_HP.has(skill)) sim.xp.Hitpoints = Math.min(200e6, (sim.xp.Hitpoints || 0) + (toXp - fromXp) / 3);
     // Slayer tasks also train the combat skills they're done with

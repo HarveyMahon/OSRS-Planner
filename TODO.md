@@ -95,3 +95,10 @@ Ideas parked for later. Nothing here is being worked on right now.
   - The optimistic ceiling for bosses later in a plan now assumes the most cash (it assumed today's cash, so a
     0-GP account pruned every boss). This makes a long plan slower to work out the first time (~100s in node for
     a Max cape plan; cached per page load).
+- **Crystal bodies (3 Dec, Harvey)**: Smithing and Crafting have a new Fastest track that switches to making crystal
+  bodies at the singing bowl from 74 (7,500 Smithing and 7,500 Crafting XP per body; the other skill's XP is now
+  credited in the planner via the stage's `alsoXp`). Cost per body is one enhanced crystal teleport seed (150 shards,
+  the cheapest shards per the Wiki), ~2.8M; the 3 crystal armour seeds are kept. XP/hr is an estimate (600 bodies an
+  hour; the Wiki gives no rate, and the real limit is money). Like essence runners, the planner picks it on Fastest
+  and swaps it for a cheaper method when making its cost would take longer than it saves (0 GP: Blast Furnace gold;
+  20B: crystal bodies, 2.7h for 74-99 Smithing, which also takes Crafting to 99).

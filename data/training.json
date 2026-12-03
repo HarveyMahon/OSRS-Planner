@@ -2181,6 +2181,137 @@
   ],
   "Crafting": [
    {
+    "id": "crafting_fastest_crystal_bodies_very_expensive",
+    "kind": "fastest",
+    "label": "Crystal bodies (very expensive)",
+    "intensity": 5,
+    "stages": [
+     {
+      "from": 1,
+      "name": "Leather items",
+      "xpPerHr": 20000,
+      "note": "Estimate: the Wiki gives no rate for this."
+     },
+     {
+      "from": 20,
+      "name": "Cutting sapphires",
+      "xpPerHr": 139000,
+      "xpEach": 50,
+      "inputs": [
+       {
+        "item": "1623",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "1607",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 27,
+      "name": "Cutting emeralds",
+      "xpPerHr": 187650,
+      "xpEach": 67.5,
+      "inputs": [
+       {
+        "item": "1621",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "1605",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 34,
+      "name": "Cutting rubies",
+      "xpPerHr": 236300,
+      "xpEach": 85,
+      "inputs": [
+       {
+        "item": "1619",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "1603",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 43,
+      "name": "Cutting diamonds",
+      "xpPerHr": 298850,
+      "xpEach": 107.5,
+      "inputs": [
+       {
+        "item": "1617",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "1601",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 55,
+      "name": "Cutting dragonstones",
+      "xpPerHr": 382250,
+      "xpEach": 137.5,
+      "inputs": [
+       {
+        "item": "1631",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "1615",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 74,
+      "name": "Crystal bodies (singing bowl)",
+      "xpPerHr": 4500000,
+      "xpEach": 7500,
+      "inputs": [
+       {
+        "item": "23959",
+        "qty": 1
+       }
+      ],
+      "note": "Estimate: the Wiki gives no rate (the limit is the money: one enhanced crystal teleport seed, 150 shards, per body, ~2.8M). Also gives the same XP in Smithing. Needs 3 crystal armour seeds (kept) and Song of the Elves. About 600 bodies an hour assumed.",
+      "alsoXp": {
+       "Smithing": 1
+      },
+      "requires": {
+       "all": [
+        {
+         "skill": "Smithing",
+         "level": 74
+        },
+        {
+         "quest": "song_of_the_elves"
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
     "id": "crafting_fastest_fastest",
     "kind": "fastest",
     "label": "Fastest",
@@ -3844,6 +3975,174 @@
    }
   ],
   "Smithing": [
+   {
+    "id": "smithing_fastest_crystal_bodies_very_expensive",
+    "kind": "fastest",
+    "label": "Crystal bodies (very expensive)",
+    "intensity": 5,
+    "stages": [
+     {
+      "from": 1,
+      "name": "Bronze daggers",
+      "xpPerHr": 13900,
+      "xpEach": 12.5,
+      "inputs": [
+       {
+        "item": "2349",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "1205",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 5,
+      "name": "Bronze scimitars",
+      "xpPerHr": 25700,
+      "xpEach": 25,
+      "inputs": [
+       {
+        "item": "2349",
+        "qty": 2
+       }
+      ],
+      "outputs": [
+       {
+        "item": "1321",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 9,
+      "name": "Bronze warhammers",
+      "xpPerHr": 36200,
+      "xpEach": 37.5,
+      "inputs": [
+       {
+        "item": "2349",
+        "qty": 3
+       }
+      ],
+      "outputs": [
+       {
+        "item": "1337",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 18,
+      "name": "Bronze platebodies",
+      "xpPerHr": 52100,
+      "xpEach": 62.5,
+      "inputs": [
+       {
+        "item": "2349",
+        "qty": 5
+       }
+      ],
+      "outputs": [
+       {
+        "item": "1117",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 24,
+      "name": "Iron warhammers",
+      "xpPerHr": 72300,
+      "xpEach": 75,
+      "inputs": [
+       {
+        "item": "2351",
+        "qty": 3
+       }
+      ],
+      "outputs": [
+       {
+        "item": "1335",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 33,
+      "name": "Iron platebodies",
+      "xpPerHr": 104200,
+      "xpEach": 125,
+      "inputs": [
+       {
+        "item": "2351",
+        "qty": 5
+       }
+      ],
+      "outputs": [
+       {
+        "item": "1115",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 40,
+      "name": "Blast Furnace: gold bars (goldsmith gauntlets)",
+      "xpPerHr": 380000,
+      "xpEach": 56.2,
+      "inputs": [
+       {
+        "item": "444",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "2357",
+        "qty": 1
+       }
+      ],
+      "requires": {
+       "all": [
+        {
+         "quest": "family_crest"
+        }
+       ]
+      }
+     },
+     {
+      "from": 74,
+      "name": "Crystal bodies (singing bowl)",
+      "xpPerHr": 4500000,
+      "xpEach": 7500,
+      "inputs": [
+       {
+        "item": "23959",
+        "qty": 1
+       }
+      ],
+      "note": "Estimate: the Wiki gives no rate (the limit is the money: one enhanced crystal teleport seed, 150 shards, per body, ~2.8M). Also gives the same XP in Crafting. Needs 3 crystal armour seeds (kept) and Song of the Elves. About 600 bodies an hour assumed.",
+      "alsoXp": {
+       "Crafting": 1
+      },
+      "requires": {
+       "all": [
+        {
+         "skill": "Crafting",
+         "level": 74
+        },
+        {
+         "quest": "song_of_the_elves"
+        }
+       ]
+      }
+     }
+    ]
+   },
    {
     "id": "smithing_fastest_blast_furnace_gold",
     "kind": "fastest",
