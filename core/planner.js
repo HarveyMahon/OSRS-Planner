@@ -423,7 +423,14 @@ export function plan(goals, d) {
   function train(skill, level, { toXp: exactXp, untilHp, towardsHp } = {}) {
     if (skill === 'Hitpoints' && !untilHp) return trainHitpoints(level);
     const toXp = exactXp ?? xpForLevel(level);
-    const fromXp = sim.xp[skill] || 0;
+    if ((sim.xp[skill] || 0) >= toXp) return;
+    xpQuests(skill, toXp);
+    // stop at a level that unlocks a quest worth doing for its XP, do it, then go on
+    for (let stop; (stop = questStop(skill, toXp)) && (sim.xp[skill] || 0) < toXp;) {
+      train(skill, stop);
+      xpQuests(skill, toXp);
+    }
+    let fromXp = sim.xp[skill] || 0;
     if (fromXp >= toXp) return;
     const track = (skill === 'Slayer' && slayerTrack(fromXp, toXp)) || applySwaps(trackFor(training, skill, intensity, { hideWild }), swaps, training, skill);
     if (!track) { warnings.push(`No training data for ${skill}.`); sim.xp[skill] = toXp; return; }
@@ -461,6 +468,7 @@ export function plan(goals, d) {
         }
         if (unlock) {
           for (const q of unlock) doQuestNow(q, { pulledFor: `unlocks ${used.label} for ${skill}` });
+          fromXp = sim.xp[skill] || 0; if (fromXp >= toXp) return;
           e = estimate(used, fromXp, toXp, items, { account: sim, ctx: reqCtx, others: training.skills[skill] || [] });
         }
       }
@@ -473,6 +481,7 @@ export function plan(goals, d) {
       const small = q => !doing.has(q) && quests[q] && (quests[q].requires?.all || []).every(r => !r.quest || sim.quests[r.quest] === 'complete');
       if (qs.length && qs.every(small)) {
         qs.forEach(q => doQuestNow(q));
+        fromXp = sim.xp[skill] || 0; if (fromXp >= toXp) return;
         e = estimate(track, fromXp, toXp, items, { account: sim, ctx: reqCtx, others: training.skills[skill] || [] });
       }
       if (e.blocked) {
@@ -525,15 +534,25 @@ export function plan(goals, d) {
     const from = levelForXp(fromXp), to = levelForXp(Math.max(fromXp, toXp - 1), { virtual: true });
     const levels = [from];
     for (let L = from - (from % 5) + 5; L <= to; L += 5) levels.push(L);      // re-check every 5 Slayer levels
+    // the combat XP the tasks give as you go (see slayerCredit), so later checks use the levels reached by then
+    const cx = { ...sim.xp };
+    let lastXp = fromXp, lastStyles = null;
     for (const L of levels) {
-      const acc = { ...sim, xp: { ...sim.xp, Slayer: Math.max(sim.xp.Slayer || 0, xpForLevel(Math.min(L, 99))) },
-                    blockSlots: blockSlotsFor(questPoints(sim, quests), sim.diaries) };
-      const key = `${L}|${inten}|${['Magic', 'Strength', 'Defence', 'Ranged', 'Attack', 'Hitpoints', 'Prayer'].map(k => levelForXp(sim.xp[k] || 0)).join('.')}`;
+      const at = Math.max(sim.xp.Slayer || 0, xpForLevel(Math.min(L, 99)));
+      if (lastStyles && at > lastXp) {
+        const g = at - lastXp, add = (k, n) => { cx[k] = Math.min(200e6, (cx[k] || 0) + n); };
+        for (const k of ['Attack', 'Strength', 'Defence']) add(k, g * (lastStyles.melee || 0) * 4 / 3);
+        add('Ranged', g * (lastStyles.ranged || 0) * 4); add('Magic', g * (lastStyles.magic || 0) * 2.5); add('Hitpoints', g * 1.33);
+      }
+      lastXp = at;
+      const acc = { ...sim, xp: { ...cx, Slayer: at }, blockSlots: blockSlotsFor(questPoints(sim, quests), sim.diaries) };
+      const key = `${L}|${inten}|${['Magic', 'Strength', 'Defence', 'Ranged', 'Attack', 'Hitpoints', 'Prayer'].map(k => levelForXp(cx[k] || 0)).join('.')}`;
       const prev = stages[stages.length - 1]?.slayerMaster;
       if (!slayerCache.has(key + prev)) slayerCache.set(key + prev, bestMaster(slayer.data, acc, settings, inten, prev));
       const best = slayerCache.get(key + prev);
       if (best) {
         const style = Object.entries(best.rates.styles).sort((a, b) => b[1] - a[1])[0][0];
+        lastStyles = best.rates.styles;
         stages.push({ from: L, name: `${best.master.name} tasks (mostly ${style})`, xpPerHr: best.rates.xpPerHr,
                       slayerMaster: best.id, styles: best.rates.styles, pointsPerHr: best.rates.pointsPerHr, gpPerHr: best.rates.gpPerHr });
       } else {
@@ -603,17 +622,94 @@ export function plan(goals, d) {
   // Do a quest straight away (prerequisite quests and levels first), e.g. when a training
   // method needs it. Levels it needs are trained with the usual tracks.
   const doing = new Set();
-  function doQuestNow(id, { pulledFor } = {}) {
+  function doQuestNow(id, { pulledFor, forXp } = {}) {
     if (sim.quests[id] === 'complete' || !quests[id] || doing.has(id)) return;
     doing.add(id);
-    for (const r of quests[id].requires?.all || []) if (r.quest) doQuestNow(r.quest, { pulledFor });
+    for (const r of quests[id].requires?.all || []) if (r.quest) doQuestNow(r.quest, { pulledFor, forXp });
     const needs = {};
     const walk = r => { if (!r) return; if (r.all) r.all.forEach(walk); else if (r.any) walk(r.any[0]); else if (r.skill) needs[r.skill] = Math.max(needs[r.skill] || 0, r.level); };
     walk(quests[id].requires);
     trainNeeds(needs);
-    steps.push({ kind: 'quest', id, name: quests[id].name, forTraining: !pulledFor, pulledFor, hours: questHours(quests[id]) });
-    sim.quests[id] = 'complete';
+    steps.push({ kind: 'quest', id, name: quests[id].name, forTraining: !pulledFor, pulledFor, forXp: !!forXp, hours: questHours(quests[id]), xp: finishQuest(id) });
     doing.delete(id);
+  }
+
+  // Marks a quest done and adds its fixed XP rewards (not lamps) to the plan's XP; returns the rewards.
+  function finishQuest(id) {
+    sim.quests[id] = 'complete';
+    const xp = quests[id]?.xp || null;
+    for (const [sk, n] of Object.entries(xp || {})) sim.xp[sk] = Math.min(200e6, (sim.xp[sk] || 0) + n);
+    return xp;
+  }
+
+  // Quests done for their XP rewards: when you're about to train a skill, any quest (with the quests before it)
+  // that gives XP in it and that you can do now (no training detours) is done first if its XP - valued as the
+  // hours you'd otherwise spend training each skill the plan takes there, at your level now - is worth more than
+  // the quest's length. Best first, again until none is worth it.
+  let inXpQuests = false;
+  // The quest (with the quests before it) most worth doing now for its XP, or null. `newFrom` = [skill, level]:
+  // only chains that need more than that level of that skill (the quests a level-up has just unlocked).
+  function bestXpQuest(skill, toXp, newFrom = null) {
+    const rate = new Map();
+    const rateOfSkill = sk => {
+      if (!rate.has(sk)) {
+        const t = trackFor(training, sk, intensity, { hideWild });
+        const lv = levelForXp(sim.xp[sk] || 0);
+        const st = t && ([...t.stages].filter(x => x.from <= lv && isMet(x.requires, sim, reqCtx)).pop() || t.stages[0]);
+        rate.set(sk, st?.xpPerHr || 0);
+      }
+      return rate.get(sk);
+    };
+    const target = sk => Math.max(sk === skill ? toXp : 0, finalLevels[sk] ? xpForLevel(finalLevels[sk]) : 0);
+    let best = null;
+    for (const [id, q] of Object.entries(quests)) {
+      if (!q.xp || sim.quests[id] === 'complete' || doing.has(id)) continue;
+      const chain = new Set();
+      if (!questChain(id, chain)) continue;
+      if (newFrom && ![...chain].some(c => (quests[c].requires?.all || []).some(r => r.skill === newFrom[0] && r.level > newFrom[1]))) continue;
+      const qs = { ...sim.quests }; let ok = true, hours = 0; const gain = {};
+      for (const c of chain) {
+        if (!isMet(quests[c].requires, { ...sim, quests: qs }, reqCtx)) { ok = false; break; }   // quest points, combat level
+        qs[c] = 'complete'; hours += questHours(quests[c]);
+        for (const [sk, n] of Object.entries(quests[c].xp || {})) gain[sk] = (gain[sk] || 0) + n;
+      }
+      if (!ok) continue;
+      let saved = 0;
+      for (const [sk, n] of Object.entries(gain)) {
+        const useful = Math.min(n, Math.max(0, target(sk) - (sim.xp[sk] || 0)));
+        if (useful > 0 && rateOfSkill(sk) > 0) saved += useful / rateOfSkill(sk);
+      }
+      const net = saved - hours;
+      if (net > 0.1 && (!best || net > best.net)) best = { net, chain, id };
+    }
+    return best;
+  }
+  function xpQuests(skill, toXp) {
+    if (inXpQuests) return;
+    inXpQuests = true;
+    try {
+      for (let guard = 0; guard < 60; guard++) {
+        const best = bestXpQuest(skill, toXp);
+        if (!best) break;
+        for (const c of best.chain) doQuestNow(c, { pulledFor: c === best.id ? 'its XP rewards save more training than the quest takes' : quests[best.id].name, forXp: true });
+      }
+    } finally { inXpQuests = false; }
+  }
+  // The first level of `skill` between now and toXp that unlocks a quest worth doing for its XP (so training
+  // stops there for it), or null.
+  function questStop(skill, toXp) {
+    if (inXpQuests) return null;
+    const from = levelForXp(sim.xp[skill] || 0), to = levelForXp(toXp, { virtual: true });
+    const levels = new Set();
+    for (const q of Object.values(quests)) for (const r of q.requires?.all || []) if (r.skill === skill && r.level > from && r.level < to) levels.add(r.level);
+    const keep = sim.xp[skill];
+    try {
+      for (const L of [...levels].sort((a, b) => a - b)) {
+        sim.xp[skill] = xpForLevel(L);
+        if (bestXpQuest(skill, toXp, [skill, from])) return L;
+      }
+    } finally { sim.xp[skill] = keep; }
+    return null;
   }
 
   // ---- 2. walk the milestones in order ----
@@ -632,8 +728,7 @@ export function plan(goals, d) {
       if (sim.quests[m.id] === 'complete') return;
       for (const q of questsIn(quests[m.id].requires)) doQuestNow(q, { pulledFor: quests[m.id].name });
       trainNeeds(m.needs);
-      steps.push({ kind: 'quest', id: m.id, name: quests[m.id].name, hours: questHours(quests[m.id]) });
-      sim.quests[m.id] = 'complete';
+      steps.push({ kind: 'quest', id: m.id, name: quests[m.id].name, hours: questHours(quests[m.id]), xp: finishQuest(m.id) });
     } else if (m.n > 0) {
       const b = bossById(m.id);
       // kill steps: your kill rate at the levels the plan has reached by now, when the planner can work it out

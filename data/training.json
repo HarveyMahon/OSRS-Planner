@@ -13,7 +13,7 @@
     "stages": [
      {
       "from": 1,
-      "name": "Quests (Waterfall, Witch's House), then crabs",
+      "name": "Rock / sand crabs",
       "xpPerHr": 20000,
       "note": "Estimate: the Wiki gives no rate for this."
      },
@@ -73,7 +73,7 @@
     "stages": [
      {
       "from": 1,
-      "name": "Quests, then crabs",
+      "name": "Rock / sand crabs",
       "xpPerHr": 20000,
       "note": "Estimate: the Wiki gives no rate for this."
      },
@@ -167,7 +167,7 @@
     "stages": [
      {
       "from": 1,
-      "name": "Quests (Waterfall, Witch's House), then crabs",
+      "name": "Rock / sand crabs",
       "xpPerHr": 20000,
       "note": "Estimate: the Wiki gives no rate for this."
      },
@@ -227,7 +227,7 @@
     "stages": [
      {
       "from": 1,
-      "name": "Quests, then crabs",
+      "name": "Rock / sand crabs",
       "xpPerHr": 20000,
       "note": "Estimate: the Wiki gives no rate for this."
      },
@@ -321,7 +321,7 @@
     "stages": [
      {
       "from": 1,
-      "name": "Quests (Waterfall, Witch's House), then crabs",
+      "name": "Rock / sand crabs",
       "xpPerHr": 20000,
       "note": "Estimate: the Wiki gives no rate for this."
      },
@@ -381,7 +381,7 @@
     "stages": [
      {
       "from": 1,
-      "name": "Quests, then crabs",
+      "name": "Rock / sand crabs",
       "xpPerHr": 20000,
       "note": "Estimate: the Wiki gives no rate for this."
      },
@@ -1990,7 +1990,7 @@
     "stages": [
      {
       "from": 1,
-      "name": "Quests, then Draynor rooftop",
+      "name": "Draynor rooftop",
       "xpPerHr": 9500
      },
      {
@@ -2319,8 +2319,26 @@
     "stages": [
      {
       "from": 1,
-      "name": "Druidic Ritual (quest, 250 XP)",
-      "xpPerHr": 2500,
+      "name": "Druidic Ritual, then attack potions",
+      "xpPerHr": 62500,
+      "xpEach": 25,
+      "inputs": [
+       {
+        "item": "91",
+        "qty": 1
+       },
+       {
+        "item": "221",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "121",
+        "qty": 1
+       }
+      ],
+      "note": "Druidic Ritual's 250 Herblore XP takes you to level 3.",
       "requires": {
        "all": [
         {
@@ -2495,8 +2513,26 @@
     "stages": [
      {
       "from": 1,
-      "name": "Druidic Ritual (quest, 250 XP)",
-      "xpPerHr": 2500,
+      "name": "Druidic Ritual, then attack potions",
+      "xpPerHr": 62500,
+      "xpEach": 25,
+      "inputs": [
+       {
+        "item": "91",
+        "qty": 1
+       },
+       {
+        "item": "221",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "121",
+        "qty": 1
+       }
+      ],
+      "note": "Druidic Ritual's 250 Herblore XP takes you to level 3.",
       "requires": {
        "all": [
         {
@@ -2612,8 +2648,26 @@
     "stages": [
      {
       "from": 1,
-      "name": "Druidic Ritual (quest, 250 XP)",
-      "xpPerHr": 2500,
+      "name": "Druidic Ritual, then attack potions",
+      "xpPerHr": 62500,
+      "xpEach": 25,
+      "inputs": [
+       {
+        "item": "91",
+        "qty": 1
+       },
+       {
+        "item": "221",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "121",
+        "qty": 1
+       }
+      ],
+      "note": "Druidic Ritual's 250 Herblore XP takes you to level 3.",
       "requires": {
        "all": [
         {
@@ -2765,8 +2819,26 @@
     "stages": [
      {
       "from": 1,
-      "name": "Druidic Ritual (quest, 250 XP)",
-      "xpPerHr": 2500,
+      "name": "Druidic Ritual, then attack potions",
+      "xpPerHr": 62500,
+      "xpEach": 25,
+      "inputs": [
+       {
+        "item": "91",
+        "qty": 1
+       },
+       {
+        "item": "221",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "121",
+        "qty": 1
+       }
+      ],
+      "note": "Druidic Ritual's 250 Herblore XP takes you to level 3.",
       "requires": {
        "all": [
         {
@@ -2963,7 +3035,7 @@
     "stages": [
      {
       "from": 1,
-      "name": "Quests, then men / women",
+      "name": "Men / women",
       "xpPerHr": 8000,
       "note": "Estimate: the Wiki gives no rate for this."
      },
@@ -4864,7 +4936,7 @@
     "stages": [
      {
       "from": 1,
-      "name": "Natural History Quiz, quests",
+      "name": "Natural History Quiz (Varrock Museum)",
       "xpPerHr": 5000,
       "note": "Estimate: the Wiki gives no rate for this."
      },
@@ -4946,7 +5018,7 @@
     "stages": [
      {
       "from": 1,
-      "name": "Quiz, quests",
+      "name": "Natural History Quiz (Varrock Museum)",
       "xpPerHr": 5000,
       "note": "Estimate: the Wiki gives no rate for this."
      },
@@ -5038,7 +5110,7 @@
     "stages": [
      {
       "from": 1,
-      "name": "Quiz, quests",
+      "name": "Natural History Quiz (Varrock Museum)",
       "xpPerHr": 5000,
       "note": "Estimate: the Wiki gives no rate for this."
      },
@@ -5161,7 +5233,7 @@
     "stages": [
      {
       "from": 1,
-      "name": "Quiz, quests",
+      "name": "Natural History Quiz (Varrock Museum)",
       "xpPerHr": 5000,
       "note": "Estimate: the Wiki gives no rate for this."
      },
@@ -5288,7 +5360,7 @@
     "stages": [
      {
       "from": 1,
-      "name": "Quiz, quests",
+      "name": "Natural History Quiz (Varrock Museum)",
       "xpPerHr": 5000,
       "note": "Estimate: the Wiki gives no rate for this."
      },
@@ -5427,7 +5499,7 @@
     "stages": [
      {
       "from": 1,
-      "name": "Quiz, quests",
+      "name": "Natural History Quiz (Varrock Museum)",
       "xpPerHr": 5000,
       "note": "Estimate: the Wiki gives no rate for this."
      },
@@ -5542,7 +5614,7 @@
     "stages": [
      {
       "from": 1,
-      "name": "Quiz, quests",
+      "name": "Natural History Quiz (Varrock Museum)",
       "xpPerHr": 5000,
       "note": "Estimate: the Wiki gives no rate for this."
      },
@@ -5614,7 +5686,7 @@
     "stages": [
      {
       "from": 1,
-      "name": "Quests, then copper / tin",
+      "name": "Copper / tin",
       "xpPerHr": 8000,
       "note": "Estimate: the Wiki gives no rate for this."
      },
@@ -6678,7 +6750,7 @@
     "stages": [
      {
       "from": 1,
-      "name": "Quests, then shrimps",
+      "name": "Shrimps",
       "xpPerHr": 8000,
       "note": "Estimate: the Wiki gives no rate for this."
      },
@@ -8851,9 +8923,16 @@
     "stages": [
      {
       "from": 1,
-      "name": "Pandemonium, then courier tasks, sea charting, trimming sails",
+      "name": "Courier tasks, sea charting, trimming sails",
       "xpPerHr": 8000,
-      "note": "The Wiki gives about 10K/hr for sea charting at 22; early couriers have no listed rate."
+      "note": "The Wiki gives about 10K/hr for sea charting at 22; early couriers have no listed rate.",
+      "requires": {
+       "all": [
+        {
+         "quest": "pandemonium"
+        }
+       ]
+      }
      },
      {
       "from": 30,
@@ -8882,8 +8961,15 @@
     "stages": [
      {
       "from": 1,
-      "name": "Pandemonium, then courier tasks, sea charting, trimming sails",
-      "xpPerHr": 8000
+      "name": "Courier tasks, sea charting, trimming sails",
+      "xpPerHr": 8000,
+      "requires": {
+       "all": [
+        {
+         "quest": "pandemonium"
+        }
+       ]
+      }
      },
      {
       "from": 45,
@@ -8925,8 +9011,15 @@
     "stages": [
      {
       "from": 1,
-      "name": "Pandemonium, then courier tasks, sea charting, trimming sails",
-      "xpPerHr": 8000
+      "name": "Courier tasks, sea charting, trimming sails",
+      "xpPerHr": 8000,
+      "requires": {
+       "all": [
+        {
+         "quest": "pandemonium"
+        }
+       ]
+      }
      },
      {
       "from": 15,

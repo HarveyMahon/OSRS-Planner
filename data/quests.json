@@ -1,6 +1,6 @@
 {
  "meta": {
-  "description": "Quests and miniquests with their requirements (skills, prerequisite quests, quest points, combat level) and quest points awarded, from the Wiki's Quest details. Imported by scripts/import_quests.py; milestones are curated by hand."
+  "description": "Quests and miniquests with their requirements (skills, prerequisite quests, quest points, combat level), quest points and fixed XP rewards (not lamps) awarded, from the Wiki's Quest details. Imported by scripts/import_quests.py; milestones are curated by hand."
  },
  "quests": {
   "a_kingdom_divided": {
@@ -85,6 +85,11 @@
     ]
    },
    "questPoints": 2,
+   "xp": {
+    "Cooking": 2000,
+    "Farming": 10000,
+    "Herblore": 2000
+   },
    "length": "Short"
   },
   "a_night_at_the_theatre": {
@@ -123,6 +128,9 @@
    "miniquest": false,
    "requires": null,
    "questPoints": 1,
+   "xp": {
+    "Slayer": 1000
+   },
    "length": "Very Short"
   },
   "a_ruff_situation": {
@@ -137,6 +145,9 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Crafting": 1000
+   },
    "length": "Short"
   },
   "a_shell_of_a_friend": {
@@ -158,6 +169,10 @@
     ]
    },
    "questPoints": 2,
+   "xp": {
+    "Construction": 2500,
+    "Herblore": 2500
+   },
    "length": "Very Short"
   },
   "a_soul_s_bane": {
@@ -165,6 +180,10 @@
    "miniquest": false,
    "requires": null,
    "questPoints": 1,
+   "xp": {
+    "Defence": 500,
+    "Hitpoints": 500
+   },
    "length": "Short"
   },
   "a_tail_of_two_cats": {
@@ -270,6 +289,12 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Crafting": 1000,
+    "Fletching": 1000,
+    "Slayer": 1000,
+    "Woodcutting": 2500
+   },
    "length": "Medium"
   },
   "another_slice_of_h_a_m": {
@@ -306,6 +331,10 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Mining": 3000,
+    "Prayer": 3000
+   },
    "length": "Short"
   },
   "architectural_alliance": {
@@ -347,6 +376,11 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Construction": 800,
+    "Herblore": 500,
+    "Hunter": 4500
+   },
    "length": "Short"
   },
   "barbarian_training": {
@@ -411,6 +445,9 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Mining": 1200
+   },
    "length": "Short"
   },
   "beneath_cursed_sands": {
@@ -445,6 +482,9 @@
     ]
    },
    "questPoints": 2,
+   "xp": {
+    "Agility": 50000
+   },
    "length": "Medium"
   },
   "between_a_rock": {
@@ -476,6 +516,11 @@
     ]
    },
    "questPoints": 2,
+   "xp": {
+    "Defence": 5000,
+    "Mining": 5000,
+    "Smithing": 5000
+   },
    "length": "Medium"
   },
   "big_chompy_bird_hunting": {
@@ -500,6 +545,11 @@
     ]
    },
    "questPoints": 2,
+   "xp": {
+    "Cooking": 1470,
+    "Fletching": 262,
+    "Ranged": 735
+   },
    "length": "Short"
   },
   "biohazard": {
@@ -513,6 +563,9 @@
     ]
    },
    "questPoints": 3,
+   "xp": {
+    "Thieving": 1250
+   },
    "length": "Short"
   },
   "black_knights_fortress": {
@@ -618,6 +671,11 @@
     ]
    },
    "questPoints": 2,
+   "xp": {
+    "Agility": 7000,
+    "Crafting": 7000,
+    "Smithing": 7000
+   },
    "length": "Short"
   },
   "children_of_the_sun": {
@@ -645,6 +703,9 @@
    "miniquest": false,
    "requires": null,
    "questPoints": 1,
+   "xp": {
+    "Firemaking": 1000
+   },
    "length": "Very Short"
   },
   "cold_war": {
@@ -675,6 +736,11 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Agility": 5000,
+    "Construction": 1500,
+    "Crafting": 2000
+   },
    "length": "Medium"
   },
   "contact": {
@@ -694,6 +760,9 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Thieving": 7000
+   },
    "length": "Short"
   },
   "cook_s_assistant": {
@@ -701,6 +770,9 @@
    "miniquest": false,
    "requires": null,
    "questPoints": 1,
+   "xp": {
+    "Cooking": 300
+   },
    "length": "Very Short"
   },
   "crab_quest": {
@@ -719,6 +791,10 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Fishing": 3000,
+    "Sailing": 10000
+   },
    "length": "Short"
   },
   "creature_of_fenkenstrain": {
@@ -745,6 +821,9 @@
     ]
    },
    "questPoints": 2,
+   "xp": {
+    "Thieving": 1000
+   },
    "length": "Medium"
   },
   "current_affairs": {
@@ -766,6 +845,10 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Fishing": 1000,
+    "Sailing": 1400
+   },
    "length": "Short"
   },
   "curse_of_the_empty_lord": {
@@ -796,6 +879,9 @@
    "miniquest": false,
    "requires": null,
    "questPoints": 1,
+   "xp": {
+    "Construction": 400
+   },
    "length": "Short"
   },
   "darkness_of_hallowvale": {
@@ -852,6 +938,11 @@
     ]
    },
    "questPoints": 2,
+   "xp": {
+    "Agility": 7000,
+    "Construction": 2000,
+    "Thieving": 6000
+   },
    "length": "Long"
   },
   "death_plateau": {
@@ -859,6 +950,9 @@
    "miniquest": false,
    "requires": null,
    "questPoints": 1,
+   "xp": {
+    "Attack": 3000
+   },
    "length": "Short"
   },
   "death_on_the_isle": {
@@ -880,6 +974,11 @@
     ]
    },
    "questPoints": 2,
+   "xp": {
+    "Agility": 7500,
+    "Crafting": 5000,
+    "Thieving": 10000
+   },
    "length": "Medium"
   },
   "death_to_the_dorgeshuun": {
@@ -909,6 +1008,10 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Ranged": 2000,
+    "Thieving": 2000
+   },
    "length": "Medium"
   },
   "defender_of_varrock": {
@@ -963,6 +1066,10 @@
     ]
    },
    "questPoints": 2,
+   "xp": {
+    "Hunter": 15000,
+    "Smithing": 15000
+   },
    "length": "Medium"
   },
   "demon_slayer": {
@@ -1021,6 +1128,9 @@
     ]
    },
    "questPoints": 3,
+   "xp": {
+    "Magic": 20000
+   },
    "length": "Long"
   },
   "desert_treasure_ii_the_fallen_empire": {
@@ -1238,6 +1348,11 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Fletching": 5000,
+    "Runecraft": 5000,
+    "Smithing": 6500
+   },
    "length": "Short"
   },
   "doric_s_quest": {
@@ -1245,6 +1360,9 @@
    "miniquest": false,
    "requires": null,
    "questPoints": 1,
+   "xp": {
+    "Mining": 1300
+   },
    "length": "Very Short"
   },
   "dragon_slayer_i": {
@@ -1258,6 +1376,10 @@
     ]
    },
    "questPoints": 2,
+   "xp": {
+    "Defence": 18650,
+    "Strength": 18650
+   },
    "length": "Medium"
   },
   "dragon_slayer_ii": {
@@ -1405,6 +1527,12 @@
     ]
    },
    "questPoints": 5,
+   "xp": {
+    "Agility": 50000,
+    "Mining": 60000,
+    "Smithing": 80000,
+    "Thieving": 50000
+   },
    "length": "Very Long"
   },
   "dream_mentor": {
@@ -1448,6 +1576,10 @@
     ]
    },
    "questPoints": 2,
+   "xp": {
+    "Hitpoints": 15000,
+    "Magic": 10000
+   },
    "length": "Medium"
   },
   "druidic_ritual": {
@@ -1455,6 +1587,9 @@
    "miniquest": false,
    "requires": null,
    "questPoints": 4,
+   "xp": {
+    "Herblore": 250
+   },
    "length": "Very Short"
   },
   "dwarf_cannon": {
@@ -1462,6 +1597,9 @@
    "miniquest": false,
    "requires": null,
    "questPoints": 1,
+   "xp": {
+    "Crafting": 750
+   },
    "length": "Short"
   },
   "eadgar_s_ruse": {
@@ -1486,6 +1624,9 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Herblore": 11000
+   },
    "length": "Medium"
   },
   "eagles_peak": {
@@ -1501,6 +1642,9 @@
     ]
    },
    "questPoints": 2,
+   "xp": {
+    "Hunter": 2500
+   },
    "length": "Short"
   },
   "elemental_workshop_i": {
@@ -1526,6 +1670,10 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Crafting": 5000,
+    "Smithing": 5000
+   },
    "length": "Very Short"
   },
   "elemental_workshop_ii": {
@@ -1549,6 +1697,10 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Crafting": 7500,
+    "Smithing": 7500
+   },
    "length": "Short"
   },
   "enakhra_s_lament": {
@@ -1577,6 +1729,12 @@
     ]
    },
    "questPoints": 2,
+   "xp": {
+    "Crafting": 7000,
+    "Firemaking": 7000,
+    "Magic": 7000,
+    "Mining": 7000
+   },
    "length": "Medium"
   },
   "enlightened_journey": {
@@ -1605,6 +1763,12 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Crafting": 2000,
+    "Farming": 3000,
+    "Firemaking": 4000,
+    "Woodcutting": 1500
+   },
    "length": "Short"
   },
   "enter_the_abyss": {
@@ -1616,6 +1780,9 @@
       "quest": "rune_mysteries"
      }
     ]
+   },
+   "xp": {
+    "Runecraft": 1000
    },
    "length": "Very Short"
   },
@@ -1644,6 +1811,9 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Thieving": 6000
+   },
    "length": "Short"
   },
   "fairytale_i_growing_pains": {
@@ -1666,6 +1836,11 @@
     ]
    },
    "questPoints": 2,
+   "xp": {
+    "Attack": 2000,
+    "Farming": 3500,
+    "Magic": 1000
+   },
    "length": "Medium"
   },
   "fairytale_ii_cure_a_queen": {
@@ -1705,6 +1880,10 @@
     ]
    },
    "questPoints": 2,
+   "xp": {
+    "Herblore": 3500,
+    "Thieving": 2500
+   },
    "length": "Medium"
   },
   "fairytale_iii_nexus_of_power": {
@@ -1739,6 +1918,12 @@
     ]
    },
    "questPoints": 2,
+   "xp": {
+    "Crafting": 10000,
+    "Mining": 5000,
+    "Runecraft": 5000,
+    "Sailing": 12500
+   },
    "length": "Short"
   },
   "family_crest": {
@@ -1769,6 +1954,11 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Crafting": 2000,
+    "Mining": 2000,
+    "Smithing": 2000
+   },
    "length": "Medium"
   },
   "family_pest": {
@@ -1788,6 +1978,10 @@
    "miniquest": false,
    "requires": null,
    "questPoints": 2,
+   "xp": {
+    "Attack": 12175,
+    "Thieving": 2175
+   },
    "length": "Short"
   },
   "fishing_contest": {
@@ -1802,6 +1996,9 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Fishing": 2437
+   },
    "length": "Very Short"
   },
   "fool_s_gold": {
@@ -1851,6 +2048,10 @@
     ]
    },
    "questPoints": 2,
+   "xp": {
+    "Cooking": 5000,
+    "Farming": 5000
+   },
    "length": "Long"
   },
   "garden_of_tranquillity": {
@@ -1874,6 +2075,9 @@
     ]
    },
    "questPoints": 2,
+   "xp": {
+    "Farming": 5000
+   },
    "length": "Long"
   },
   "gertrude_s_cat": {
@@ -1881,6 +2085,9 @@
    "miniquest": false,
    "requires": null,
    "questPoints": 1,
+   "xp": {
+    "Cooking": 1525
+   },
    "length": "Very Short"
   },
   "getting_ahead": {
@@ -1899,6 +2106,10 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Construction": 3200,
+    "Crafting": 4000
+   },
    "length": "Short"
   },
   "ghosts_ahoy": {
@@ -1925,6 +2136,9 @@
     ]
    },
    "questPoints": 2,
+   "xp": {
+    "Prayer": 2400
+   },
    "length": "Medium"
   },
   "goblin_diplomacy": {
@@ -1932,6 +2146,9 @@
    "miniquest": false,
    "requires": null,
    "questPoints": 5,
+   "xp": {
+    "Crafting": 200
+   },
    "length": "Very Short"
   },
   "grim_tales": {
@@ -1970,6 +2187,14 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Agility": 25000,
+    "Farming": 10000,
+    "Herblore": 15000,
+    "Hitpoints": 5000,
+    "Thieving": 25000,
+    "Woodcutting": 60000
+   },
    "length": "Medium"
   },
   "haunted_mine": {
@@ -1988,6 +2213,9 @@
     ]
    },
    "questPoints": 2,
+   "xp": {
+    "Strength": 22000
+   },
    "length": "Short"
   },
   "hazeel_cult": {
@@ -1995,6 +2223,9 @@
    "miniquest": false,
    "requires": null,
    "questPoints": 1,
+   "xp": {
+    "Thieving": 1500
+   },
    "length": "Very Short"
   },
   "heroes_quest": {
@@ -2040,6 +2271,20 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Attack": 3075,
+    "Cooking": 2825,
+    "Defence": 3075,
+    "Firemaking": 1575,
+    "Fishing": 2725,
+    "Herblore": 1325,
+    "Hitpoints": 3075,
+    "Mining": 2575,
+    "Ranged": 2075,
+    "Smithing": 2275,
+    "Strength": 3075,
+    "Woodcutting": 1575
+   },
    "length": "Medium"
   },
   "his_faithful_servants": {
@@ -2051,6 +2296,9 @@
       "quest": "priest_in_peril"
      }
     ]
+   },
+   "xp": {
+    "Prayer": 20000
    },
    "length": "Very Short"
   },
@@ -2069,6 +2317,10 @@
     ]
    },
    "questPoints": 2,
+   "xp": {
+    "Defence": 15300,
+    "Prayer": 11000
+   },
    "length": "Short"
   },
   "hopespear_s_will": {
@@ -2094,6 +2346,9 @@
      }
     ]
    },
+   "xp": {
+    "Prayer": 38750
+   },
    "length": "Short"
   },
   "horror_from_the_deep": {
@@ -2112,6 +2367,11 @@
     ]
    },
    "questPoints": 2,
+   "xp": {
+    "Magic": 4662.5,
+    "Ranged": 4662.5,
+    "Strength": 4662.5
+   },
    "length": "Short"
   },
   "icthlarin_s_little_helper": {
@@ -2125,6 +2385,11 @@
     ]
    },
    "questPoints": 2,
+   "xp": {
+    "Agility": 4000,
+    "Thieving": 4500,
+    "Woodcutting": 4000
+   },
    "length": "Medium"
   },
   "imp_catcher": {
@@ -2132,6 +2397,9 @@
    "miniquest": false,
    "requires": null,
    "questPoints": 1,
+   "xp": {
+    "Magic": 875
+   },
    "length": "Short"
   },
   "in_aid_of_the_myreque": {
@@ -2172,6 +2440,12 @@
     ]
    },
    "questPoints": 2,
+   "xp": {
+    "Attack": 2000,
+    "Crafting": 2000,
+    "Defence": 2000,
+    "Strength": 2000
+   },
    "length": "Medium"
   },
   "in_search_of_knowledge": {
@@ -2202,6 +2476,13 @@
     ]
    },
    "questPoints": 2,
+   "xp": {
+    "Attack": 600,
+    "Crafting": 600,
+    "Defence": 600,
+    "Hitpoints": 600,
+    "Strength": 600
+   },
    "length": "Short"
   },
   "into_the_tombs": {
@@ -2244,6 +2525,9 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Herblore": 775
+   },
    "length": "Short"
   },
   "king_s_ransom": {
@@ -2289,6 +2573,10 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Defence": 33000,
+    "Magic": 5000
+   },
    "length": "Medium"
   },
   "lair_of_tarn_razorlor": {
@@ -2304,6 +2592,9 @@
       "quest": "haunted_mine"
      }
     ]
+   },
+   "xp": {
+    "Slayer": 5000
    },
    "length": "Medium"
   },
@@ -2355,6 +2646,12 @@
     ]
    },
    "questPoints": 2,
+   "xp": {
+    "Agility": 8000,
+    "Fishing": 8000,
+    "Herblore": 8000,
+    "Thieving": 8000
+   },
    "length": "Medium"
   },
   "learning_the_ropes": {
@@ -2484,6 +2781,10 @@
     ]
    },
    "questPoints": 3,
+   "xp": {
+    "Crafting": 1500,
+    "Woodcutting": 1500
+   },
    "length": "Short"
   },
   "lunar_diplomacy": {
@@ -2540,6 +2841,10 @@
     ]
    },
    "questPoints": 2,
+   "xp": {
+    "Magic": 5000,
+    "Runecraft": 5000
+   },
    "length": "Long"
   },
   "mage_arena_i": {
@@ -2649,6 +2954,12 @@
     ]
    },
    "questPoints": 2,
+   "xp": {
+    "Agility": 50000,
+    "Construction": 10000,
+    "Firemaking": 40000,
+    "Mining": 50000
+   },
    "length": "Medium"
   },
   "making_history": {
@@ -2665,6 +2976,10 @@
     ]
    },
    "questPoints": 3,
+   "xp": {
+    "Crafting": 1000,
+    "Prayer": 1000
+   },
    "length": "Short"
   },
   "meat_and_greet": {
@@ -2678,6 +2993,9 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Cooking": 8000
+   },
    "length": "Short"
   },
   "merlin_s_crystal": {
@@ -2685,6 +3003,9 @@
    "miniquest": false,
    "requires": null,
    "questPoints": 6,
+   "xp": {
+    "Firemaking": 1000
+   },
    "length": "Short"
   },
   "misthalin_mystery": {
@@ -2692,6 +3013,9 @@
    "miniquest": false,
    "requires": null,
    "questPoints": 1,
+   "xp": {
+    "Crafting": 600
+   },
    "length": "Short"
   },
   "monk_s_friend": {
@@ -2699,6 +3023,9 @@
    "miniquest": false,
    "requires": null,
    "questPoints": 1,
+   "xp": {
+    "Woodcutting": 2000
+   },
    "length": "Very Short"
   },
   "monkey_madness_i": {
@@ -2773,6 +3100,12 @@
     ]
    },
    "questPoints": 4,
+   "xp": {
+    "Agility": 60000,
+    "Hunter": 50000,
+    "Slayer": 80000,
+    "Thieving": 50000
+   },
    "length": "Very Long"
   },
   "mountain_daughter": {
@@ -2788,6 +3121,10 @@
     ]
    },
    "questPoints": 2,
+   "xp": {
+    "Attack": 1000,
+    "Prayer": 2000
+   },
    "length": "Medium"
   },
   "mourning_s_end_part_i": {
@@ -2830,6 +3167,10 @@
     ]
    },
    "questPoints": 2,
+   "xp": {
+    "Hitpoints": 25000,
+    "Thieving": 40000
+   },
    "length": "Medium"
   },
   "mourning_s_end_part_ii": {
@@ -2867,6 +3208,9 @@
     ]
    },
    "questPoints": 2,
+   "xp": {
+    "Agility": 60000
+   },
    "length": "Long"
   },
   "mudfoot_s_big_adventure": {
@@ -2881,6 +3225,9 @@
    "miniquest": false,
    "requires": null,
    "questPoints": 3,
+   "xp": {
+    "Crafting": 1406
+   },
    "length": "Short"
   },
   "my_arm_s_big_adventure": {
@@ -2918,6 +3265,10 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Farming": 5000,
+    "Herblore": 10000
+   },
    "length": "Medium"
   },
   "nature_spirit": {
@@ -2934,6 +3285,11 @@
     ]
    },
    "questPoints": 2,
+   "xp": {
+    "Crafting": 3000,
+    "Defence": 2000,
+    "Hitpoints": 2000
+   },
    "length": "Short"
   },
   "observatory_quest": {
@@ -2941,6 +3297,9 @@
    "miniquest": false,
    "requires": null,
    "questPoints": 2,
+   "xp": {
+    "Crafting": 2250
+   },
    "length": "Short"
   },
   "olaf_s_quest": {
@@ -2964,6 +3323,9 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Defence": 12000
+   },
    "length": "Short"
   },
   "one_small_favour": {
@@ -3013,6 +3375,9 @@
    "miniquest": false,
    "requires": null,
    "questPoints": 1,
+   "xp": {
+    "Sailing": 300
+   },
    "length": "Short"
   },
   "perilous_moons": {
@@ -3049,6 +3414,12 @@
     ]
    },
    "questPoints": 2,
+   "xp": {
+    "Fishing": 5000,
+    "Hunter": 5000,
+    "Runecraft": 5000,
+    "Slayer": 40000
+   },
    "length": "Medium"
   },
   "pirate_s_treasure": {
@@ -3056,6 +3427,9 @@
    "miniquest": false,
    "requires": null,
    "questPoints": 2,
+   "xp": {
+    "Cooking": 800
+   },
    "length": "Very Short"
   },
   "plague_city": {
@@ -3063,6 +3437,9 @@
    "miniquest": false,
    "requires": null,
    "questPoints": 1,
+   "xp": {
+    "Mining": 2425
+   },
    "length": "Very Short"
   },
   "priest_in_peril": {
@@ -3070,6 +3447,9 @@
    "miniquest": false,
    "requires": null,
    "questPoints": 1,
+   "xp": {
+    "Prayer": 1406
+   },
    "length": "Short"
   },
   "prince_ali_rescue": {
@@ -3077,6 +3457,10 @@
    "miniquest": false,
    "requires": null,
    "questPoints": 3,
+   "xp": {
+    "Crafting": 500,
+    "Smithing": 500
+   },
    "length": "Short"
   },
   "prying_times": {
@@ -3101,6 +3485,10 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Sailing": 800,
+    "Smithing": 1000
+   },
    "length": "Short"
   },
   "rag_and_bone_man_i": {
@@ -3108,6 +3496,10 @@
    "miniquest": false,
    "requires": null,
    "questPoints": 1,
+   "xp": {
+    "Cooking": 500,
+    "Prayer": 500
+   },
    "length": "Short"
   },
   "rag_and_bone_man_ii": {
@@ -3136,6 +3528,9 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Prayer": 5000
+   },
    "length": "Medium"
   },
   "rag_and_bone_man_iii": {
@@ -3240,6 +3635,10 @@
     ]
    },
    "questPoints": 3,
+   "xp": {
+    "Prayer": 10000,
+    "Slayer": 10000
+   },
    "length": "Medium"
   },
   "ratcatchers": {
@@ -3259,6 +3658,9 @@
     ]
    },
    "questPoints": 2,
+   "xp": {
+    "Thieving": 4500
+   },
    "length": "Medium"
   },
   "recipe_for_disaster": {
@@ -3563,6 +3965,9 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Cooking": 7000
+   },
    "length": "Medium"
   },
   "recipe_for_disaster_freeing_king_awowogei": {
@@ -3597,6 +4002,10 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Cooking": 10000,
+    "Agility": 10000
+   },
    "length": "Long"
   },
   "recipe_for_disaster_freeing_pirate_pete": {
@@ -3618,6 +4027,12 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Cooking": 1000,
+    "Crafting": 1000,
+    "Fishing": 1000,
+    "Smithing": 1000
+   },
    "length": "Medium"
   },
   "recipe_for_disaster_freeing_sir_amik_varze": {
@@ -3679,6 +4094,10 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Cooking": 4000,
+    "Hitpoints": 4000
+   },
    "length": "Medium"
   },
   "recipe_for_disaster_freeing_skrach_uglogwee": {
@@ -3708,6 +4127,12 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Woodcutting": 1500,
+    "Cooking": 1500,
+    "Crafting": 1500,
+    "Ranged": 1500
+   },
    "length": "Medium"
   },
   "recipe_for_disaster_freeing_the_goblin_generals": {
@@ -3727,6 +4152,11 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Cooking": 1000,
+    "Farming": 1000,
+    "Crafting": 1000
+   },
    "length": "Short"
   },
   "recipe_for_disaster_freeing_the_lumbridge_guide": {
@@ -3775,6 +4205,10 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Cooking": 2500,
+    "Magic": 2500
+   },
    "length": "Short"
   },
   "recipe_for_disaster_freeing_the_mountain_dwarf": {
@@ -3794,6 +4228,10 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Slayer": 1000,
+    "Cooking": 1000
+   },
    "length": "Short"
   },
   "recruitment_drive": {
@@ -3810,6 +4248,11 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Agility": 1000.5,
+    "Herblore": 1000.5,
+    "Prayer": 1000.5
+   },
    "length": "Short"
   },
   "regicide": {
@@ -3838,6 +4281,9 @@
     ]
    },
    "questPoints": 3,
+   "xp": {
+    "Agility": 13750
+   },
    "length": "Long"
   },
   "romeo_juliet": {
@@ -3875,6 +4321,9 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Strength": 10000
+   },
    "length": "Short"
   },
   "royal_trouble": {
@@ -3916,6 +4365,11 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Agility": 5000,
+    "Hitpoints": 5000,
+    "Slayer": 5000
+   },
    "length": "Medium"
   },
   "rum_deal": {
@@ -3965,6 +4419,11 @@
     ]
    },
    "questPoints": 2,
+   "xp": {
+    "Farming": 7000,
+    "Fishing": 7000,
+    "Prayer": 7000
+   },
    "length": "Medium"
   },
   "rune_mysteries": {
@@ -3972,6 +4431,9 @@
    "miniquest": false,
    "requires": null,
    "questPoints": 1,
+   "xp": {
+    "Runecraft": 500
+   },
    "length": "Short"
   },
   "scorpion_catcher": {
@@ -3989,6 +4451,9 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Strength": 6625
+   },
    "length": "Short"
   },
   "scrambled": {
@@ -4014,6 +4479,11 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Construction": 5000,
+    "Cooking": 5000,
+    "Smithing": 5000
+   },
    "length": "Short"
   },
   "sea_slug": {
@@ -4029,6 +4499,9 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Fishing": 7175
+   },
    "length": "Short"
   },
   "secrets_of_the_north": {
@@ -4144,6 +4617,11 @@
     ]
    },
    "questPoints": 2,
+   "xp": {
+    "Agility": 60000,
+    "Hunter": 40000,
+    "Thieving": 50000
+   },
    "length": "Medium"
   },
   "shades_of_mort_ton": {
@@ -4172,6 +4650,10 @@
     ]
    },
    "questPoints": 3,
+   "xp": {
+    "Crafting": 2000,
+    "Herblore": 2000
+   },
    "length": "Short"
   },
   "shadow_of_the_storm": {
@@ -4222,6 +4704,12 @@
     ]
    },
    "questPoints": 2,
+   "xp": {
+    "Construction": 3000,
+    "Fishing": 3000,
+    "Hunter": 4000,
+    "Slayer": 10000
+   },
    "length": "Short"
   },
   "sheep_herder": {
@@ -4229,6 +4717,9 @@
    "miniquest": false,
    "requires": null,
    "questPoints": 4,
+   "xp": {
+    "Hunter": 1000
+   },
    "length": "Short"
   },
   "sheep_shearer": {
@@ -4236,6 +4727,9 @@
    "miniquest": false,
    "requires": null,
    "questPoints": 1,
+   "xp": {
+    "Crafting": 150
+   },
    "length": "Very Short"
   },
   "shield_of_arrav": {
@@ -4269,6 +4763,9 @@
     ]
    },
    "questPoints": 2,
+   "xp": {
+    "Crafting": 3875
+   },
    "length": "Medium"
   },
   "sins_of_the_father": {
@@ -4359,6 +4856,9 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Smithing": 6000
+   },
    "length": "Very Short"
   },
   "song_of_the_elves": {
@@ -4443,6 +4943,16 @@
     ]
    },
    "questPoints": 4,
+   "xp": {
+    "Agility": 40000,
+    "Construction": 40000,
+    "Farming": 40000,
+    "Herblore": 40000,
+    "Hunter": 40000,
+    "Mining": 40000,
+    "Smithing": 40000,
+    "Woodcutting": 40000
+   },
    "length": "Very Long"
   },
   "spirits_of_the_elid": {
@@ -4473,6 +4983,11 @@
     ]
    },
    "questPoints": 2,
+   "xp": {
+    "Magic": 1000,
+    "Prayer": 8000,
+    "Thieving": 1000
+   },
    "length": "Short"
   },
   "swan_song": {
@@ -4543,6 +5058,11 @@
     ]
    },
    "questPoints": 2,
+   "xp": {
+    "Fishing": 50000,
+    "Magic": 15000,
+    "Prayer": 10000
+   },
    "length": "Medium"
   },
   "tai_bwo_wannai_trio": {
@@ -4573,6 +5093,12 @@
     ]
    },
    "questPoints": 2,
+   "xp": {
+    "Attack": 2500,
+    "Cooking": 5000,
+    "Fishing": 5000,
+    "Strength": 2500
+   },
    "length": "Medium"
   },
   "tale_of_the_righteous": {
@@ -4597,6 +5123,9 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Mining": 1500
+   },
    "length": "Short"
   },
   "tears_of_guthix": {
@@ -4625,6 +5154,9 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Crafting": 1000
+   },
    "length": "Very Short"
   },
   "temple_of_ikov": {
@@ -4644,6 +5176,10 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Fletching": 8000,
+    "Ranged": 10500
+   },
    "length": "Medium"
   },
   "temple_of_the_eye": {
@@ -4664,6 +5200,9 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Runecraft": 5000
+   },
    "length": "Short"
   },
   "the_ascent_of_arceuus": {
@@ -4684,6 +5223,10 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Hunter": 1500,
+    "Runecraft": 500
+   },
    "length": "Short"
   },
   "the_birds_and_the_wasps": {
@@ -4691,6 +5234,10 @@
    "miniquest": false,
    "requires": null,
    "questPoints": 1,
+   "xp": {
+    "Fletching": 250,
+    "Hunter": 1000
+   },
    "length": "Short"
   },
   "the_blood_moon_rises": {
@@ -4825,6 +5372,9 @@
    "miniquest": false,
    "requires": null,
    "questPoints": 2,
+   "xp": {
+    "Firemaking": 1200
+   },
    "length": "Short"
   },
   "the_curse_of_arrav": {
@@ -4907,6 +5457,11 @@
     ]
    },
    "questPoints": 2,
+   "xp": {
+    "Agility": 40000,
+    "Mining": 40000,
+    "Thieving": 40000
+   },
    "length": "Medium"
   },
   "the_depths_of_despair": {
@@ -4927,6 +5482,9 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Agility": 1500
+   },
    "length": "Short"
   },
   "the_dig_site": {
@@ -4952,6 +5510,10 @@
     ]
    },
    "questPoints": 2,
+   "xp": {
+    "Herblore": 2000,
+    "Mining": 15300
+   },
    "length": "Medium"
   },
   "the_enchanted_key": {
@@ -4985,6 +5547,12 @@
     ]
    },
    "questPoints": 2,
+   "xp": {
+    "Construction": 250,
+    "Magic": 12000,
+    "Runecraft": 6000,
+    "Woodcutting": 2500
+   },
    "length": "Medium"
   },
   "the_feud": {
@@ -4999,6 +5567,9 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Thieving": 15000
+   },
    "length": "Medium"
   },
   "the_final_dawn": {
@@ -5033,6 +5604,11 @@
     ]
    },
    "questPoints": 3,
+   "xp": {
+    "Fletching": 25000,
+    "Runecraft": 25000,
+    "Thieving": 55000
+   },
    "length": "Long"
   },
   "the_forsaken_tower": {
@@ -5049,6 +5625,10 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Mining": 500,
+    "Smithing": 500
+   },
    "length": "Short"
   },
   "the_fractured_archive_miniquest": {
@@ -5261,6 +5841,11 @@
     ]
    },
    "questPoints": 2,
+   "xp": {
+    "Crafting": 50000,
+    "Runecraft": 30000,
+    "Slayer": 50000
+   },
    "length": "Medium"
   },
   "the_fremennik_isles": {
@@ -5279,6 +5864,11 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Construction": 5000,
+    "Crafting": 5000,
+    "Woodcutting": 10000
+   },
    "length": "Medium"
   },
   "the_fremennik_trials": {
@@ -5286,6 +5876,18 @@
    "miniquest": false,
    "requires": null,
    "questPoints": 3,
+   "xp": {
+    "Agility": 2812.4,
+    "Attack": 2812.4,
+    "Crafting": 2812.4,
+    "Defence": 2812.4,
+    "Fishing": 2812.4,
+    "Fletching": 2812.4,
+    "Hitpoints": 2812.4,
+    "Strength": 2812.4,
+    "Thieving": 2812.4,
+    "Woodcutting": 2812.4
+   },
    "length": "Medium"
   },
   "the_frozen_door": {
@@ -5329,6 +5931,9 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Farming": 10000
+   },
    "length": "Short"
   },
   "the_general_s_shadow": {
@@ -5346,6 +5951,9 @@
       "quest": "fight_arena"
      }
     ]
+   },
+   "xp": {
+    "Slayer": 2000
    },
    "length": "Medium"
   },
@@ -5377,6 +5985,14 @@
     ]
    },
    "questPoints": 2,
+   "xp": {
+    "Crafting": 2500,
+    "Firemaking": 1500,
+    "Magic": 1500,
+    "Mining": 2500,
+    "Smithing": 2500,
+    "Thieving": 1500
+   },
    "length": "Medium"
   },
   "the_golem": {
@@ -5397,6 +6013,10 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Crafting": 1000,
+    "Thieving": 1000
+   },
    "length": "Short"
   },
   "the_grand_tree": {
@@ -5412,6 +6032,11 @@
     ]
    },
    "questPoints": 5,
+   "xp": {
+    "Agility": 7900,
+    "Attack": 18400,
+    "Magic": 2150
+   },
    "length": "Medium"
   },
   "the_graveyard": {
@@ -5485,7 +6110,13 @@
      }
     ]
    },
-   "questPoints": 3
+   "questPoints": 3,
+   "xp": {
+    "Agility": 35000,
+    "Fletching": 10000,
+    "Runecraft": 15000,
+    "Sailing": 35000
+   }
   },
   "the_great_brain_robbery": {
    "name": "The Great Brain Robbery",
@@ -5543,6 +6174,11 @@
     ]
    },
    "questPoints": 2,
+   "xp": {
+    "Construction": 2000,
+    "Crafting": 3000,
+    "Prayer": 6000
+   },
    "length": "Medium"
   },
   "the_hand_in_the_sand": {
@@ -5561,6 +6197,10 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Crafting": 9000,
+    "Thieving": 1000
+   },
    "length": "Short"
   },
   "the_heart_of_darkness": {
@@ -5593,6 +6233,12 @@
     ]
    },
    "questPoints": 2,
+   "xp": {
+    "Agility": 8000,
+    "Mining": 8000,
+    "Slayer": 8000,
+    "Thieving": 8000
+   },
    "length": "Medium"
   },
   "the_ides_of_milk": {
@@ -5615,6 +6261,9 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Smithing": 12725
+   },
    "length": "Short"
   },
   "the_lost_tribe": {
@@ -5646,6 +6295,9 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Mining": 3000
+   },
    "length": "Short"
   },
   "the_path_of_glouphrie": {
@@ -5688,6 +6340,12 @@
     ]
    },
    "questPoints": 2,
+   "xp": {
+    "Magic": 5000,
+    "Slayer": 20000,
+    "Strength": 30000,
+    "Thieving": 5000
+   },
    "length": "Medium"
   },
   "the_queen_of_thieves": {
@@ -5708,6 +6366,9 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Thieving": 2000
+   },
    "length": "Very Short"
   },
   "the_red_reef": {
@@ -5732,6 +6393,10 @@
     ]
    },
    "questPoints": 2,
+   "xp": {
+    "Sailing": 15000,
+    "Smithing": 5000
+   },
    "length": "Medium"
   },
   "the_restless_ghost": {
@@ -5739,6 +6404,9 @@
    "miniquest": false,
    "requires": null,
    "questPoints": 1,
+   "xp": {
+    "Prayer": 1125
+   },
    "length": "Short"
   },
   "the_ribbiting_tale_of_a_lily_pad_labour_dispute": {
@@ -5756,6 +6424,9 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Woodcutting": 2000
+   },
    "length": "Very Short"
   },
   "the_slug_menace": {
@@ -5812,6 +6483,11 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Crafting": 3500,
+    "Runecraft": 3500,
+    "Thieving": 3500
+   },
    "length": "Medium"
   },
   "the_tourist_trap": {
@@ -5850,6 +6526,10 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Agility": 2500,
+    "Thieving": 2500
+   },
    "length": "Short"
   },
   "throne_of_miscellania": {
@@ -5878,6 +6558,12 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Farming": 1000,
+    "Fishing": 1000,
+    "Mining": 1000,
+    "Woodcutting": 1000
+   },
    "length": "Medium"
   },
   "tower_of_life": {
@@ -5892,6 +6578,11 @@
     ]
    },
    "questPoints": 2,
+   "xp": {
+    "Construction": 1000,
+    "Crafting": 500,
+    "Thieving": 500
+   },
    "length": "Medium"
   },
   "tree_gnome_village": {
@@ -5899,6 +6590,9 @@
    "miniquest": false,
    "requires": null,
    "questPoints": 2,
+   "xp": {
+    "Attack": 11450
+   },
    "length": "Short"
   },
   "tribal_totem": {
@@ -5914,6 +6608,9 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Thieving": 1775
+   },
    "length": "Very Short"
   },
   "troll_romance": {
@@ -5935,6 +6632,10 @@
     ]
    },
    "questPoints": 2,
+   "xp": {
+    "Agility": 8000,
+    "Strength": 4000
+   },
    "length": "Short"
   },
   "troll_stronghold": {
@@ -5953,6 +6654,9 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Agility": 2000
+   },
    "length": "Short"
   },
   "troubled_tortugans": {
@@ -5990,6 +6694,10 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Sailing": 10000,
+    "Slayer": 8000
+   },
    "length": "Medium"
   },
   "twilight_s_promise": {
@@ -6003,6 +6711,9 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Thieving": 3000
+   },
    "length": "Short"
   },
   "underground_pass": {
@@ -6024,6 +6735,10 @@
     ]
    },
    "questPoints": 5,
+   "xp": {
+    "Agility": 3000,
+    "Attack": 3000
+   },
    "length": "Long"
   },
   "vale_totems_miniquest": {
@@ -6047,6 +6762,9 @@
    "miniquest": false,
    "requires": null,
    "questPoints": 3,
+   "xp": {
+    "Attack": 4825
+   },
    "length": "Very Short"
   },
   "wanted": {
@@ -6084,6 +6802,9 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Slayer": 5000
+   },
    "length": "Medium"
   },
   "watchtower": {
@@ -6119,6 +6840,9 @@
     ]
    },
    "questPoints": 4,
+   "xp": {
+    "Magic": 15250
+   },
    "length": "Medium"
   },
   "waterfall_quest": {
@@ -6126,6 +6850,10 @@
    "miniquest": false,
    "requires": null,
    "questPoints": 1,
+   "xp": {
+    "Attack": 13750,
+    "Strength": 13750
+   },
    "length": "Short"
   },
   "what_lies_below": {
@@ -6143,6 +6871,10 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Defence": 2000,
+    "Runecraft": 8000
+   },
    "length": "Short"
   },
   "while_guthix_sleeps": {
@@ -6310,6 +7042,12 @@
     ]
    },
    "questPoints": 5,
+   "xp": {
+    "Farming": 75000,
+    "Herblore": 75000,
+    "Hunter": 50000,
+    "Thieving": 80000
+   },
    "length": "Very Long",
    "requirementNotes": [
     "Ability to enter the Warriors' Guild (the sum of your Attack and Strength must be at or above 130; OR , OR )"
@@ -6320,6 +7058,9 @@
    "miniquest": false,
    "requires": null,
    "questPoints": 4,
+   "xp": {
+    "Hitpoints": 6325
+   },
    "length": "Very Short"
   },
   "witch_s_potion": {
@@ -6327,6 +7068,9 @@
    "miniquest": false,
    "requires": null,
    "questPoints": 1,
+   "xp": {
+    "Magic": 325
+   },
    "length": "Very Short"
   },
   "x_marks_the_spot": {
@@ -6367,6 +7111,11 @@
     ]
    },
    "questPoints": 1,
+   "xp": {
+    "Fletching": 2000,
+    "Herblore": 2000,
+    "Ranged": 2000
+   },
    "length": "Short"
   }
  }

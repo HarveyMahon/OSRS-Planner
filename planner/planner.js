@@ -88,7 +88,8 @@ function stepHtml(s, i) {
       ${s.slayer ? slayerHtml(s) : `<ul class="segs">${s.estimate.segments.map(seg => segmentHtml(s, seg)).join('')}</ul>`}</li>`;
   }
   if (s.kind === 'quest') return `<li class="step quest"><div class="head"><span class="n">${i + 1}</span><b>Quest:</b> <a href="${wiki(s.name)}" target="_blank" rel="noopener">${esc(s.name)}</a>
-      <span class="right">~${hrs(s.hours || 0)}${s.forTraining ? ' · unlocks a training method' : ''}${s.pulledFor ? ` · moved earlier: ${esc(s.pulledFor)} needs it` : ''}</span></div></li>`;
+      <span class="right">~${hrs(s.hours || 0)}${s.forTraining ? ' · unlocks a training method' : ''}${s.pulledFor ? (/^[a-z]/.test(s.pulledFor) ? ` · ${esc(s.pulledFor)}` : ` · ${s.forXp ? 'before' : 'moved earlier:'} ${esc(s.pulledFor)}${s.forXp ? '' : ' needs it'}`) : ''}</span></div>
+      ${s.xp ? `<div class="faint" style="font-size:13px;margin:2px 0 0 26px">Rewards: ${Object.entries(s.xp).map(([k, n]) => `${n.toLocaleString('en-GB')} ${esc(k)} XP`).join(', ')}</div>` : ''}</li>`;
   if (s.kind === 'kc') {
     const pick = s.setups.length > 1
       ? `<select data-setup="${esc(s.bossId)}" aria-label="Setup for ${esc(s.name)}">${s.setups.map(o => `<option value="${esc(o.id)}"${o.id === s.setupId ? ' selected' : ''}>${esc(o.label)} setup</option>`).join('')}</select>`

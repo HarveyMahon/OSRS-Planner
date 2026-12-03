@@ -152,6 +152,30 @@ def parse(text, quest_names):
     return skills, quests, qp, combat, int(m.group(1)) if m else None, alternatives, notes
 
 
+WIKI_XP = {}
+for _line in (HERE / "quest_xp_wiki.txt").read_text(encoding="utf-8").splitlines():
+    if _line and not _line.startswith("#"):
+        _sk, _q, _x = _line.split("|")
+        _v = float(_x)
+        WIKI_XP.setdefault(_q, {})[_sk] = int(_v) if _v == int(_v) else _v
+
+
+def reward_xp(text):
+    """Fixed XP rewards from {{Quest rewards}}: lines like '{{SCP|Attack|13,750}} [[Attack]] experience'.
+    Lamps, tomes and 'skill of your choice' rewards are left out (the player picks where they go)."""
+    rw = template_param(text, "Quest rewards", "rewards") or ""
+    xp = {}
+    for line in rw.split("\n"):
+        low = line.lower()
+        if "experience" not in low or re.search(r"choice|choose|any skill|lamp|tome|book|optional|if you|can be|either|instead", low):
+            continue
+        for sk, n in re.findall(r"\{\{\s*SCP\s*\|\s*([A-Za-z]+)\s*\|\s*([\d,]+)", line):
+            sk = sk.capitalize()
+            if sk in SKILLS:
+                xp[sk] = xp.get(sk, 0) + int(n.replace(",", ""))
+    return xp
+
+
 def main():
     refetch = "--refetch" in sys.argv
     quests = cached("quest_titles.json", lambda: {"quests": members("Category:Quests"), "miniquests": members("Category:Miniquests")}, refetch)
@@ -183,6 +207,11 @@ def main():
         q["requires"] = {"all": reqs} if reqs else None
         if reward_qp is not None:
             q["questPoints"] = reward_qp
+        xp = reward_xp(text)
+        if t in WIKI_XP:                 # the Wiki's table wins; it may miss early Sailing rows, so parsed Sailing stays
+            xp = {**({"Sailing": xp["Sailing"]} if "Sailing" in xp and "Sailing" not in WIKI_XP[t] else {}), **WIKI_XP[t]}
+        if xp:
+            q["xp"] = xp
         length = re.sub(r"<[^>]+>|\[\[(?:[^|\]]*\|)?([^\]]*)\]\]", lambda m: m.group(1) or "", template_param(text, "Quest details", "length") or "").strip()
         if length:
             q["length"] = length.split("\n")[0][:40]
@@ -191,7 +220,7 @@ def main():
         parsed += 1
     doc["quests"] = dict(sorted(doc["quests"].items(), key=lambda kv: kv[1]["name"]))
     doc["meta"]["description"] = ("Quests and miniquests with their requirements (skills, prerequisite quests, quest points, "
-                                  "combat level) and quest points awarded, from the Wiki's Quest details. Imported by "
+                                  "combat level), quest points and fixed XP rewards (not lamps) awarded, from the Wiki's Quest details. Imported by "
                                   "scripts/import_quests.py; milestones are curated by hand.")
     path.write_text(json.dumps(doc, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"Done. {requests_made} Wiki requests. {parsed} quests parsed ({len(no_details)} without a Quest details box).")

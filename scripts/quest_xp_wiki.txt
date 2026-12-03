@@ -1,0 +1,376 @@
+# Fixed quest XP rewards from the Wiki's Quest experience rewards page (Dec 2026): skill|quest|xp.
+# import_quests.py uses these over what it parses from each quest's page; lamps and skill choices aren't listed.
+# Recipe for Disaster subquests are parsed from their own pages.
+Agility|Recruitment Drive|1000.5
+Agility|The Depths of Despair|1500
+Agility|Troll Stronghold|2000
+Agility|The Writing's on the Wall|2500
+Agility|The Fremennik Trials|2812.4
+Agility|Underground Pass|3000
+Agility|Icthlarin's Little Helper|4000
+Agility|Cold War|5000
+Agility|Royal Trouble|5000
+Agility|Cabin Fever|7000
+Agility|Darkness of Hallowvale|7000
+Agility|Death on the Isle|7500
+Agility|The Grand Tree|7900
+Agility|The Heart of Darkness|8000
+Agility|Land of the Goblins|8000
+Agility|Troll Romance|8000
+Agility|Regicide|13750
+Agility|Grim Tales|25000
+Agility|The Graveyard|35000
+Agility|The Curse of Arrav|40000
+Agility|Song of the Elves|40000
+Agility|Dragon Slayer II|50000
+Agility|Beneath Cursed Sands|50000
+Agility|Making Friends with My Arm|50000
+Agility|Mourning's End Part II|60000
+Agility|Monkey Madness II|60000
+Agility|Secrets of the North|60000
+Attack|In Search of the Myreque|600
+Attack|Mountain Daughter|1000
+Attack|Fairytale I - Growing Pains|2000
+Attack|In Aid of the Myreque|2000
+Attack|Tai Bwo Wannai Trio|2500
+Attack|The Fremennik Trials|2812.4
+Attack|Underground Pass|3000
+Attack|Death Plateau|3000
+Attack|Heroes' Quest|3075
+Attack|Vampyre Slayer|4825
+Attack|Tree Gnome Village|11450
+Attack|Fight Arena|12175
+Attack|Waterfall Quest|13750
+Attack|The Grand Tree|18400
+Attack|Knight Waves|20000
+Construction|The Eyes of Glouphrie|250
+Construction|Daddy's Home|400
+Construction|At First Light|800
+Construction|Tower of Life|1000
+Construction|Cold War|1500
+Construction|Darkness of Hallowvale|2000
+Construction|The Great Brain Robbery|2000
+Construction|A Shell of a Friend|2500
+Construction|Shadows of Custodia|3000
+Construction|Getting Ahead|3200
+Construction|The Fremennik Isles|5000
+Construction|Scrambled!|5000
+Construction|Making Friends with My Arm|10000
+Construction|Song of the Elves|40000
+Cooking|Cook's Assistant|300
+Cooking|Rag and Bone Man I|500
+Cooking|Pirate's Treasure|800
+Cooking|Big Chompy Bird Hunting|1470
+Cooking|Gertrude's Cat|1525
+Cooking|A New Leaf|2000
+Cooking|Heroes' Quest|2825
+Cooking|Tai Bwo Wannai Trio|5000
+Cooking|Scrambled!|5000
+Cooking|Forgettable Tale...|5000
+Cooking|Meat and Greet|8000
+Crafting|Sheep Shearer|150
+Crafting|Goblin Diplomacy|200
+Crafting|Tower of Life|500
+Crafting|Prince Ali Rescue|500
+Crafting|In Search of the Myreque|600
+Crafting|Misthalin Mystery|600
+Crafting|Dwarf Cannon|750
+Crafting|Animal Magnetism|1000
+Crafting|The Golem|1000
+Crafting|Making History|1000
+Crafting|A Ruff Situation|1000
+Crafting|Tears of Guthix|1000
+Crafting|Murder Mystery|1406
+Crafting|Lost City|1500
+Crafting|Cold War|2000
+Crafting|In Aid of the Myreque|2000
+Crafting|Enlightened Journey|2000
+Crafting|Shades of Mort'ton|2000
+Crafting|Family Crest|2000
+Crafting|Observatory Quest|2250
+Crafting|The Giant Dwarf|2500
+Crafting|The Fremennik Trials|2812.4
+Crafting|The Great Brain Robbery|3000
+Crafting|Nature Spirit|3000
+Crafting|The Slug Menace|3500
+Crafting|Shilo Village|3875
+Crafting|Getting Ahead|4000
+Crafting|Death on the Isle|5000
+Crafting|The Fremennik Isles|5000
+Crafting|Elemental Workshop I|5000
+Crafting|Cabin Fever|7000
+Crafting|Enakhra's Lament|7000
+Crafting|Elemental Workshop II|7500
+Crafting|The Hand in the Sand|9000
+Crafting|Fallen From Grace|10000
+Crafting|The Fremennik Exiles|50000
+Defence|A Soul's Bane|500
+Defence|In Search of the Myreque|600
+Defence|In Aid of the Myreque|2000
+Defence|Nature Spirit|2000
+Defence|What Lies Below|2000
+Defence|The Fremennik Trials|2812.4
+Defence|Heroes' Quest|3075
+Defence|Between a Rock...|5000
+Defence|Olaf's Quest|12000
+Defence|Holy Grail|15300
+Defence|Dragon Slayer I|18650
+Defence|Knight Waves|20000
+Defence|King's Ransom|33000
+Farming|Throne of Miscellania|1000
+Farming|Enlightened Journey|3000
+Farming|Fairytale I - Growing Pains|3500
+Farming|Forgettable Tale...|5000
+Farming|Garden of Tranquillity|5000
+Farming|My Arm's Big Adventure|5000
+Farming|Rum Deal|7000
+Farming|Grim Tales|10000
+Farming|A New Leaf|10000
+Farming|The Garden of Death|10000
+Farming|Song of the Elves|40000
+Farming|While Guthix Sleeps|75000
+Firemaking|Clock Tower|1000
+Firemaking|Merlin's Crystal|1000
+Firemaking|The Corsair Curse|1200
+Firemaking|The Giant Dwarf|1500
+Firemaking|Heroes' Quest|1575
+Firemaking|Enlightened Journey|4000
+Firemaking|Enakhra's Lament|7000
+Firemaking|Making Friends with My Arm|40000
+Fishing|Current Affairs|1000
+Fishing|Throne of Miscellania|1000
+Fishing|Fishing Contest|2437
+Fishing|Heroes' Quest|2725
+Fishing|The Fremennik Trials|2812.4
+Fishing|Crab Quest|3000
+Fishing|Shadows of Custodia|3000
+Fishing|Perilous Moons|5000
+Fishing|Tai Bwo Wannai Trio|5000
+Fishing|Rum Deal|7000
+Fishing|Sea Slug|7175
+Fishing|Land of the Goblins|8000
+Fishing|Swan Song|50000
+Fletching|The Birds and the Wasps|250
+Fletching|Big Chompy Bird Hunting|262
+Fletching|Animal Magnetism|1000
+Fletching|Zogre Flesh Eaters|2000
+Fletching|The Fremennik Trials|2812.4
+Fletching|Devious Minds|5000
+Fletching|Temple of Ikov|8000
+Fletching|The Graveyard|10000
+Fletching|The Final Dawn|25000
+Herblore|Druidic Ritual|250
+Herblore|At First Light|500
+Herblore|Jungle Potion|775
+Herblore|Recruitment Drive|1000.5
+Herblore|Heroes' Quest|1325
+Herblore|The Dig Site|2000
+Herblore|Shades of Mort'ton|2000
+Herblore|Zogre Flesh Eaters|2000
+Herblore|A New Leaf|2000
+Herblore|A Shell of a Friend|2500
+Herblore|Fairytale II - Cure a Queen|3500
+Herblore|Land of the Goblins|8000
+Herblore|My Arm's Big Adventure|10000
+Herblore|Eadgar's Ruse|11000
+Herblore|Grim Tales|15000
+Herblore|Song of the Elves|40000
+Herblore|While Guthix Sleeps|75000
+Hitpoints|A Soul's Bane|500
+Hitpoints|In Search of the Myreque|600
+Hitpoints|Nature Spirit|2000
+Hitpoints|The Fremennik Trials|2812.4
+Hitpoints|Heroes' Quest|3075
+Hitpoints|Grim Tales|5000
+Hitpoints|Royal Trouble|5000
+Hitpoints|Witch's House|6325
+Hitpoints|Dream Mentor|15000
+Hitpoints|Knight Waves|20000
+Hitpoints|Mourning's End Part I|25000
+Hunter|Sheep Herder|1000
+Hunter|The Birds and the Wasps|1000
+Hunter|The Ascent of Arceuus|1500
+Hunter|Eagles' Peak|2500
+Hunter|Shadows of Custodia|4000
+Hunter|At First Light|4500
+Hunter|Perilous Moons|5000
+Hunter|Defender of Varrock|15000
+Hunter|Secrets of the North|40000
+Hunter|Song of the Elves|40000
+Hunter|Monkey Madness II|50000
+Hunter|While Guthix Sleeps|50000
+Magic|Witch's Potion|325
+Magic|Imp Catcher|875
+Magic|Fairytale I - Growing Pains|1000
+Magic|Spirits of the Elid|1000
+Magic|The Giant Dwarf|1500
+Magic|The Grand Tree|2150
+Magic|Horror from the Deep|4662.5
+Magic|King's Ransom|5000
+Magic|Lunar Diplomacy|5000
+Magic|The Path of Glouphrie|5000
+Magic|Enakhra's Lament|7000
+Magic|Dream Mentor|10000
+Magic|The Eyes of Glouphrie|12000
+Magic|Swan Song|15000
+Magic|Watchtower|15250
+Magic|Desert Treasure I|20000
+Mining|The Forsaken Tower|500
+Mining|Throne of Miscellania|1000
+Mining|Below Ice Mountain|1200
+Mining|Doric's Quest|1300
+Mining|Tale of the Righteous|1500
+Mining|Family Crest|2000
+Mining|Plague City|2425
+Mining|The Giant Dwarf|2500
+Mining|Heroes' Quest|2575
+Mining|Another Slice of H.A.M.|3000
+Mining|The Lost Tribe|3000
+Mining|Between a Rock...|5000
+Mining|Fallen From Grace|5000
+Mining|Enakhra's Lament|7000
+Mining|The Heart of Darkness|8000
+Mining|The Dig Site|15300
+Mining|The Curse of Arrav|40000
+Mining|Song of the Elves|40000
+Mining|Making Friends with My Arm|50000
+Mining|Dragon Slayer II|60000
+Prayer|Rag and Bone Man I|500
+Prayer|Making History|1000
+Prayer|Recruitment Drive|1000.5
+Prayer|The Restless Ghost|1125
+Prayer|Priest in Peril|1406
+Prayer|Mountain Daughter|2000
+Prayer|Ghosts Ahoy|2400
+Prayer|Another Slice of H.A.M.|3000
+Prayer|Rag and Bone Man II|5000
+Prayer|The Great Brain Robbery|6000
+Prayer|Rum Deal|7000
+Prayer|Spirits of the Elid|8000
+Prayer|Swan Song|10000
+Prayer|Rag and Bone Man III|10000
+Prayer|Holy Grail|11000
+Prayer|His Faithful Servants|20000
+Prayer|Hopespear's Will|38750
+Ranged|Big Chompy Bird Hunting|735
+Ranged|Death to the Dorgeshuun|2000
+Ranged|Zogre Flesh Eaters|2000
+Ranged|Heroes' Quest|2075
+Ranged|Horror from the Deep|4662.5
+Ranged|Temple of Ikov|10500
+Runecraft|The Ascent of Arceuus|500
+Runecraft|Rune Mysteries|500
+Runecraft|Enter the Abyss|1000
+Runecraft|The Slug Menace|3500
+Runecraft|Devious Minds|5000
+Runecraft|Lunar Diplomacy|5000
+Runecraft|Perilous Moons|5000
+Runecraft|Temple of the Eye|5000
+Runecraft|Fallen From Grace|5000
+Runecraft|The Eyes of Glouphrie|6000
+Runecraft|What Lies Below|8000
+Runecraft|The Graveyard|15000
+Runecraft|The Final Dawn|25000
+Runecraft|The Fremennik Exiles|30000
+Sailing|Pandemonium|300
+Sailing|Prying Times|800
+Sailing|Current Affairs|1400
+Sailing|Crab Quest|10000
+Sailing|Troubled Tortugans|10000
+Sailing|Fallen From Grace|12500
+Sailing|The Red Reef|15000
+Sailing|The Graveyard|35000
+Slayer|Animal Magnetism|1000
+Slayer|A Porcine of Interest|1000
+Slayer|The General's Shadow|2000
+Slayer|Royal Trouble|5000
+Slayer|Wanted!|5000
+Slayer|Lair of Tarn Razorlor|5000
+Slayer|The Heart of Darkness|8000
+Slayer|Troubled Tortugans|8000
+Slayer|Shadows of Custodia|10000
+Slayer|Rag and Bone Man III|10000
+Slayer|The Path of Glouphrie|20000
+Slayer|Perilous Moons|40000
+Slayer|The Fremennik Exiles|50000
+Slayer|Monkey Madness II|80000
+Smithing|The Forsaken Tower|500
+Smithing|Prince Ali Rescue|500
+Smithing|Prying Times|1000
+Smithing|Family Crest|2000
+Smithing|Heroes' Quest|2275
+Smithing|The Giant Dwarf|2500
+Smithing|Between a Rock...|5000
+Smithing|Elemental Workshop I|5000
+Smithing|Scrambled!|5000
+Smithing|The Red Reef|5000
+Smithing|Sleeping Giants|6000
+Smithing|Devious Minds|6500
+Smithing|Cabin Fever|7000
+Smithing|Elemental Workshop II|7500
+Smithing|The Knight's Sword|12725
+Smithing|Defender of Varrock|15000
+Smithing|Song of the Elves|40000
+Smithing|Dragon Slayer II|80000
+Strength|In Search of the Myreque|600
+Strength|In Aid of the Myreque|2000
+Strength|Tai Bwo Wannai Trio|2500
+Strength|The Fremennik Trials|2812.4
+Strength|Heroes' Quest|3075
+Strength|Troll Romance|4000
+Strength|Horror from the Deep|4662.5
+Strength|Scorpion Catcher|6625
+Strength|Roving Elves|10000
+Strength|Waterfall Quest|13750
+Strength|Dragon Slayer I|18650
+Strength|Knight Waves|20000
+Strength|Haunted Mine|22000
+Strength|The Path of Glouphrie|30000
+Thieving|Tower of Life|500
+Thieving|Creature of Fenkenstrain|1000
+Thieving|The Golem|1000
+Thieving|The Hand in the Sand|1000
+Thieving|Spirits of the Elid|1000
+Thieving|Biohazard|1250
+Thieving|The Giant Dwarf|1500
+Thieving|Hazeel Cult|1500
+Thieving|Tribal Totem|1775
+Thieving|Death to the Dorgeshuun|2000
+Thieving|The Queen of Thieves|2000
+Thieving|Fight Arena|2175
+Thieving|Fairytale II - Cure a Queen|2500
+Thieving|The Writing's on the Wall|2500
+Thieving|The Fremennik Trials|2812.4
+Thieving|Twilight's Promise|3000
+Thieving|The Slug Menace|3500
+Thieving|Icthlarin's Little Helper|4500
+Thieving|Ratcatchers|4500
+Thieving|The Path of Glouphrie|5000
+Thieving|Darkness of Hallowvale|6000
+Thieving|Ethically Acquired Antiquities|6000
+Thieving|Contact!|7000
+Thieving|Land of the Goblins|8000
+Thieving|The Heart of Darkness|8000
+Thieving|Death on the Isle|10000
+Thieving|The Feud|15000
+Thieving|Grim Tales|25000
+Thieving|Mourning's End Part I|40000
+Thieving|The Curse of Arrav|40000
+Thieving|Monkey Madness II|50000
+Thieving|Dragon Slayer II|50000
+Thieving|Secrets of the North|50000
+Thieving|The Final Dawn|55000
+Thieving|While Guthix Sleeps|80000
+Woodcutting|Throne of Miscellania|1000
+Woodcutting|Enlightened Journey|1500
+Woodcutting|Lost City|1500
+Woodcutting|Heroes' Quest|1575
+Woodcutting|Monk's Friend|2000
+Woodcutting|The Ribbiting Tale of a Lily Pad Labour Dispute|2000
+Woodcutting|Animal Magnetism|2500
+Woodcutting|The Eyes of Glouphrie|2500
+Woodcutting|The Fremennik Trials|2812.4
+Woodcutting|Icthlarin's Little Helper|4000
+Woodcutting|The Fremennik Isles|10000
+Woodcutting|Song of the Elves|40000
+Woodcutting|Grim Tales|60000

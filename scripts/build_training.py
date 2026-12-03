@@ -51,13 +51,13 @@ ZEAH_SOUL = "Profit is the Wiki's figure without Raiments of the Eye (671K with 
 
 MELEE = [
     T("fastest", "Fastest", 4, [
-        S(1, "Quests (Waterfall, Witch's House), then crabs", 20000, note=EST),
+        S(1, "Rock / sand crabs", 20000, note=EST),
         S(55, "Sulphur nagua (Neypotzli)", 75000, quest=["Perilous Moons"], req=[{"skill": "Prayer", "level": 43}]),
         S(65, "Sulphur nagua", 100000, quest=["Perilous Moons"], req=[{"skill": "Prayer", "level": 43}], note="Between the Wiki's 75K (60) and 130K (75)."),
         S(75, "Maniacal monkeys with Hallowfell", 200000, quest=["Monkey Madness II"], note="200K+ with good stacking; up to 300K."),
     ]),
     T("balanced", "Balanced", 3, [
-        S(1, "Quests, then crabs", 20000, note=EST),
+        S(1, "Rock / sand crabs", 20000, note=EST),
         S(30, "Gemstone Crab", 35000, quest=["Children of the Sun"], note=EST),
         S(55, "Sulphur nagua", 75000, quest=["Perilous Moons"], req=[{"skill": "Prayer", "level": 43}]),
         S(70, "Sulphur nagua", 115000, quest=["Perilous Moons"], req=[{"skill": "Prayer", "level": 43}]),
@@ -200,7 +200,7 @@ SKILLS = {
     ],
     "Agility": [
         T("fastest", "Fastest", 4, [
-            S(1, "Quests, then Draynor rooftop", 9500),
+            S(1, "Draynor rooftop", 9500),
             S(20, "Brimhaven Agility Arena (floor spikes)", 30000, note="200 coins entry."),
             S(40, "Brimhaven Agility Arena (pillars)", 47500),
             S(52, "Wilderness Agility Course", 55000, wild=True),
@@ -228,7 +228,7 @@ SKILLS = {
     ],
     "Herblore": [
         T("fastest", "Fastest potions", 2, [
-            S(1, "Druidic Ritual (quest, 250 XP)", 2500, quest=["Druidic Ritual"]),
+            S(1, "Druidic Ritual, then attack potions", 62500, each=25, inp={"Guam potion (unf)": 1, "Eye of newt": 1}, out={"Attack potion(3)": 1}, quest=["Druidic Ritual"], note="Druidic Ritual's 250 Herblore XP takes you to level 3."),
             S(3, "Attack potions", 62500, each=25, inp={"Guam potion (unf)": 1, "Eye of newt": 1}, out={"Attack potion(3)": 1}),
             S(12, "Strength potions", 125000, each=50, inp={"Tarromin potion (unf)": 1, "Limpwurt root": 1}, out={"Strength potion(3)": 1}),
             S(22, "Restore potions", 156250, each=62.5, inp={"Harralander potion (unf)": 1, "Red spiders' eggs": 1}, out={"Restore potion(3)": 1}),
@@ -239,7 +239,7 @@ SKILLS = {
               note="Output per the Wiki guide's ratio."),
         ], note="About 2,500 potions an hour. Tick manipulation can roughly double rates."),
         T("balanced", "Cheapest per XP", 2, [
-            S(1, "Druidic Ritual (quest, 250 XP)", 2500, quest=["Druidic Ritual"]),
+            S(1, "Druidic Ritual, then attack potions", 62500, each=25, inp={"Guam potion (unf)": 1, "Eye of newt": 1}, out={"Attack potion(3)": 1}, quest=["Druidic Ritual"], note="Druidic Ritual's 250 Herblore XP takes you to level 3."),
             S(3, "Attack potions", 62500, each=25, inp={"Guam potion (unf)": 1, "Eye of newt": 1}, out={"Attack potion(3)": 1}),
             S(22, "Restore potions", 156250, each=62.5, inp={"Harralander potion (unf)": 1, "Red spiders' eggs": 1}, out={"Restore potion(3)": 1}),
             S(45, "Super attack", 250000, each=100, inp={"Irit potion (unf)": 1, "Eye of newt": 1}, out={"Super attack(3)": 1}),
@@ -248,7 +248,7 @@ SKILLS = {
     ],
     "Thieving": [
         T("fastest", "Fastest", 5, [
-            S(1, "Quests, then men / women", 8000, note=EST),
+            S(1, "Men / women", 8000, note=EST),
             S(5, "Ardougne bakery stalls", 19200), S(25, "Hosidius fruit stalls", 42750),
             S(36, "Aldarin Villas chests", 45000, note="Lockpick and stamina potions."),
             S(45, "Blackjacking (brews)", 99000, quest=["The Feud"]),
@@ -365,7 +365,7 @@ SKILLS = {
     ],
     "Hunter": [
         T("fastest", "Fastest", 4, [
-            S(1, "Natural History Quiz, quests", 5000, note=EST),
+            S(1, "Natural History Quiz (Varrock Museum)", 5000, note=EST),
             S(9, "Feldip weasels", 13000), S(15, "Ruby harvests", 20000),
             S(21, "Red crabs", 31000, quest=["Pandemonium"]), S(39, "Embertailed jerboas", 50000, quest=["Eagles' Peak"]),
             S(43, "Spotted kebbits (falconry)", 65000), S(49, "Razor-backed kebbits", 130000),
@@ -373,14 +373,14 @@ SKILLS = {
             S(91, "Hunters' Rumours (expert)", 195000, quest=["Children of the Sun"]),
         ]),
         T("balanced", "Drift nets / rumours", 3, [
-            S(1, "Quiz, quests", 5000, note=EST), S(9, "Feldip weasels", 13000), S(21, "Red crabs", 31000, quest=["Pandemonium"]),
+            S(1, "Natural History Quiz (Varrock Museum)", 5000, note=EST), S(9, "Feldip weasels", 13000), S(21, "Red crabs", 31000, quest=["Pandemonium"]),
             S(44, "Drift net fishing (Hunter XP)", 60000, quest=["Bone Voyage"], req=[{"skill": "Fishing", "level": 47}], note="Also gives Fishing XP."),
             S(55, "Drift net fishing", 82000, quest=["Bone Voyage"], req=[{"skill": "Fishing", "level": 47}]),
             S(65, "Drift net fishing", 105000, quest=["Bone Voyage"], req=[{"skill": "Fishing", "level": 47}]),
             S(72, "Hunters' Rumours (expert)", 160000, quest=["Children of the Sun"]),
         ]),
         T("afk", "Bird house runs", 1, [
-            S(1, "Quiz, quests", 5000, note=EST),
+            S(1, "Natural History Quiz (Varrock Museum)", 5000, note=EST),
             S(5, "Bird houses (regular)", 20160, quest=["Bone Voyage"], note="Effective rate with a run every 50 minutes."),
             S(14, "Oak bird houses", 30240, quest=["Bone Voyage"]), S(24, "Willow bird houses", 40320, quest=["Bone Voyage"]),
             S(34, "Teak bird houses", 50400, quest=["Bone Voyage"]), S(44, "Maple bird houses", 66420, quest=["Bone Voyage"]),
@@ -389,7 +389,7 @@ SKILLS = {
         ]),
         # Wiki Hunter training (Nov 2026): low-effort routes and the chinchompa / rainbow crab profit routes
         T("afk", "Low effort: monkeys, then herbiboar", 2, [
-            S(1, "Quiz, quests", 5000, note=EST),
+            S(1, "Natural History Quiz (Varrock Museum)", 5000, note=EST),
             S(9, "Feldip weasels", 13000),
             S(21, "Red crabs", 31000, quest=["Pandemonium"]),
             S(47, "Orange salamanders (Uzer)", 45000, note="Wiki: about 40-50K; slower but less click-intensive than falconry."),
@@ -401,7 +401,7 @@ SKILLS = {
             S(95, "Herbiboar", 166000, req=[{"skill": "Herblore", "level": 31}], quest=["Bone Voyage"]),
         ]),
         T("afk", "Low effort: monkeys, then stymphikes", 2, [
-            S(1, "Quiz, quests", 5000, note=EST),
+            S(1, "Natural History Quiz (Varrock Museum)", 5000, note=EST),
             S(9, "Feldip weasels", 13000),
             S(21, "Red crabs", 31000, quest=["Pandemonium"]),
             S(47, "Orange salamanders (Uzer)", 45000, note="Wiki: about 40-50K; slower but less click-intensive than falconry."),
@@ -412,7 +412,7 @@ SKILLS = {
             S(86, "Stymphikes", 140000, each=1725, inp={"Letvek": 1}, out={"Stymphike feather": 15}, quest=["The Blood Moon Rises"], note="The Wiki's theoretical best is 143K (83 kills an hour)."),
         ]),
         T("balanced", "Black chinchompas (Wilderness, profit)", 3, [
-            S(1, "Quiz, quests", 5000, note=EST),
+            S(1, "Natural History Quiz (Varrock Museum)", 5000, note=EST),
             S(9, "Feldip weasels", 13000),
             S(21, "Red crabs", 31000, quest=["Pandemonium"]),
             S(39, "Embertailed jerboas", 50000, quest=["Eagles' Peak"]),
@@ -423,7 +423,7 @@ SKILLS = {
             S(90, "Black chinchompas", 197000, each=315, out={"Black chinchompa": 1}, wild=True, quest=["Eagles' Peak"]),
         ]),
         T("balanced", "Rainbow crabs (Sailing, profit)", 3, [
-            S(1, "Quiz, quests", 5000, note=EST),
+            S(1, "Natural History Quiz (Varrock Museum)", 5000, note=EST),
             S(9, "Feldip weasels", 13000),
             S(21, "Red crabs", 31000, quest=["Pandemonium"]),
             S(39, "Embertailed jerboas", 50000, quest=["Eagles' Peak"]),
@@ -434,7 +434,7 @@ SKILLS = {
     ],
     "Mining": [
         T("fastest", "Fastest", 5, [
-            S(1, "Quests, then copper / tin", 8000, note=EST),
+            S(1, "Copper / tin", 8000, note=EST),
             S(15, "Iron ore", 50000), S(60, "Iron ore (Mining Guild)", 75000),
             S(65, "Granite (3-tick)", 103000), S(75, "Granite (3-tick)", 109000), S(85, "Granite (3-tick)", 114000), S(95, "Granite (3-tick)", 119000),
         ], note="3-tick granite from 45 (87K) is extremely high intensity."),
@@ -518,7 +518,7 @@ SKILLS = {
     ],
     "Fishing": [
         T("fastest", "Fastest", 5, [
-            S(1, "Quests, then shrimps", 8000, note=EST),
+            S(1, "Shrimps", 8000, note=EST),
             S(20, "3-tick fly fishing", 23000), S(30, "3-tick fly fishing", 45000), S(40, "3-tick fly fishing", 53000), S(50, "3-tick fly fishing", 61000),
             S(58, "3-tick Barbarian fishing", 68000, req=[{"skill": "Agility", "level": 30}, {"skill": "Strength", "level": 30}]),
             S(70, "3-tick Barbarian fishing", 90000, req=[{"skill": "Agility", "level": 30}, {"skill": "Strength", "level": 30}]),
@@ -675,20 +675,20 @@ SKILLS = {
     # From the Wiki's Sailing training page (Nov 2026): trials at Shark rank, mid-range salvaging rates
     "Sailing": [
         T("fastest", "Barracuda trials", 5, [
-            S(1, "Pandemonium, then courier tasks, sea charting, trimming sails", 8000, note="The Wiki gives about 10K/hr for sea charting at 22; early couriers have no listed rate."),
+            S(1, "Courier tasks, sea charting, trimming sails", 8000, quest=["Pandemonium"], note="The Wiki gives about 10K/hr for sea charting at 22; early couriers have no listed rate."),
             S(30, "Barracuda trials: The Tempor Tantrum", 21938),
             S(55, "Barracuda trials: The Jubbly Jive", 80905),
             S(72, "Barracuda trials: The Gwenith Glide", 144543, note="184K/hr at Marlin rank; ~198K with a crystal extractor."),
         ]),
         T("balanced", "Port tasks (couriers)", 4, [
-            S(1, "Pandemonium, then courier tasks, sea charting, trimming sails", 8000),
+            S(1, "Courier tasks, sea charting, trimming sails", 8000, quest=["Pandemonium"]),
             S(45, "Courier tasks: Summer Shore", 20000, quest=["Troubled Tortugans"], note="Needs about 20K coins to start."),
             S(62, "Courier tasks: Rellekka", 66000),
             S(65, "Courier tasks: Rellekka and Etceteria", 99000),
             S(76, "Courier tasks: Lunar Isle", 145000, note="130-160K/hr; heavy route planning. Rates are pre-XP-boost estimates."),
         ], note="High complexity: route planning and juggling several tasks."),
         T("afk", "Shipwreck salvaging (with crew)", 1, [
-            S(1, "Pandemonium, then courier tasks, sea charting, trimming sails", 8000),
+            S(1, "Courier tasks, sea charting, trimming sails", 8000, quest=["Pandemonium"]),
             S(15, "Salvaging: small shipwrecks", 2400), S(26, "Salvaging: fisherman's shipwrecks", 5250),
             S(35, "Salvaging: barracuda shipwrecks", 10250), S(42, "Salvaging: barracuda shipwrecks (2 hooks, salvaging station)", 15250),
             S(53, "Salvaging: large shipwrecks", 24000), S(64, "Salvaging: pirate shipwrecks", 41000),
@@ -701,7 +701,7 @@ SKILLS = {
 
 # ---- More methods from the Wiki training guides (Dec 2026) ----
 _EARLY_HERB = [
-    S(1, "Druidic Ritual (quest, 250 XP)", 2500, quest=["Druidic Ritual"]),
+    S(1, "Druidic Ritual, then attack potions", 62500, each=25, inp={"Guam potion (unf)": 1, "Eye of newt": 1}, out={"Attack potion(3)": 1}, quest=["Druidic Ritual"], note="Druidic Ritual's 250 Herblore XP takes you to level 3."),
     S(3, "Attack potions", 62500, each=25, inp={"Guam potion (unf)": 1, "Eye of newt": 1}, out={"Attack potion(3)": 1}),
     S(12, "Strength potions", 125000, each=50, inp={"Tarromin potion (unf)": 1, "Limpwurt root": 1}, out={"Strength potion(3)": 1}),
     S(22, "Restore potions", 156250, each=62.5, inp={"Harralander potion (unf)": 1, "Red spiders' eggs": 1}, out={"Restore potion(3)": 1}),
