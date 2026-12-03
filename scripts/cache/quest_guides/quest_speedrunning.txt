@@ -1,0 +1,374 @@
+{{otheruses|the official members-only game mode|the community activity|Guide:Speedrunning guide}}
+[[File:Quest Speedrunning logo.png|200px|left]]
+'''Quest Speedrunning''' is a members-only game mode released on [[12 October]] [[2022]]. The game mode takes place on separate [[Server|worlds]] and gives players a different save profile, similarly to [[Leagues]]. From there, players are able to choose a quest that they want to speedrun and will be given the relevant levels and items to start them.
+
+The game mode was originally scheduled for release on [[28 September]], but it was pushed back to review player feedback from the [[Unrestricted_world#Quest_Speedrunning|Quest Speedrunning beta]] and updating the game engine to accommodate the launch.
+
+==Official worlds==
+[[File:Quest Speedrunning - welcome interface.png|thumb|280px|The interface that appears upon logging into a Speedrunning World for the first time.]]
+The following worlds are classified as servers for Quest Speedrunning:
+{| class="wikitable sortable align-center-1 align-center-3 sticky-header" style="text-align: left;"
+!World
+!Location
+!<span title="Members, red indicates PvP worlds, black indicates Deadman Mode, light blue/teal indicates Speedrunning, and blue indicates Tournament worlds" style="cursor:help; margin-left:3px;">(m)</span><!-- mems= pvp, deadman, yes, no, tournament-->
+!Activity
+{{WorldLine|502|United Kingdom|mems=speedrunning|Speedrunning World}}
+{{WorldLine|540|United States (west)|mems=speedrunning|Speedrunning World}}
+{{WorldLine|549|Germany|mems=speedrunning|Speedrunning World}}
+{{WorldLine|568|Australia|mems=speedrunning|Speedrunning World}}
+{{WorldLine|576|United States (east)|mems=speedrunning|Speedrunning World}}
+|}
+
+==Restrictions==
+[[File:Quest Speedrunning - speedrunning a quest.png|thumb|300px|Players speedrunning the quest [[Ernest the Chicken]].]]
+Speedrunning worlds have the same mechanics as regular worlds '''during''' a speedrun, with a few exceptions:
+* The [[tutorial]] is skipped, meaning the player will start immediately in [[Lumbridge]].
+* All accounts are treated as [[ironmen]], so trading with other players and the [[Grand Exchange]] are disabled.
+* [[PvP]] is disabled.
+* No access to [[Castle Wars]], [[Emir's Arena]], [[Falador Party Room]], [[Fight Pits]], [[Last Man Standing]], [[Rat Pits]], [[Soul Wars]], or [[Trouble Brewing]].
+* Teleport cooldowns (e.g. [[Home Teleport]]) are paused on logout.
+* [[Shop]]s have a static stock and items will never sell out. Items can still be sold to shops, but will be instantly deleted.
+* Items picked up from the floor are player-specific, so waiting for item spawns will not be an issue.
+* Dropped items act as normal, but are deleted once the speedrun ends.
+* [[Fire]]s lit by players always burn out after one minute, and ashes only appear to the player who lit the fire as well.
+* Fired ammunition, such as arrows, only appears to the player themselves.
+* [[Death]] works as normal.
+
+If the player is '''not on''' a speedrun, extra exceptions apply:
+* [[Experience]] gain is disabled.
+* Deaths are safe and any items dropped on death are deleted. If the player dies, they will respawn in [[Lumbridge]] with the items they had.
+
+==List of quests==
+[[File:Quest Speedrunning - speedrunning interface.png|thumb|300px|The main interface for Quest Speedrunning.]]
+{{Globals|quests speedrunning}} quests are available for players to perform a speedrun on. Below lists the quests available, their guides, and the time the player needs to beat in order to unlock the corresponding Speedrun Trophy.
+
+Not all quests will have the items readily provided to the player, in order to encourage strategising for the optimal routes to acquire the necessary items, while providing them with suitable items such as coins, food, and [[energy potion]]s. For example, players speedrunning [[Cook's Assistant]] will not be provided the [[pot of flour]], [[bucket of milk]], and [[egg]].
+
+{| class="wikitable lighttable individual sortable align-left-1 align-left-2 align-left-3" style="text-align:center;"
+! Quest !! Difficulty !! Length !! Bronze time !! Silver time !! Gold time !! Platinum time !! Diamond time
+!Global best{{efn|As of 25 October 2025}}
+!Plat−Global{{efn|Difference between Platinum and Global best as of 25 October 2025, Can be used to assess which quests may be the easiest to achieve Platinum time on for getting reward points.}}
+|-
+| [[X Marks the Spot/Speedrun guide|X Marks the Spot]]
+| class="nohighlight" data-sort-value="1" | Novice
+| class="nohighlight" data-sort-value="1" | Very Short
+| 0:03:15
+| 0:02:30
+| 0:02:00
+| 0:01:45
+| 0:01:40
+| {{NA|01:34.8}}
+| 00:10.2
+|-
+| [[Cook's Assistant/Speedrun guide|Cook's Assistant]]
+| class="nohighlight" data-sort-value="1" | Novice
+| class="nohighlight" data-sort-value="1" | Very Short
+| 0:03:30
+| 0:02:45
+| 0:02:15
+| 0:02:00
+| 0:01:45
+| {{NA|00:59.4}}
+| 01:00.6
+|-
+| [[Vampyre Slayer/Speedrun guide|Vampyre Slayer]]
+| class="nohighlight" data-sort-value="2" | Intermediate
+| class="nohighlight" data-sort-value="1" | Very Short
+| 0:06:15
+| 0:04:45
+| 0:03:45
+| 0:03:15
+| 0:02:50
+| {{NA|02:37.8}}
+| 00:37.2
+|-
+| [[Ernest the Chicken/Speedrun guide|Ernest the Chicken]]
+| class="nohighlight" data-sort-value="1" | Novice
+| class="nohighlight" data-sort-value="1" | Very Short
+| 0:05:45
+| 0:05:00
+| 0:04:30
+| 0:04:15
+| 0:03:45
+| {{NA|03:40.2}}
+| 00:34.8
+|-
+| [[Black Knights' Fortress/Speedrun guide|Black Knights' Fortress]]
+| class="nohighlight" data-sort-value="2" | Intermediate
+| class="nohighlight" data-sort-value="1" | Very Short
+| 0:08:30
+| 0:07:00
+| 0:06:00
+| 0:05:30
+| 0:05:00
+| {{NA|04:12.6}}
+| 01:17.4
+|-
+| [[Demon Slayer/Speedrun guide|Demon Slayer]]
+| class="nohighlight" data-sort-value="1" | Novice
+| class="nohighlight" data-sort-value="2" | Short
+| 0:16:00
+| 0:12:15
+| 0:09:45
+| 0:08:30
+| 0:07:30
+| {{NA|06:12.0}}
+| 02:18.0
+|-
+| [[Prince Ali Rescue/Speedrun guide|Prince Ali Rescue]]
+| class="nohighlight" data-sort-value="1" | Novice
+| class="nohighlight" data-sort-value="2" | Short
+| 0:17:00
+| 0:14:00
+| 0:12:00
+| 0:11:00
+| 0:09:30
+| {{NA|07:33.0}}
+| 03:27.0
+|-
+| [[Below Ice Mountain/Speedrun guide|Below Ice Mountain]]
+| class="nohighlight" data-sort-value="1" | Novice
+| class="nohighlight" data-sort-value="2" | Short
+| 0:19:00
+| 0:16:00
+| 0:14:00
+| 0:13:00
+| 0:11:00
+| {{NA|08:42.6}}
+| 04:17.4
+|-
+| [[Temple of the Eye/Speedrun guide|Temple of the Eye]]
+| class="nohighlight" data-sort-value="2" | Intermediate
+| class="nohighlight" data-sort-value="2" | Short
+| 0:19:00
+| 0:17:30
+| 0:16:30
+| 0:16:00
+| 0:13:30
+| {{NA|12:37.8}}
+| 03:22.2
+|-
+| [[Dragon Slayer I/Speedrun guide|Dragon Slayer I]]
+| class="nohighlight" data-sort-value="3" | Experienced
+| class="nohighlight" data-sort-value="3" | Medium
+| 0:37:00
+| 0:28:00
+| 0:22:00
+| 0:19:00
+| 0:16:00
+| {{NA|13:58.8}}
+| 05:01.2
+|-
+| [[A Taste of Hope/Speedrun guide|A Taste of Hope]]
+| class="nohighlight" data-sort-value="3" | Experienced
+| class="nohighlight" data-sort-value="3" | Medium
+| 0:44:00
+| 0:35:00
+| 0:29:00
+| 0:26:00
+| 0:21:00
+| {{NA|19:09.6}}
+| 06:50.4
+|-
+| [[Beneath Cursed Sands/Speedrun guide|Beneath Cursed Sands]]
+| class="nohighlight" data-sort-value="4" | Master
+| class="nohighlight" data-sort-value="3" | Medium
+| 0:45:00
+| 0:36:00
+| 0:30:00
+| 0:27:00
+| 0:22:00
+| {{NA|20:48.6}}
+| 06:11.4
+|-
+| [[A Kingdom Divided/Speedrun guide|A Kingdom Divided]]
+| class="nohighlight" data-sort-value="3" | Experienced
+| class="nohighlight" data-sort-value="4" | Long
+| 1:23:00
+| 1:08:00
+| 0:58:00
+| 0:53:00
+| 0:45:00
+| {{NA|41:11.4}}
+| 11:48.6
+|-
+| [[Sins of the Father/Speedrun guide|Sins of the Father]]
+| class="nohighlight" data-sort-value="4" | Master
+| class="nohighlight" data-sort-value="4" | Long
+| 1:18:00
+| 1:06:00
+| 0:58:00
+| 0:54:00
+| 0:45:00
+| {{NA|42:35.4}}
+| 11:24.6
+|-
+| [[Dragon Slayer II/Speedrun guide|Dragon Slayer II]]
+| class="nohighlight" data-sort-value="5" | Grandmaster
+| class="nohighlight" data-sort-value="5" | Very Long
+| 2:20:00
+| 1:50:00
+| 1:30:00
+| 1:20:00
+| 1:00:00
+| {{NA|55:33.6}}
+| 24:26.4
+|}
+{{Notelist}}
+
+==Rewards==
+===Trophies===
+[[File:Quest Speedrunning - completing a quest.png|thumb|300px|A player completes their speedrun for the quest [[Dragon Slayer II]].]]
+Players will be able to claim the trophies they have earned whilst speedrunning as an in-game item in the main game. In order to unlock them, the player must achieve that trophy time on each available quest, then claim it from [[Eliza]] in [[Varrock Square]].
+
+For example, to earn the [[bronze speedrun trophy]], the player must beat the bronze time for each quest.
+
+{| class="wikitable lighttable align-center-1 align-left-2"
+!colspan=2|Trophy
+!Requirement
+|-
+|{{plinkt|Bronze speedrun trophy|txt=Bronze}}
+|Beat the bronze time for all available quests.
+|-
+|{{plinkt|Silver speedrun trophy|txt=Silver}}
+|Beat the silver time for all available quests.
+|-
+|{{plinkt|Gold speedrun trophy|txt=Gold}}
+|Beat the gold time for all available quests.
+|-
+|{{plinkt|Platinum speedrun trophy|txt=Platinum}}
+|Beat the platinum time for all available quests.
+|-
+|{{plinkt|Diamond speedrun trophy|txt=Diamond}}
+|Beat the diamond time for all available quests.
+|}
+
+===Reward shop===
+[[File:Speedrunning Reward Shop.png|thumb|300px|Eliza in [[Varrock Square]], running the reward shop.]]
+Upon completion of a quest speedrun, the player is awarded with Speedrun Points, with the amount dependent on the trophy earned. These can only be earned once, for a total of 320 points per quest; in addition, diamond speedrun times do not offer additional points.
+* Bronze: 10 points
+* Silver: 30 points
+* Gold: 80 points
+* Platinum: 200 points
+
+Speedrun Points can be spent on untradeable rewards at the [[Speedrunning Reward Shop]], run by [[Eliza]] in the centre of [[Varrock]], just north of the [[Varrock General Store]] on main game worlds. There are a total of 4,800 Speedrun Points to earn across all available speedrun quests.
+
+Higher tiers of the adventurer's outfit do not require the previous tiers to purchase, but each set can be stored separately in an [[armour case]]. All rewards can be reclaimed for free.
+
+{| class="wikitable lighttable"
+|-
+! Reward !! Cost !! Description
+|-
+| [[Adventurer's outfit (tier 1)]]
+| 200
+| A cosmetic set of clothing representing Quest Speedrunning.
+|-
+| [[Adventurer's outfit (tier 2)]]
+| 600
+| A cosmetic set of clothing representing Quest Speedrunning.
+|-
+| [[Adventurer's outfit (tier 3)]]
+| 1,800
+| A cosmetic set of clothing representing Quest Speedrunning. Can be used on the [[graceful outfit]] to change its appearance.
+|-
+| [[Speedy teleport scroll]]
+| 600
+| A scroll that can be used to unlock a speedrunning themed [[Home Teleport]] animation.
+|-
+| [[Giant stopwatch]]
+| 1,200
+| A large, two-handed stopwatch that overrides the player's idle, walk, and run animations.
+|}
+
+==Concept art==
+<gallery mode="packed" heights="180">
+Quest Speedrunning Blog (6).png|Tier 1, 2 and 3 of the Adventurer's Outfit.
+Quest Speedrunning Blog (10).jpg|Adventurer's Outfit transmog to the Graceful Outfit
+Quest Speedrunning Blog (7).png|Speedy Teleport Scroll
+Quest Speedrunning Blog (8).jpg|Giant Stopwatch
+Quest Speedrunning outfits - early sketch explorations.png|Early explorations of the Adventurer's Outfits; outfit D, referencing ''Sonic the Hedgehog'', was drawn as a joke.
+</gallery>
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 11 November 2026
+|update = Quest Month: Week Two & TFA Changes
+|change = [[Mudfoot's Big Adventure]] will now auto-complete when setting up the following quests in Speedrunning worlds, meaning you can access the free weapons from Captain Harlan:
+* Vampyre Slayer
+* Black Knights' Fortress
+* Demon Slayer
+* Prince Ali Rescue
+* Below Ice Mountain
+* Dragon Slayer I
+}}
+{{Subject changes
+|date = 3 May 2023
+|update = Points-Based Combat Achievements
+|poll = Old School Content Poll 79: Quality of Life
+|change = 
+* Functionality in the [[Falador Party Room]] has been disabled.
+* The diamond trophy time for [[Dragon Slayer II]] has been reduced from 70 minutes to 60 minutes.
+}}
+{{Subject changes
+|date = 22 March 2023
+|update = Quest Speedrunning's Final Batch
+|change = 
+* Ashes and hunter traps can no longer be obtained by lighting a fire or placing a hunter trap before starting a speedrun.
+* [[Dragon Slayer II]] and [[Black Knights' Fortress]] are now available to speedrun.
+* A tier above platinum speedrun times, diamond, has been added, in addition to the [[diamond speedrun trophy]]. These do not offer additional points.
+}}
+{{Subject changes
+|date = 22 February 2023
+|update = 10th Birthday Event
+|change = [[Dragon Slayer II]] has entered into Open Beta.
+}}
+{{Subject changes
+|date = 8 February 2023
+|update = Poll 78 Updates & More
+|change =
+*[[X Marks the Spot]] and [[A Kingdom Divided]] are now available to speedrun.
+*[[Black Knights' Fortress]] has entered into Open Beta.
+}}
+{{Subject changes
+|date = 18 January 2023
+|update = Secrets of the North Improvements
+|change =
+*[[Below Ice Mountain]] and [[Temple of the Eye]] are now available to speedrun.
+*[[X Marks the Spot]] and [[A Kingdom Divided]] have entered into Open Beta.
+}}
+{{Subject changes
+|date = 13 December 2022
+|update = Christmas Event 2022
+|change = Made changes to the trophy times for [[A Taste of Hope]] and [[Temple of the Eye]].
+}}
+{{Subject changes
+|date = 7 December 2022
+|update = Quest Speedrunning: Batch 3 & More
+|change = 
+*[[A Taste of Hope]] and [[Sins of the Father]] are now available to speedrun.
+*Made changes to the trophy times for [[Beneath Cursed Sands]].
+*[[Below Ice Mountain]] and [[Temple of the Eye]] have entered into Open Beta.
+*Items dropped due to inventory overflow are now correctly deleted when starting a fresh speedrun.
+}}
+{{Subject changes
+|date = 26 October 2022
+|update = Halloween 2022
+|change = 
+* Fixed a bug which allowed players to skip obtaining Silverlight for [[Demon Slayer]]
+* Fixed a bug allowing people to skip obtaining some required items for [[Ernest the Chicken]]
+}}
+{{Subject changes
+|date = 19 October 2022
+|update = Fresh Start Worlds
+|poll = 
+|change = 
+* Various speedrun times were increased for Ernest the Chicken, Demon Slayer, and Dragon Slayer I; these are not retroactive and must be attempted again to earn the respective trophy.
+* An option to restart a speedrun has been added; pressing "Abandon Speedrun" will now prompt the player to abandon or reset the speedrun.
+* Most trapdoors and manholes should no longer close automatically.
+* Ironman downgrade messages are also no longer given on Speedrunning Worlds.
+}}
+{{Subject changes footer}}
+
+{{Quest Speedrunning}}
+{{Game modes}}
