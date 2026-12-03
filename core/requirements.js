@@ -105,7 +105,7 @@ export function describe(req, names = {}) {
   if (req.combatLevel) return `Combat ${req.combatLevel}`;
   if (req.quest) return (names.quests?.[req.quest]?.name ?? req.quest) + (req.milestone ? ` (${req.milestone})` : '');
   if (req.diary) return `${req.tier} ${req.diary} diary`;
-  if (req.item) return names.items?.[req.item]?.name ?? req.item;
+  if (req.item) return names.items?.[req.item]?.name ?? (/^x-/.test(req.item) ? (n => n[0].toUpperCase() + n.slice(1))(req.item.slice(2).replace(/-/g, ' ')) : req.item);   // x-fire-cape -> Fire cape
   if (req.kc) return `${req.n} ${req.kc} kills`;
   if (req.questPoints) return `${req.questPoints} quest points`;
   if (req.totalLevel) return `total level ${req.totalLevel}`;

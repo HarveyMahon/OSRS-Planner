@@ -5441,6 +5441,310 @@
       }
      }
     ]
+   },
+   {
+    "id": "fishing_afk_karambwans_then_dark_crabs_wilderness",
+    "kind": "afk",
+    "label": "Karambwans, then dark crabs (Wilderness)",
+    "intensity": 2,
+    "stages": [
+     {
+      "from": 1,
+      "name": "Shrimps",
+      "xpPerHr": 8000
+     },
+     {
+      "from": 20,
+      "name": "Fly fishing (AFK)",
+      "xpPerHr": 13000
+     },
+     {
+      "from": 30,
+      "name": "Fly fishing (AFK)",
+      "xpPerHr": 25000
+     },
+     {
+      "from": 40,
+      "name": "Fly fishing (AFK)",
+      "xpPerHr": 30000
+     },
+     {
+      "from": 50,
+      "name": "Fly fishing (AFK)",
+      "xpPerHr": 34000
+     },
+     {
+      "from": 58,
+      "name": "Barbarian fishing (AFK)",
+      "xpPerHr": 37000,
+      "note": "Needs part of Barbarian Training; also some Agility and Strength XP.",
+      "requires": {
+       "all": [
+        {
+         "skill": "Agility",
+         "level": 30
+        },
+        {
+         "skill": "Strength",
+         "level": 30
+        }
+       ]
+      }
+     },
+     {
+      "from": 65,
+      "name": "Karambwans",
+      "xpPerHr": 26500,
+      "costPerHr": -114840,
+      "note": "Includes catching the karambwanji bait; about 10% better with a fish barrel. Profit is the Wiki's figure.",
+      "requires": {
+       "all": [
+        {
+         "quest": "tai_bwo_wannai_trio"
+        }
+       ]
+      }
+     },
+     {
+      "from": 80,
+      "name": "Karambwans",
+      "xpPerHr": 32700,
+      "costPerHr": -138204,
+      "requires": {
+       "all": [
+        {
+         "quest": "tai_bwo_wannai_trio"
+        }
+       ]
+      }
+     },
+     {
+      "from": 85,
+      "name": "Dark crabs (Resource Area)",
+      "xpPerHr": 40000,
+      "xpEach": 130,
+      "inputs": [
+       {
+        "item": "11940",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "11934",
+        "qty": 1
+       }
+      ],
+      "costPerHr": 15400,
+      "wilderness": true,
+      "note": "Deep Wilderness with PKers; noted at Piles for 50 coins a crab (the cost here). Catches are worth live raw dark crab prices.",
+      "requires": {
+       "all": [
+        {
+         "diary": "wilderness",
+         "tier": "elite"
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "id": "fishing_balanced_karambwans_then_minnows_profit",
+    "kind": "balanced",
+    "label": "Karambwans, then minnows (profit)",
+    "intensity": 3,
+    "stages": [
+     {
+      "from": 1,
+      "name": "Shrimps",
+      "xpPerHr": 8000
+     },
+     {
+      "from": 20,
+      "name": "Fly fishing (AFK)",
+      "xpPerHr": 13000
+     },
+     {
+      "from": 30,
+      "name": "Fly fishing (AFK)",
+      "xpPerHr": 25000
+     },
+     {
+      "from": 40,
+      "name": "Fly fishing (AFK)",
+      "xpPerHr": 30000
+     },
+     {
+      "from": 50,
+      "name": "Fly fishing (AFK)",
+      "xpPerHr": 34000
+     },
+     {
+      "from": 58,
+      "name": "Barbarian fishing (AFK)",
+      "xpPerHr": 37000,
+      "note": "Needs part of Barbarian Training; also some Agility and Strength XP.",
+      "requires": {
+       "all": [
+        {
+         "skill": "Agility",
+         "level": 30
+        },
+        {
+         "skill": "Strength",
+         "level": 30
+        }
+       ]
+      }
+     },
+     {
+      "from": 65,
+      "name": "Karambwans",
+      "xpPerHr": 26500,
+      "costPerHr": -114840,
+      "note": "Includes catching the karambwanji bait; about 10% better with a fish barrel. Profit is the Wiki's figure.",
+      "requires": {
+       "all": [
+        {
+         "quest": "tai_bwo_wannai_trio"
+        }
+       ]
+      }
+     },
+     {
+      "from": 80,
+      "name": "Karambwans",
+      "xpPerHr": 32700,
+      "costPerHr": -138204,
+      "requires": {
+       "all": [
+        {
+         "quest": "tai_bwo_wannai_trio"
+        }
+       ]
+      }
+     },
+     {
+      "from": 82,
+      "name": "Minnows",
+      "xpPerHr": 40000,
+      "costPerHr": -183750,
+      "note": "Needs the full angler's outfit; minnows are traded for noted raw sharks (the Wiki's profit, no Rada's blessing).",
+      "requires": {
+       "all": [
+        {
+         "quest": "fishing_contest"
+        }
+       ]
+      }
+     },
+     {
+      "from": 90,
+      "name": "Minnows",
+      "xpPerHr": 45000,
+      "costPerHr": -238875,
+      "requires": {
+       "all": [
+        {
+         "quest": "fishing_contest"
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "id": "fishing_balanced_infernal_eels_profit",
+    "kind": "balanced",
+    "label": "Infernal eels (profit)",
+    "intensity": 3,
+    "stages": [
+     {
+      "from": 1,
+      "name": "Shrimps",
+      "xpPerHr": 8000
+     },
+     {
+      "from": 20,
+      "name": "Fly fishing (AFK)",
+      "xpPerHr": 13000
+     },
+     {
+      "from": 30,
+      "name": "Fly fishing (AFK)",
+      "xpPerHr": 25000
+     },
+     {
+      "from": 40,
+      "name": "Fly fishing (AFK)",
+      "xpPerHr": 30000
+     },
+     {
+      "from": 50,
+      "name": "Fly fishing (AFK)",
+      "xpPerHr": 34000
+     },
+     {
+      "from": 58,
+      "name": "Barbarian fishing (AFK)",
+      "xpPerHr": 37000,
+      "note": "Needs part of Barbarian Training; also some Agility and Strength XP.",
+      "requires": {
+       "all": [
+        {
+         "skill": "Agility",
+         "level": 30
+        },
+        {
+         "skill": "Strength",
+         "level": 30
+        }
+       ]
+      }
+     },
+     {
+      "from": 80,
+      "name": "Infernal eels",
+      "xpPerHr": 29700,
+      "costPerHr": -156114,
+      "note": "Needs a fire cape to enter Mor Ul Rek, ice gloves and a hammer; profit is the Wiki's figure without Tokkul (about 20% more with it).",
+      "requires": {
+       "all": [
+        {
+         "any": [
+          {
+           "item": "x-fire-cape"
+          },
+          {
+           "item": "x-infernal-cape"
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "from": 90,
+      "name": "Infernal eels",
+      "xpPerHr": 31800,
+      "costPerHr": -167535,
+      "requires": {
+       "all": [
+        {
+         "any": [
+          {
+           "item": "x-fire-cape"
+          },
+          {
+           "item": "x-infernal-cape"
+          }
+         ]
+        }
+       ]
+      }
+     }
+    ]
    }
   ],
   "Cooking": [

@@ -40,6 +40,7 @@ def T(kind, label, intensity, stages, note=None):
 
 
 EST = "Estimate: the Wiki gives no rate for this."
+FIRECAPE = [{"any": [{"item": "x-fire-cape"}, {"item": "x-infernal-cape"}]}]   # shown to the TzHaar-Ket guard
 BF_NOTE = ("Blast Furnace profit is the Wiki's figure after GE tax (coal bag, ice gloves, staminas; 200 trips an hour); "
            "below 60 Smithing you pay the foreman 2,500 coins every 10 minutes.")
 ZEAH_REQ = [{"skill": "Mining", "level": 38}, {"skill": "Crafting", "level": 38}]
@@ -538,6 +539,42 @@ SKILLS = {
             S(70, "Barbarian fishing (AFK)", 48000, req=[{"skill": "Agility", "level": 45}, {"skill": "Strength", "level": 45}]),
             S(80, "Barbarian fishing (AFK)", 52000, req=[{"skill": "Agility", "level": 45}, {"skill": "Strength", "level": 45}]),
             S(90, "Barbarian fishing (AFK)", 54000, req=[{"skill": "Agility", "level": 45}, {"skill": "Strength", "level": 45}]),
+        ]),
+        # Wiki P2P Fishing training (Dec 2026): profit routes
+        T("afk", "Karambwans, then dark crabs (Wilderness)", 2, [
+            S(1, "Shrimps", 8000),
+            S(20, "Fly fishing (AFK)", 13000),
+            S(30, "Fly fishing (AFK)", 25000),
+            S(40, "Fly fishing (AFK)", 30000),
+            S(50, "Fly fishing (AFK)", 34000),
+            S(58, "Barbarian fishing (AFK)", 37000, req=[{"skill": "Agility", "level": 30}, {"skill": "Strength", "level": 30}], note="Needs part of Barbarian Training; also some Agility and Strength XP."),
+            S(65, "Karambwans", 26500, cost=-114840, quest=["Tai Bwo Wannai Trio"], note="Includes catching the karambwanji bait; about 10% better with a fish barrel. Profit is the Wiki's figure."),
+            S(80, "Karambwans", 32700, cost=-138204, quest=["Tai Bwo Wannai Trio"]),
+            S(85, "Dark crabs (Resource Area)", 40000, each=130, inp={"Dark fishing bait": 1}, out={"Raw dark crab": 1}, cost=15400, wild=True,
+              req=[{"diary": "wilderness", "tier": "elite"}],
+              note="Deep Wilderness with PKers; noted at Piles for 50 coins a crab (the cost here). Catches are worth live raw dark crab prices."),
+        ]),
+        T("balanced", "Karambwans, then minnows (profit)", 3, [
+            S(1, "Shrimps", 8000),
+            S(20, "Fly fishing (AFK)", 13000),
+            S(30, "Fly fishing (AFK)", 25000),
+            S(40, "Fly fishing (AFK)", 30000),
+            S(50, "Fly fishing (AFK)", 34000),
+            S(58, "Barbarian fishing (AFK)", 37000, req=[{"skill": "Agility", "level": 30}, {"skill": "Strength", "level": 30}], note="Needs part of Barbarian Training; also some Agility and Strength XP."),
+            S(65, "Karambwans", 26500, cost=-114840, quest=["Tai Bwo Wannai Trio"], note="Includes catching the karambwanji bait; about 10% better with a fish barrel. Profit is the Wiki's figure."),
+            S(80, "Karambwans", 32700, cost=-138204, quest=["Tai Bwo Wannai Trio"]),
+            S(82, "Minnows", 40000, cost=-183750, quest=["Fishing Contest"], note="Needs the full angler's outfit; minnows are traded for noted raw sharks (the Wiki's profit, no Rada's blessing)."),
+            S(90, "Minnows", 45000, cost=-238875, quest=["Fishing Contest"]),
+        ]),
+        T("balanced", "Infernal eels (profit)", 3, [
+            S(1, "Shrimps", 8000),
+            S(20, "Fly fishing (AFK)", 13000),
+            S(30, "Fly fishing (AFK)", 25000),
+            S(40, "Fly fishing (AFK)", 30000),
+            S(50, "Fly fishing (AFK)", 34000),
+            S(58, "Barbarian fishing (AFK)", 37000, req=[{"skill": "Agility", "level": 30}, {"skill": "Strength", "level": 30}], note="Needs part of Barbarian Training; also some Agility and Strength XP."),
+            S(80, "Infernal eels", 29700, cost=-156114, req=FIRECAPE, note="Needs a fire cape to enter Mor Ul Rek, ice gloves and a hammer; profit is the Wiki's figure without Tokkul (about 20% more with it)."),
+            S(90, "Infernal eels", 31800, cost=-167535, req=FIRECAPE),
         ]),
     ],
     "Cooking": [
