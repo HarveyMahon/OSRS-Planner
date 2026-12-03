@@ -176,6 +176,40 @@ def reward_xp(text):
     return xp
 
 
+# Quest times (minutes): 2x the Quest Speedrunning bronze time where there is one (a normal player banks, buys
+# items and reads the dialogue; the speedrun mode hands out levels and some items); otherwise 2x the median bronze
+# time of the speedrun quests with the same Wiki length rating. (Measured against those 15 quests, the length rating
+# predicts the time better than the size of the quick guide does.)
+SLOWER = 2
+
+
+def speedrun_bronze():
+    path = CACHE / "quest_guides" / "quest_speedrunning.txt"
+    if not path.exists():
+        return {}
+    out = {}
+    for m in re.finditer(r"\|\s*\[\[[^|\]]*\|([^\]]+)\]\]\s*\n\|[^\n]*\n\|[^\n]*\n\|\s*(\d+):(\d+):(\d+)", path.read_text(encoding="utf-8")):
+        out[m.group(1)] = int(m.group(2)) * 60 + int(m.group(3)) + int(m.group(4)) / 60
+    return out
+
+
+def quest_minutes(doc):
+    bronze = speedrun_bronze()
+    if not bronze:
+        return
+    rating = lambda q: (q.get("length") or "Short").split(" to ")[0].strip()
+    by_rating = {}
+    for q in doc["quests"].values():
+        if q["name"] in bronze:
+            by_rating.setdefault(rating(q), []).append(bronze[q["name"]])
+    median = lambda v: sorted(v)[len(v) // 2] if len(v) % 2 else sum(sorted(v)[len(v) // 2 - 1:len(v) // 2 + 1]) / 2
+    for q in doc["quests"].values():
+        if q["name"] in bronze:
+            q["minutes"], q["minutesFrom"] = round(SLOWER * bronze[q["name"]]), "speedrun"
+        elif rating(q) in by_rating:
+            q["minutes"], q["minutesFrom"] = round(SLOWER * median(by_rating[rating(q)])), "length"
+
+
 def main():
     refetch = "--refetch" in sys.argv
     quests = cached("quest_titles.json", lambda: {"quests": members("Category:Quests"), "miniquests": members("Category:Miniquests")}, refetch)
@@ -232,6 +266,7 @@ def main():
         if rc:
             q["recommendedCombat"] = int(rc.group(1))
         parsed += 1
+    quest_minutes(doc)
     doc["quests"] = dict(sorted(doc["quests"].items(), key=lambda kv: kv[1]["name"]))
     doc["meta"]["description"] = ("Quests and miniquests with their requirements (skills, prerequisite quests, quest points, "
                                   "combat level), quest points and fixed XP rewards (not lamps) awarded, the recommended combat level, and a recommended Agility level as a requirement, from the Wiki's Quest details. Imported by "

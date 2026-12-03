@@ -37,7 +37,9 @@ export function trackFor(training, skill, intensity, { hideWild = false } = {}) 
 
 // Rough hours for a quest from the Wiki's length rating
 const QUEST_HOURS = { 'very short': 0.25, short: 0.5, medium: 1, long: 2, 'very long': 4 };
+// (quests.json's minutes, when there: 2x the speedrun bronze time, or by length rating; see import_quests.py)
 export const questHours = q => {
+  if (q?.minutes > 0) return q.minutes / 60;
   const l = (q?.length || '').toLowerCase();
   const key = Object.keys(QUEST_HOURS).sort((a, b) => b.length - a.length).find(k => l.includes(k));
   return key ? QUEST_HOURS[key] : 0.5;
