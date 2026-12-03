@@ -4398,6 +4398,408 @@
       }
      }
     ]
+   },
+   {
+    "id": "smithing_balanced_anvil_platebodies_steel_mithril_adamant",
+    "kind": "balanced",
+    "label": "Anvil platebodies (steel, mithril, adamant)",
+    "intensity": 3,
+    "stages": [
+     {
+      "from": 1,
+      "name": "Bronze daggers",
+      "xpPerHr": 13900,
+      "xpEach": 12.5,
+      "inputs": [
+       {
+        "item": "2349",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "1205",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 5,
+      "name": "Bronze scimitars",
+      "xpPerHr": 25700,
+      "xpEach": 25,
+      "inputs": [
+       {
+        "item": "2349",
+        "qty": 2
+       }
+      ],
+      "outputs": [
+       {
+        "item": "1321",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 9,
+      "name": "Bronze warhammers",
+      "xpPerHr": 36200,
+      "xpEach": 37.5,
+      "inputs": [
+       {
+        "item": "2349",
+        "qty": 3
+       }
+      ],
+      "outputs": [
+       {
+        "item": "1337",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 18,
+      "name": "Bronze platebodies",
+      "xpPerHr": 52100,
+      "xpEach": 62.5,
+      "inputs": [
+       {
+        "item": "2349",
+        "qty": 5
+       }
+      ],
+      "outputs": [
+       {
+        "item": "1117",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 24,
+      "name": "Iron warhammers",
+      "xpPerHr": 72300,
+      "xpEach": 75,
+      "inputs": [
+       {
+        "item": "2351",
+        "qty": 3
+       }
+      ],
+      "outputs": [
+       {
+        "item": "1335",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 33,
+      "name": "Iron platebodies",
+      "xpPerHr": 104200,
+      "xpEach": 125,
+      "inputs": [
+       {
+        "item": "2351",
+        "qty": 5
+       }
+      ],
+      "outputs": [
+       {
+        "item": "1115",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 39,
+      "name": "Steel warhammers",
+      "xpPerHr": 108500,
+      "xpEach": 112.5,
+      "inputs": [
+       {
+        "item": "2353",
+        "qty": 3
+       }
+      ],
+      "outputs": [
+       {
+        "item": "1339",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 48,
+      "name": "Steel platebodies",
+      "xpPerHr": 144000,
+      "xpEach": 187.5,
+      "inputs": [
+       {
+        "item": "2353",
+        "qty": 5
+       }
+      ],
+      "outputs": [
+       {
+        "item": "1119",
+        "qty": 1
+       }
+      ],
+      "note": "At an anvil next to a bank (Prifddinas, 11-tick)."
+     },
+     {
+      "from": 68,
+      "name": "Mithril platebodies",
+      "xpPerHr": 200000,
+      "xpEach": 250,
+      "inputs": [
+       {
+        "item": "2359",
+        "qty": 5
+       }
+      ],
+      "outputs": [
+       {
+        "item": "1121",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 88,
+      "name": "Adamant platebodies",
+      "xpPerHr": 240000,
+      "xpEach": 312.5,
+      "inputs": [
+       {
+        "item": "2361",
+        "qty": 5
+       }
+      ],
+      "outputs": [
+       {
+        "item": "1123",
+        "qty": 1
+       }
+      ],
+      "note": "300K with the Smiths' Uniform at the Prifddinas anvil; profitable from here (more if you high alch them)."
+     }
+    ]
+   },
+   {
+    "id": "smithing_balanced_blast_furnace_bars_profit",
+    "kind": "balanced",
+    "label": "Blast Furnace bars (profit)",
+    "intensity": 3,
+    "stages": [
+     {
+      "from": 1,
+      "name": "Bronze daggers",
+      "xpPerHr": 13900,
+      "xpEach": 12.5,
+      "inputs": [
+       {
+        "item": "2349",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "1205",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 15,
+      "name": "Blast Furnace: iron bars",
+      "xpPerHr": 75000,
+      "costPerHr": -494703,
+      "note": "Blast Furnace profit is the Wiki's figure after GE tax (coal bag, ice gloves, staminas; 200 trips an hour); below 60 Smithing you pay the foreman 2,500 coins every 10 minutes."
+     },
+     {
+      "from": 30,
+      "name": "Blast Furnace: steel bars",
+      "xpPerHr": 94500,
+      "costPerHr": -1445103,
+      "note": "Profit is the Wiki's figure after GE tax; about 1.2M cash to start."
+     },
+     {
+      "from": 50,
+      "name": "Blast Furnace: mithril bars",
+      "xpPerHr": 108000,
+      "costPerHr": -1362303
+     },
+     {
+      "from": 70,
+      "name": "Blast Furnace: adamantite bars",
+      "xpPerHr": 101250,
+      "costPerHr": -1650303,
+      "note": "Less XP than mithril, more profit."
+     },
+     {
+      "from": 85,
+      "name": "Blast Furnace: runite bars",
+      "xpPerHr": 107500,
+      "costPerHr": -2011023,
+      "note": "About 23.7M cash to start."
+     }
+    ]
+   },
+   {
+    "id": "smithing_afk_dart_tips_little_attention",
+    "kind": "afk",
+    "label": "Dart tips (little attention)",
+    "intensity": 1,
+    "stages": [
+     {
+      "from": 1,
+      "name": "Bronze daggers",
+      "xpPerHr": 13900,
+      "xpEach": 12.5,
+      "inputs": [
+       {
+        "item": "2349",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "1205",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 4,
+      "name": "Bronze dart tips",
+      "xpPerHr": 13250,
+      "xpEach": 12.5,
+      "inputs": [
+       {
+        "item": "2349",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "819",
+        "qty": 10
+       }
+      ],
+      "note": "Without the Smiths' Uniform (about 20% more XP with it).",
+      "requires": {
+       "all": [
+        {
+         "quest": "the_tourist_trap"
+        }
+       ]
+      }
+     },
+     {
+      "from": 19,
+      "name": "Iron dart tips",
+      "xpPerHr": 26500,
+      "xpEach": 25,
+      "inputs": [
+       {
+        "item": "2351",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "820",
+        "qty": 10
+       }
+      ],
+      "requires": {
+       "all": [
+        {
+         "quest": "the_tourist_trap"
+        }
+       ]
+      }
+     },
+     {
+      "from": 34,
+      "name": "Steel dart tips",
+      "xpPerHr": 39750,
+      "xpEach": 37.5,
+      "inputs": [
+       {
+        "item": "2353",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "821",
+        "qty": 10
+       }
+      ],
+      "requires": {
+       "all": [
+        {
+         "quest": "the_tourist_trap"
+        }
+       ]
+      }
+     },
+     {
+      "from": 54,
+      "name": "Mithril dart tips",
+      "xpPerHr": 53000,
+      "xpEach": 50,
+      "inputs": [
+       {
+        "item": "2359",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "822",
+        "qty": 10
+       }
+      ],
+      "requires": {
+       "all": [
+        {
+         "quest": "the_tourist_trap"
+        }
+       ]
+      }
+     },
+     {
+      "from": 74,
+      "name": "Adamant dart tips",
+      "xpPerHr": 66250,
+      "xpEach": 62.5,
+      "inputs": [
+       {
+        "item": "2361",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "823",
+        "qty": 10
+       }
+      ],
+      "requires": {
+       "all": [
+        {
+         "quest": "the_tourist_trap"
+        }
+       ]
+      }
+     }
+    ]
    }
   ],
   "Fishing": [

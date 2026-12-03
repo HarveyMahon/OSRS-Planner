@@ -40,6 +40,8 @@ def T(kind, label, intensity, stages, note=None):
 
 
 EST = "Estimate: the Wiki gives no rate for this."
+BF_NOTE = ("Blast Furnace profit is the Wiki's figure after GE tax (coal bag, ice gloves, staminas; 200 trips an hour); "
+           "below 60 Smithing you pay the foreman 2,500 coins every 10 minutes.")
 ZEAH_REQ = [{"skill": "Mining", "level": 38}, {"skill": "Crafting", "level": 38}]
 ZEAH_BLOOD = ("Profit is the Wiki's figure without Raiments of the Eye (781K with it); more with the elite Kourend & Kebos "
               "diary. Needs 38 Mining, 38 Crafting, a chisel and a pickaxe; also gives ~5.8K Crafting and ~4.2K Mining XP/hr. "
@@ -451,6 +453,36 @@ SKILLS = {
             S(1, "Bronze daggers", 13900, each=12.5, inp={"Bronze bar": 1}, out={"Bronze dagger": 1}),
             S(35, "Steel cannonballs (double ammo mould)", 27648, each=25.6, inp={"Steel bar": 1}, out={"Steel cannonball": 4}, quest=["Dwarf Cannon"],
               note="Needs even less attention than dart tips; profitable."),
+        ]),
+        # Wiki P2P Smithing training (Dec 2026): anvil platebodies, Blast Furnace bars, dart tips
+        T("balanced", "Anvil platebodies (steel, mithril, adamant)", 3, [
+            S(1, "Bronze daggers", 13900, each=12.5, inp={"Bronze bar": 1}, out={"Bronze dagger": 1}),
+            S(5, "Bronze scimitars", 25700, each=25, inp={"Bronze bar": 2}, out={"Bronze scimitar": 1}),
+            S(9, "Bronze warhammers", 36200, each=37.5, inp={"Bronze bar": 3}, out={"Bronze warhammer": 1}),
+            S(18, "Bronze platebodies", 52100, each=62.5, inp={"Bronze bar": 5}, out={"Bronze platebody": 1}),
+            S(24, "Iron warhammers", 72300, each=75, inp={"Iron bar": 3}, out={"Iron warhammer": 1}),
+            S(33, "Iron platebodies", 104200, each=125, inp={"Iron bar": 5}, out={"Iron platebody": 1}),
+            S(39, "Steel warhammers", 108500, each=112.5, inp={"Steel bar": 3}, out={"Steel warhammer": 1}),
+            S(48, "Steel platebodies", 144000, each=187.5, inp={"Steel bar": 5}, out={"Steel platebody": 1}, note="At an anvil next to a bank (Prifddinas, 11-tick)."),
+            S(68, "Mithril platebodies", 200000, each=250, inp={"Mithril bar": 5}, out={"Mithril platebody": 1}),
+            S(88, "Adamant platebodies", 240000, each=312.5, inp={"Adamantite bar": 5}, out={"Adamant platebody": 1},
+              note="300K with the Smiths' Uniform at the Prifddinas anvil; profitable from here (more if you high alch them)."),
+        ]),
+        T("balanced", "Blast Furnace bars (profit)", 3, [
+            S(1, "Bronze daggers", 13900, each=12.5, inp={"Bronze bar": 1}, out={"Bronze dagger": 1}),
+            S(15, "Blast Furnace: iron bars", 75000, cost=-494703, note=BF_NOTE),
+            S(30, "Blast Furnace: steel bars", 94500, cost=-1445103, note="Profit is the Wiki's figure after GE tax; about 1.2M cash to start."),
+            S(50, "Blast Furnace: mithril bars", 108000, cost=-1362303),
+            S(70, "Blast Furnace: adamantite bars", 101250, cost=-1650303, note="Less XP than mithril, more profit."),
+            S(85, "Blast Furnace: runite bars", 107500, cost=-2011023, note="About 23.7M cash to start."),
+        ]),
+        T("afk", "Dart tips (little attention)", 1, [
+            S(1, "Bronze daggers", 13900, each=12.5, inp={"Bronze bar": 1}, out={"Bronze dagger": 1}),
+            S(4, "Bronze dart tips", 13250, each=12.5, inp={"Bronze bar": 1}, out={"Bronze dart tip": 10}, quest=["The Tourist Trap"], note="Without the Smiths' Uniform (about 20% more XP with it)."),
+            S(19, "Iron dart tips", 26500, each=25, inp={"Iron bar": 1}, out={"Iron dart tip": 10}, quest=["The Tourist Trap"]),
+            S(34, "Steel dart tips", 39750, each=37.5, inp={"Steel bar": 1}, out={"Steel dart tip": 10}, quest=["The Tourist Trap"]),
+            S(54, "Mithril dart tips", 53000, each=50, inp={"Mithril bar": 1}, out={"Mithril dart tip": 10}, quest=["The Tourist Trap"]),
+            S(74, "Adamant dart tips", 66250, each=62.5, inp={"Adamantite bar": 1}, out={"Adamant dart tip": 10}, quest=["The Tourist Trap"]),
         ]),
     ],
     "Fishing": [
