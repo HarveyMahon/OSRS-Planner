@@ -1,0 +1,335 @@
+{{Infobox Item
+|version1 = Untrimmed
+|version2 = Trimmed
+|name1 = Achievement diary cape
+|name2 = Achievement diary cape (t)
+|image1 = [[File:Achievement diary cape.png]]
+|image2 = [[File:Achievement diary cape (t).png]]
+|release1 = [[6 May]] [[2016]]
+|release2 = [[5 March]] [[2015]]
+|update1 = Monkey Madness II
+|update2 = Achievement Diaries
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = Yes
+|stackable = No
+|noteable = No
+|options1 = Wear, Teleport, Trim, Drop
+|options2 = Wear, Teleport, Untrim, Drop
+|wornoptions1 = Trim, Teleport
+|wornoptions2 = Untrim, Teleport
+|examine1 = The cape worn by experienced adventurers.
+|examine2 = The cape worn by only the most elite and experienced adventurers.
+|value = 99000
+|weight = 0.453
+|id1 = 19476
+|id2 = 13069
+}}
+{{Synced switch
+|version1 = [[File:Achievement diary cape detail.png|left|120px]]
+|version2 = [[File:Achievement diary cape (t) detail.png|left|120px]]
+}}
+The '''achievement diary cape''' can be obtained by players who have completed all [[Achievement Diaries]]. It can be purchased along with its [[Achievement diary hood|hood]] for 99,000 [[coins]], from [[Twiggy O'Korn]] in [[Draynor Village]]. The cape becomes trimmed after completion of all [[quests]], as do the [[quest point cape|quest cape]] and [[music cape]] after completing all diaries. The cape is notable for providing [[Transportation|teleports]] to all diary masters, and offering a close [[bank]] teleport, and options that are useful for optimal [[Runecrafting]] and [[Farming runs]].
+
+If a new quest is released, the cape will untrim itself, and will not be able to be re-trimmed until the player completes it. Unlike [[Capes of Accomplishment|skillcapes]], the achievement diary cape can be trimmed and untrimmed at will, provided that the player meets the requirements. The cape provides a +4 prayer bonus, regardless of whether or not it is trimmed. Untrimmed skill capes will '''not''' be trimmed from trimming the achievement diary cape. Obtaining the music cape is not necessary to trim the diary cape.
+
+{{Costume storage|cape rack|achievement diary cape set, along with the [[achievement diary hood|hood]]|set=true}}
+
+<!--
+As of 26 February 2020, there are '''15,223''' current members that have obtained the achievement diary cape.{{CiteVideo|author=Old School RuneScape|title=OSRS Data Stream 2020 - Old School RuneScape's 7th Birthday!|url=https://www.youtube.com/watch?v=UfB2bBacxJ8&t=31m43s|timestamp=31m43s|date=26 February 2020|site=YouTube|notes=|name=}}
+-->
+[[File:Achievement diary cape (t) emote.gif|thumb|200px|A player performing the cape's emote.|class=notpageimage]]
+
+==Combat stats==
+{{Infobox Bonuses
+|version1 = Untrimmed
+|version2 = Trimmed
+|astab = 0
+|aslash = 0
+|acrush = 0
+|amagic = 0
+|arange = 0
+|dstab = +9
+|dslash = +9
+|dcrush = +9
+|dmagic = +9
+|drange = +9
+|str = 0
+|rstr = 0
+|mdmg = 0
+|prayer = +4
+|slot = cape
+|image1 = [[File:Achievement diary cape equipped.png]]
+|image2 = [[File:Achievement diary cape (t) equipped.png]]
+|altimage1 = [[File:Achievement diary cape equipped female.png]]
+|altimage2 = [[File:Achievement diary cape (t) equipped female.png]]
+}}
+
+==Requirements==
+The diary cape requires completion of all [[Achievement Diaries|achievement diaries]], as well as completion of all [[quests]] in the game at some point in time. Once the [[quest point cape]] task for the [[elite Lumbridge & Draynor Diary]] has been completed once, players will '''not''' lose their completion of the task.{{Sync}}
+{{DiarySkillStats
+|selectable=true
+|float=no
+|margin=no
+|extra-css=width:inherit;
+|Attack = 50
+|AttackNotes = {{boostable|n}}
+|Hitpoints = 70
+|HitpointsNotes = {{boostable|n}}
+|Mining = 85
+|Strength = 76
+|Agility = 90
+|Smithing = 91
+|Defence = 70
+|DefenceNotes = {{boostable|n}}
+|Herblore = 90
+|Fishing = 96
+|Ranged = 70
+|RangedNotes = {{boostable|n}}
+|Thieving = 91
+|ThievingNotes = {{boostable|n}}
+|Cooking = 95
+|Prayer = 85
+|PrayerNotes = {{boostable|n}}
+|Crafting = 85
+|Firemaking = 85
+|Magic = 96
+|Fletching = 95
+|Woodcutting = 90
+|Runecraft = 91
+|Slayer = 95
+|Farming = 91
+|Construction = 78
+|Hunter = 70
+|HunterNotes = {{boostable|n}}
+|Combat = 100
+|Quest = {{Globals|quest points}}
+|Total = 1922
+|SailingNotes={{boostable|n}}|Sailing=62}}
+{{Notelist}}
+
+The indicated skills have a level requirement that cannot be [[temporary boost|temporarily boosted]]. However, some diary tasks with a lower level requirement ''can'' be boosted, as detailed below. All other level requirements may be boosted to some extent. The following requirements cannot be fully boosted:
+{| class="wikitable"
+!Skill
+!Non-boostable requirement
+!Closest boostable requirement
+|-
+|{{SCP|Strength}}
+|70, for the [[Fremennik Diary#Elite|Fremennik elite diary]]
+|76, for the [[Morytania Diary#Elite|Morytania elite diary]]
+|-
+|{{SCP|Slayer}}
+|93, for the [[Western Provinces Diary#Elite|Western Provinces elite diary]]
+|95, for the [[Kourend & Kebos Diary#Elite|Kourend elite diary]]
+|-
+|{{SCP|Combat}}
+|100, for the [[Western Provinces Diary#Hard|Western Provinces hard diary]]
+|N/A; other requirements only result in a combat level of 87
+|}
+Players who possess the [[Raiments of the Eye]] can accomplish several [[Runecraft|Runecrafting]] tasks with a dramatically lower level than was previously required before the outfit's release due to the 1.6x rune multiplier:
+
+* [[Falador Diary#Elite|Falador hard diary]] normally requires 56, but can be completed at 42 with the outfit.
+* [[Falador Diary#Elite|Falador elite diary]] - Normally requires 88, but can be completed at 55 with the outfit.
+* [[Lumbridge & Draynor Diary#Elite|Lumbridge elite diary]] - Normally requires 76, but can be completed at 57 with the outfit.
+* [[Varrock elite|Varrock elite diary]] - Normally requires 78, but can be completed at 52 with the outfit.
+
+The [[Karamja Diary#Elite|Karamja elite diary]]'s 91 Runecrafting requirement cannot be lowered with the outfit, but can still be boosted, from as low as level 86.
+
+==Teleports==
+The cape offers unlimited teleports to any [[Achievement Diary|diary]] master, with the exception of [[The 'Wedge']], whose teleport is replaced by one to the [[flax keeper]] south-west of him. The cape also provides a teleport to [[Twiggy O'Korn]].
+
+Below is the list of NPCs players can teleport to, with their keyboard shortcuts included in the name:
+
+{| class="wikitable"
+!Chathead
+!Name
+!Location
+!Uses
+|-
+|[[File:Two-pints chathead.png|center|link=Two-pints]]
+|1. [[Two-pints]]
+|{{Map|2574,3326|2575,3326|2575,3325|2576,3325|2576,3324|2575,3324|2575,3323|2574,3323|2574,3324|2573,3324|2573,3325|2574,3325|mtype=polygon}}
+|
+* Completing multiple [[clue scroll]] steps
+|-
+|[[File:Jarr chathead.png|center|link=Jarr]]
+|2. [[Jarr]]
+|{{Map|3299,3123|3301,3123|3301,3122|3302,3122|3302,3120|3300,3120|3300,3121|3299,3121|mtype=polygon}}
+|
+* [[Fastest bank teleports|Third-fastest]] unlimited teleport to a bank after [[Crafting cape]] and [[Sailing cape]]{{Efn|Requires boat to be docked at [[Charred Island]] and use of Teleport to Boat function, which requires boat to have [[Greater teleportation focus (facility)]].}}.
+* Banking when fighting the [[Kalphite Queen]]
+|-
+|[[File:Sir Rebral chathead.png|center|link=Sir Rebral]]
+|3. [[Sir Rebral]]
+|{{Map|2977,3345|r=1.5|mtype=square}}
+|
+* Closest unlimited teleport to a bank if on a PvP world
+* Returning to [[Falador]] while fighting the [[Giant Mole]]
+|-
+|[[File:Thorodin chathead.png|center|link=Thorodin]]
+|4. [[Thorodin]]
+|{{Map|2659,3627|r=1.5|mtype=square}}
+|
+* Completing multiple [[clue scroll]] steps
+* [[Rellekka]] house portal
+|-
+|[[File:Flax keeper chathead.png|center|link=Flax keeper]]
+|5. [[Flax keeper]]
+|{{Map|2744,3444|r=1.5|mtype=square}}
+|
+* Teleporting to [[Seers' Village]] when not on the [[standard spellbook]]
+|-
+|[[File:Pirate Jackie the Fruit chathead.png|center|link=Pirate Jackie the Fruit]]
+|6. [[Pirate Jackie the Fruit]]
+|{{Map|2809,3193|2812,3193|2812,3191|2810,3191|2810,3190|2809,3190|mtype=polygon}}
+|
+* [[Farming runs]]
+* [[Money making guide/Hunting implings|Hunting implings]]
+|-
+|[[File:Kaleb Paramaya chathead.png|center|link=Kaleb Paramaya]]
+|7. [[Kaleb Paramaya]] (retired)
+|{{Map|2860,2997|2861,2997|2861,2996|2862,2996|2862,2997|2863,2997|2863,2994|2860,2994|plane=1|mtype=polygon}}
+|
+* Crafting [[nature runes]]
+* Getting Slayer tasks from [[Duradel]] or [[Kuradal]]
+|-
+|[[File:Jungle forester chathead.png|center|link=Jungle forester]]
+|8. [[Jungle forester]] (retired)
+|{{Map|2795,2945|r=1.5|mtype=square}}
+|
+* Completing [[Kharazi Jungle]] clue steps
+|-
+|[[File:TzHaar-Mej chathead.png|center|link=TzHaar-Mej (Diary)]]
+|9. [[TzHaar-Mej (Diary)|TzHaar-Mej]] (retired)
+|{{Map|2455,5133|r=1.5|mapID=23|mtype=square}}
+|
+|-
+|[[File:Elise chathead.png|center|link=Elise]]
+|A. [[Elise]]
+|{{Map|1647,3666|r=1.5|mtype=square}}
+|
+* Teleporting to [[Kourend Castle|Kourend]] when not on the [[standard spellbook]]
+|-
+|[[File:Mikasi chathead.png|center|link=Mikasi]]
+|B. [[Mikasi]]{{Efn|Although Mikasi is the diary master listed, the player is teleported closer to the [[Lumbridge Guide]]}}
+|{{Map|3239,3220|r=1.5|mtype=square}}
+|
+* Teleporting to [[Lumbridge]] when not on the [[standard spellbook]]
+|-
+|[[File:Le-sabrè chathead.png|center|link=Le-sabrè]]
+|C. [[Le-sabrè]]
+|{{Map|3465,3477|r=1.5|mtype=square}}
+|
+* Teleporting to [[Canifis]] when not on the [[Ancient Magicks|Ancient spellbook]]
+* [[Farming runs]] that use the [[Special patches|mushroom patch]]
+* Nearest [[Fairy rings|fairy ring]] teleport of the cape
+|-
+|[[File:Toby chathead.png|center|link=Toby]]
+|D. [[Toby]]
+|{{Map|3223,3416|3225,3416|3225,3415|3226,3415|3226,3413|3225,3413|3225,3414|3224,3414|3224,3413|3223,3413|mtype=polygon}}
+|
+* Teleporting to [[Varrock]] when not on the [[standard spellbook]]
+|-
+|[[File:Lesser Fanatic chathead.png|center|link=Lesser Fanatic]]
+|E. [[Lesser Fanatic]]
+|{{Map|3122,3516|r=1.5|mtype=square}}
+|
+* [[Runecrafting]] via the [[Abyss]]
+* Getting Slayer tasks from [[Krystilia]]
+|-
+|[[File:Elder Gnome child chathead.png|center|link=Elder Gnome child]]
+|F. [[Elder Gnome child]]
+|{{Map|2467,3459|r=1.5|mtype=square}}
+|
+* [[Farming runs]] that use the [[tree patch]] or the [[fruit tree patch]]
+* Quick access to the [[Balloon_transport_system|balloon transport system]].
+|-
+|[[File:Twiggy O'Korn chathead.png|center|link=Twiggy O'Korn]]
+|G. [[Twiggy O'Korn]]
+|{{Map|3097,3226|r=1.5|mtype=square}}
+|
+* Completing multiple [[clue scroll]] steps
+|-
+|}
+{{Notelist}}
+
+==Shop locations==
+{{Store locations list|Achievement diary cape}}
+
+==Used in recommended equipment==
+{{main|Cape of Accomplishment#Used in recommended equipment}}
+{{Used in recommended equipment|Achievement diary cape,Achievement diary cape (t)}}
+
+==Changes==
+{{Subject changes header}}
+{{Subject changes
+|date = 3 November 2026
+|update = Quest Month Kick Off, TFA Tweaks & More
+|change = [[Hatius Cosaintus]] has been relocated to the upstairs of the [[Rising Sun Inn]] in Falador. [[Mikasi]], the former Magic tutor, has taken his place in Lumbridge and now serve as the task master.
+}}
+{{Subject changes
+|date = 26 August 2020
+|update = Mahogany Homes
+|change = Trimmed Achievement Diary Capes can now be stored on [[cape rack]]s in the Player Owned House.
+}}
+{{Subject changes
+|date = 12 August 2020
+|update = Darker Graceful and Other Changes
+|poll =
+|change = The daily teleport limit has been removed from the cape.
+}}
+{{Subject changes
+|date = 23 July 2020
+|update = Poll 71 and Ferox Enclave Updates
+|poll =
+|change = The cape will no longer perform its skillcape emote where space is too restricted.
+}}
+{{Subject changes
+|date = 10 January 2019
+|update = The Kebos Lowlands
+|change = The trimmed cape's icon, as well as the appearance of the untrimmed cape when equipped, has been [[graphical updates|graphically updated]] to match one another.
+}}
+{{Subject changes
+|date = 11 May 2017
+|poll = Old School Content Poll 52: World Map
+|update = Skillcape Perk Improvements
+|change = The cape now provides ten daily teleports to all the diary taskmasters rather than five.
+}}
+{{Subject changes
+|date = 6 May 2016
+|update = Monkey Madness II
+|change = The "Trim" option was added, allowing the cape to be trimmed and untrimmed at will if the player meets the requirements.
+}}
+{{Subject changes
+|date = 7 April 2016
+|poll = Old School Content Poll 41: Bank placeholders & Skillcapes
+|update = Hell-Rats, Fairy Rings & Perks
+|change = A "Teleport" option was added, providing five daily teleports to all the diary taskmasters, including all four tiers of Karamja Diary Master, as well as Twiggy O'Korn in Draynor Village.
+}}
+{{Subject changes
+|date = 12 March 2015
+|update = Diary Skillcape Emote
+|change = The cape now has a [[Skill Cape (emote)|Skill Cape]] emote.
+}}
+{{Subject changes footer}}
+
+===Gallery (historical)===
+{|style="text-align: center" cellpadding="15"
+|[[File:Achievement diary cape (t) (v1) detail.png|center|300x150px]]
+|[[File:Achievement diary cape (t) detail.png|center|300x150px]]
+|-
+|[[File:Achievement diary cape (t) v1.png|center]]
+|[[File:Achievement diary cape (t).png|center]]
+|-
+|5 March 2015 –<br/>10 January 2019
+|10 January 2019 –<br/>present
+|}
+
+==References==
+{{reflist}}
+
+{{Skillcape}}
+{{Cape}}
+[[Category:Capes of Accomplishment]]
+{{Teleportation items}}
