@@ -302,6 +302,27 @@ SKILLS = {
             S(49, "Lantern lenses", 96250, each=55, inp={"Molten glass": 1}, out={"Lantern lens": 1}),
             S(87, "Empty light orbs", 122500, each=70, inp={"Molten glass": 1}, note="Empty light orbs are not on the GE; only the glass is counted."),
         ], note="Needs little attention and little capital."),
+        # Wiki P2P Crafting training (Dec 2026): battlestaves (2,450 an hour) and unstrung amulets (1,400 an hour)
+        T("balanced", "Gems, then battlestaves", 3, [
+            S(1, "Leather items", 20000, note=EST),
+            S(20, "Cutting sapphires", 139000, each=50, inp={"Uncut sapphire": 1}, out={"Sapphire": 1}),
+            S(27, "Cutting emeralds", 187650, each=67.5, inp={"Uncut emerald": 1}, out={"Emerald": 1}),
+            S(34, "Cutting rubies", 236300, each=85, inp={"Uncut ruby": 1}, out={"Ruby": 1}),
+            S(54, "Water battlestaves", 245000, each=100, inp={"Battlestaff": 1, "Water orb": 1}, out={"Water battlestaff": 1},
+              note="About break-even on the GE; profitable if you high alch them."),
+            S(58, "Earth battlestaves", 275625, each=112.5, inp={"Battlestaff": 1, "Earth orb": 1}, out={"Earth battlestaff": 1}),
+            S(62, "Fire battlestaves", 306250, each=125, inp={"Battlestaff": 1, "Fire orb": 1}, out={"Fire battlestaff": 1}),
+            S(66, "Air battlestaves", 336875, each=137.5, inp={"Battlestaff": 1, "Air orb": 1}, out={"Air battlestaff": 1}),
+        ]),
+        T("balanced", "Unstrung amulets (profit)", 3, [
+            S(1, "Leather items", 20000, note=EST),
+            S(8, "Gold amulets (u)", 48000, each=30, inp={"Gold bar": 1}, out={"Gold amulet (u)": 1}, note="At a furnace with an amulet mould."),
+            S(24, "Sapphire amulets (u)", 91000, each=65, inp={"Gold bar": 1, "Sapphire": 1}, out={"Sapphire amulet (u)": 1}),
+            S(31, "Emerald amulets (u)", 98000, each=70, inp={"Gold bar": 1, "Emerald": 1}, out={"Emerald amulet (u)": 1}),
+            S(50, "Ruby amulets (u)", 119000, each=85, inp={"Gold bar": 1, "Ruby": 1}, out={"Ruby amulet (u)": 1}),
+            S(70, "Diamond amulets (u)", 140000, each=100, inp={"Gold bar": 1, "Diamond": 1}, out={"Diamond amulet (u)": 1}),
+            S(80, "Dragonstone amulets (u)", 210000, each=150, inp={"Gold bar": 1, "Dragonstone": 1}, out={"Dragonstone amulet (u)": 1}),
+        ]),
     ],
     "Fletching": [
         T("fastest", "Arrows", 5, [

@@ -2576,6 +2576,306 @@
       "note": "Empty light orbs are not on the GE; only the glass is counted."
      }
     ]
+   },
+   {
+    "id": "crafting_balanced_gems_then_battlestaves",
+    "kind": "balanced",
+    "label": "Gems, then battlestaves",
+    "intensity": 3,
+    "stages": [
+     {
+      "from": 1,
+      "name": "Leather items",
+      "xpPerHr": 20000,
+      "note": "Estimate: the Wiki gives no rate for this."
+     },
+     {
+      "from": 20,
+      "name": "Cutting sapphires",
+      "xpPerHr": 139000,
+      "xpEach": 50,
+      "inputs": [
+       {
+        "item": "1623",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "1607",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 27,
+      "name": "Cutting emeralds",
+      "xpPerHr": 187650,
+      "xpEach": 67.5,
+      "inputs": [
+       {
+        "item": "1621",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "1605",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 34,
+      "name": "Cutting rubies",
+      "xpPerHr": 236300,
+      "xpEach": 85,
+      "inputs": [
+       {
+        "item": "1619",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "1603",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 54,
+      "name": "Water battlestaves",
+      "xpPerHr": 245000,
+      "xpEach": 100,
+      "inputs": [
+       {
+        "item": "1391",
+        "qty": 1
+       },
+       {
+        "item": "571",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "1395",
+        "qty": 1
+       }
+      ],
+      "note": "About break-even on the GE; profitable if you high alch them."
+     },
+     {
+      "from": 58,
+      "name": "Earth battlestaves",
+      "xpPerHr": 275625,
+      "xpEach": 112.5,
+      "inputs": [
+       {
+        "item": "1391",
+        "qty": 1
+       },
+       {
+        "item": "575",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "1399",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 62,
+      "name": "Fire battlestaves",
+      "xpPerHr": 306250,
+      "xpEach": 125,
+      "inputs": [
+       {
+        "item": "1391",
+        "qty": 1
+       },
+       {
+        "item": "569",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "1393",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 66,
+      "name": "Air battlestaves",
+      "xpPerHr": 336875,
+      "xpEach": 137.5,
+      "inputs": [
+       {
+        "item": "1391",
+        "qty": 1
+       },
+       {
+        "item": "573",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "1397",
+        "qty": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "crafting_balanced_unstrung_amulets_profit",
+    "kind": "balanced",
+    "label": "Unstrung amulets (profit)",
+    "intensity": 3,
+    "stages": [
+     {
+      "from": 1,
+      "name": "Leather items",
+      "xpPerHr": 20000,
+      "note": "Estimate: the Wiki gives no rate for this."
+     },
+     {
+      "from": 8,
+      "name": "Gold amulets (u)",
+      "xpPerHr": 48000,
+      "xpEach": 30,
+      "inputs": [
+       {
+        "item": "2357",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "1673",
+        "qty": 1
+       }
+      ],
+      "note": "At a furnace with an amulet mould."
+     },
+     {
+      "from": 24,
+      "name": "Sapphire amulets (u)",
+      "xpPerHr": 91000,
+      "xpEach": 65,
+      "inputs": [
+       {
+        "item": "2357",
+        "qty": 1
+       },
+       {
+        "item": "1607",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "1675",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 31,
+      "name": "Emerald amulets (u)",
+      "xpPerHr": 98000,
+      "xpEach": 70,
+      "inputs": [
+       {
+        "item": "2357",
+        "qty": 1
+       },
+       {
+        "item": "1605",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "1677",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 50,
+      "name": "Ruby amulets (u)",
+      "xpPerHr": 119000,
+      "xpEach": 85,
+      "inputs": [
+       {
+        "item": "2357",
+        "qty": 1
+       },
+       {
+        "item": "1603",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "1679",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 70,
+      "name": "Diamond amulets (u)",
+      "xpPerHr": 140000,
+      "xpEach": 100,
+      "inputs": [
+       {
+        "item": "2357",
+        "qty": 1
+       },
+       {
+        "item": "1601",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "1681",
+        "qty": 1
+       }
+      ]
+     },
+     {
+      "from": 80,
+      "name": "Dragonstone amulets (u)",
+      "xpPerHr": 210000,
+      "xpEach": 150,
+      "inputs": [
+       {
+        "item": "2357",
+        "qty": 1
+       },
+       {
+        "item": "1615",
+        "qty": 1
+       }
+      ],
+      "outputs": [
+       {
+        "item": "1683",
+        "qty": 1
+       }
+      ]
+     }
+    ]
    }
   ],
   "Fletching": [

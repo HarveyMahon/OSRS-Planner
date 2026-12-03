@@ -12925,6 +12925,48 @@
    "price": 0,
    "tradeable": false,
    "valueNote": "Untradeable: made from untradeable Tombs of Amascut rewards, so earned rather than bought"
+  },
+  "1673": {
+   "name": "Gold amulet (u)",
+   "price": 134,
+   "tradeable": true,
+   "id": 1673,
+   "limit": 18000
+  },
+  "1675": {
+   "name": "Sapphire amulet (u)",
+   "price": 320,
+   "tradeable": true,
+   "id": 1675,
+   "limit": 10000
+  },
+  "1677": {
+   "name": "Emerald amulet (u)",
+   "price": 560,
+   "tradeable": true,
+   "id": 1677,
+   "limit": 10000
+  },
+  "1679": {
+   "name": "Ruby amulet (u)",
+   "price": 992,
+   "tradeable": true,
+   "id": 1679,
+   "limit": 10000
+  },
+  "1681": {
+   "name": "Diamond amulet (u)",
+   "price": 1840,
+   "tradeable": true,
+   "id": 1681,
+   "limit": 10000
+  },
+  "1683": {
+   "name": "Dragonstone amulet (u)",
+   "price": 10212,
+   "tradeable": true,
+   "id": 1683,
+   "limit": 10000
   }
  }
 }
